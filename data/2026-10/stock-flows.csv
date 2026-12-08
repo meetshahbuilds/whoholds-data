@@ -1,0 +1,298 @@
+month,stock,isin,nse_symbol,sector,schemes_sep_2026,schemes_oct_2026,change_in_schemes,value_sep_2026_cr,value_oct_2026_cr,value_change_cr,opened_active,opened_passive,closed_active,closed_passive,move,whoholds_url
+2026-10,Jio Platforms Ltd,INE0BJO01010,JPL,Telecom - Services,0,30,30,0.00,1790.88,1790.88,30,0,0,0,new holding,https://whoholds.com/stock/jio-platforms
+2026-10,Bonfiglioli Transmissions Limited,INE28SO01013,BONFIG,Industrial Manufacturing,0,20,20,0.00,464.20,464.20,20,0,0,0,new holding,https://whoholds.com/stock/bonfiglioli-transmissions
+2026-10,Zetwerk Manufacturing Businesses Ltd,INE09PO01019,ZETWERK,Industrial Manufacturing,0,14,14,0.00,759.29,759.29,14,0,0,0,new holding,https://whoholds.com/stock/zetwerk-manufacturing-businesses
+2026-10,Persistent Systems Ltd,INE262H01021,PERSISTENT,IT - Software,57,69,12,5246.16,6538.28,1292.11,12,0,0,0,more schemes,https://whoholds.com/stock/persistent-systems
+2026-10,Paras Healthcare Limited,INE661T01029,PARASHLTH,Healthcare Services,0,10,10,0.00,612.97,612.97,10,0,0,0,new holding,https://whoholds.com/stock/paras-healthcare
+2026-10,Sterlite Technologies Limited,INE089C01029,,Telecom - Equipment & Accessories,16,24,8,399.50,700.51,301.01,5,3,0,0,more schemes,https://whoholds.com/stock/sterlite-technologies
+2026-10,Tonbo Imaging India Ltd,INE0LDG01026,TONBO,Aerospace & Defense,0,8,8,0.00,390.54,390.54,8,0,0,0,new holding,https://whoholds.com/stock/tonbo-imaging-india
+2026-10,MTAR Technologies Limited,INE864I01014,MTARTECH,Electrical Equipment,13,20,7,659.75,704.70,44.95,2,5,0,0,more schemes,https://whoholds.com/stock/mtar-technologies
+2026-10,Samvardhana Motherson International Ltd,INE775A01035,MOTHERSON,Auto Components,65,71,6,7061.35,7665.74,604.39,6,0,0,0,more schemes,https://whoholds.com/stock/samvardhana-motherson-international
+2026-10,Dr. Reddy's Laboratories Ltd,INE089A01031,DRREDDY,Pharmaceuticals & Biotechnology,66,71,5,4774.90,5534.98,760.08,5,0,0,0,more schemes,https://whoholds.com/stock/dr-reddy-s-laboratories-089a
+2026-10,Karur Vysya Bank Ltd,INE036D01028,KARURVYSYA,Banks,37,42,5,3303.74,3723.00,419.25,5,0,0,0,more schemes,https://whoholds.com/stock/karur-vysya-bank
+2026-10,Sona BLW Precision Forgings Ltd,INE073K01018,SONACOMS,Auto Components,68,73,5,7403.36,8301.99,898.63,5,0,0,0,more schemes,https://whoholds.com/stock/sona-blw-precision-forgings
+2026-10,The Phoenix Mills Ltd,INE211B01039,PHOENIXLTD,Realty,45,50,5,2278.40,2443.24,164.84,5,0,0,0,more schemes,https://whoholds.com/stock/phoenix-mills
+2026-10,Urban Company Ltd,INE0CAZ01013,URBANCO,Retailing,30,35,5,2211.07,2169.58,-41.49,5,0,0,0,more schemes,https://whoholds.com/stock/urban-company
+2026-10,Ather Energy Limited,INE0LEZ01016,ATHERENERG,Automobiles,32,36,4,2455.89,3387.73,931.84,4,0,0,0,more schemes,https://whoholds.com/stock/ather-energy
+2026-10,BSE Ltd,INE118H01025,BSE,Capital Markets,71,75,4,5225.49,6305.87,1080.38,6,0,2,0,more schemes,https://whoholds.com/stock/bse
+2026-10,Birlasoft Ltd,INE836A01035,BSOFT,IT - Software,22,26,4,177.45,233.69,56.24,4,0,0,0,more schemes,https://whoholds.com/stock/birlasoft
+2026-10,Computer Age Management Services Limited,INE596I01020,CAMS,Capital Markets,34,38,4,445.02,478.71,33.69,5,0,1,0,more schemes,https://whoholds.com/stock/computer-age-management-services-596i
+2026-10,HD Fire Protect Ltd,INE18AK01028,HDFIRE,Industrial Manufacturing,0,4,4,0.00,56.25,56.25,4,0,0,0,new holding,https://whoholds.com/stock/hd-fire-protect
+2026-10,Max Healthcare Institute Ltd,INE027H01010,MAXHEALTH,Healthcare Services,68,72,4,7057.57,7629.97,572.40,5,0,1,0,more schemes,https://whoholds.com/stock/max-healthcare-institute
+2026-10,TD Power Systems Ltd,INE419M01035,TDPOWERSYS,Electrical Equipment,29,33,4,563.63,690.36,126.73,4,0,0,0,more schemes,https://whoholds.com/stock/td-power-systems-419m
+2026-10,TVS Motor Company Ltd,INE494B01023,TVSMOTOR,Automobiles,76,80,4,4893.61,5415.46,521.85,4,0,0,0,more schemes,https://whoholds.com/stock/tvs-motor-company
+2026-10,Wipro Ltd,INE075A01022,WIPRO,IT - Software,52,56,4,939.74,1010.97,71.23,6,0,2,0,more schemes,https://whoholds.com/stock/wipro
+2026-10,APL Apollo Tubes Ltd,INE702C01027,APLAPOLLO,Industrial Products,45,48,3,1692.75,1556.27,-136.47,4,0,1,0,more schemes,https://whoholds.com/stock/apl-apollo-tubes
+2026-10,Apollo Hospitals Enterprise Ltd,INE437A01024,APOLLOHOSP,Healthcare Services,76,79,3,6149.62,6447.64,298.02,3,1,1,0,more schemes,https://whoholds.com/stock/apollo-hospitals-enterprise
+2026-10,Bharat Forge Ltd,INE465A01025,BHARATFORG,Auto Components,65,68,3,7597.17,7146.19,-450.97,3,0,0,0,more schemes,https://whoholds.com/stock/bharat-forge
+2026-10,Bharat Heavy Electricals Ltd,INE257A01026,BHEL,Electrical Equipment,50,53,3,2087.21,2218.60,131.39,4,0,1,0,more schemes,https://whoholds.com/stock/bharat-heavy-electricals
+2026-10,CG Power and Industrial Solutions Ltd,INE067A01029,CGPOWER,Electrical Equipment,59,62,3,2233.13,2268.53,35.41,3,0,0,0,more schemes,https://whoholds.com/stock/cg-power-and-industrial-solutions
+2026-10,City Union Bank Ltd,INE491A01021,CUB,Banks,31,34,3,3211.21,3078.12,-133.08,3,0,0,0,more schemes,https://whoholds.com/stock/city-union-bank
+2026-10,EAAA India Alternatives Limited,INE528L01027,EDELALTS,Capital Markets,0,3,3,0.00,124.13,124.13,3,0,0,0,new holding,https://whoholds.com/stock/eaaa-india-alternatives
+2026-10,GE Vernova T&D India Limited,INE200A01026,GVT&D,Electrical Equipment,56,59,3,1675.45,1904.49,229.04,3,0,0,0,more schemes,https://whoholds.com/stock/ge-vernova-t-d-india
+2026-10,KFin Technologies Limited,INE138Y01010,KFINTECH,Capital Markets,28,31,3,856.77,935.00,78.24,5,0,2,0,more schemes,https://whoholds.com/stock/kfin-technologies
+2026-10,KPIT Technologies Ltd,INE04I401011,KPITTECH,IT - Software,30,33,3,675.51,705.99,30.48,4,0,1,0,more schemes,https://whoholds.com/stock/kpit-technologies
+2026-10,The Indian Hotels Company Limited,INE053A01029,INDHOTEL,Leisure Services,62,65,3,4840.86,5012.05,171.19,4,0,1,0,more schemes,https://whoholds.com/stock/indian-hotels-company
+2026-10,Triveni Turbine Ltd,INE152M01016,TRITURBINE,Electrical Equipment,25,28,3,470.81,567.92,97.11,3,0,0,0,more schemes,https://whoholds.com/stock/triveni-turbine
+2026-10,Welspun Corp Limited,INE191B01025,WELCORP,Industrial Products,22,25,3,971.94,849.07,-122.87,3,0,0,0,more schemes,https://whoholds.com/stock/welspun-corp
+2026-10,ABB India Ltd,INE117A01022,ABB,Electrical Equipment,52,54,2,1227.08,1332.58,105.50,2,0,0,0,more schemes,https://whoholds.com/stock/abb-india
+2026-10,ASM Technologies Ltd,INE867C01010,,IT - Software,1,3,2,0.03,456.80,456.77,2,0,0,0,more schemes,https://whoholds.com/stock/asm-technologies
+2026-10,Adani Energy Solutions Ltd,INE931S01010,ADANIENSOL,Power,43,45,2,6819.17,7250.98,431.81,2,0,0,0,more schemes,https://whoholds.com/stock/adani-energy-solutions
+2026-10,Adani Power Limited,INE814H01029,ADANIPOWER,Power,44,46,2,6748.51,6472.09,-276.42,3,0,1,0,more schemes,https://whoholds.com/stock/adani-power-814h
+2026-10,Anand Rathi Wealth Limited,INE463V01026,ANANDRATHI,Capital Markets,26,28,2,1394.95,1677.38,282.44,2,0,0,0,more schemes,https://whoholds.com/stock/anand-rathi-wealth
+2026-10,Bajaj Finance Ltd,INE296A01032,BAJFINANCE,Finance,108,110,2,26906.74,26077.19,-829.55,2,0,0,0,more schemes,https://whoholds.com/stock/bajaj-finance-296a
+2026-10,Bank of Maharashtra,INE457A01014,MAHABANK,Banks,38,40,2,338.30,336.10,-2.20,2,0,0,0,more schemes,https://whoholds.com/stock/bank-of-maharashtra
+2026-10,Bharti Airtel Ltd,INE397D01024,BHARTIARTL,Telecom - Services,145,147,2,60531.76,68042.13,7510.36,3,0,1,0,more schemes,https://whoholds.com/stock/bharti-airtel
+2026-10,Bharti Hexacom Limited,INE343G01021,BHARTIHEXA,Telecom - Services,29,31,2,512.22,638.76,126.54,2,0,0,0,more schemes,https://whoholds.com/stock/bharti-hexacom
+2026-10,Billionbrains Garage Ventures Ltd,INE0HOQ01053,GROWW,Capital Markets,50,52,2,2429.25,3033.50,604.25,2,0,0,0,more schemes,https://whoholds.com/stock/billionbrains-garage-ventures
+2026-10,CarTrade Tech Limited,INE290S01011,CARTRADE,Retailing,21,23,2,75.55,72.03,-3.53,2,0,0,0,more schemes,https://whoholds.com/stock/cartrade-tech
+2026-10,Cemindia Projects Ltd,INE686A01026,CEMPRO,Construction,16,18,2,23.98,167.08,143.10,2,0,0,0,more schemes,https://whoholds.com/stock/cemindia-projects
+2026-10,Coal India Ltd,INE522F01014,COALINDIA,Consumable Fuels,71,73,2,15317.60,14198.56,-1119.04,2,0,0,0,more schemes,https://whoholds.com/stock/coal-india
+2026-10,Divi's Laboratories Ltd,INE361B01024,DIVISLAB,Pharmaceuticals & Biotechnology,97,99,2,17285.55,18302.21,1016.65,2,0,0,0,more schemes,https://whoholds.com/stock/divi-s-laboratories
+2026-10,Dixon Technologies (India) Ltd,INE935N01020,DIXON,Consumer Durables,53,55,2,3443.42,2996.51,-446.90,2,0,0,0,more schemes,https://whoholds.com/stock/dixon-technologies-india
+2026-10,Eicher Motors Ltd,INE066A01021,EICHERMOT,Automobiles,93,95,2,11820.09,11948.34,128.26,3,0,1,0,more schemes,https://whoholds.com/stock/eicher-motors
+2026-10,Endurance Technologies Ltd,INE913H01037,ENDURANCE,Auto Components,29,31,2,772.65,680.28,-92.37,2,0,0,0,more schemes,https://whoholds.com/stock/endurance-technologies
+2026-10,Eternal Ltd,INE758T01015,ETERNAL ZOMATO,Retailing,116,118,2,30026.27,33183.90,3157.62,2,0,0,0,more schemes,https://whoholds.com/stock/eternal
+2026-10,Fusion CX Limited,INE0N2201019,FUSIONCX,Commercial Services & Supplies,0,2,2,0.00,13.01,13.01,2,0,0,0,new holding,https://whoholds.com/stock/fusion-cx
+2026-10,ICICI Bank Ltd,INE090A01021,ICICIBANK,Banks,161,163,2,123436.80,130221.87,6785.06,1,1,0,0,more schemes,https://whoholds.com/stock/icici-bank
+2026-10,Indian Railway Catering and Tourism Corporation Limited,INE335Y01020,IRCTC,Leisure Services,29,31,2,76.84,178.37,101.54,2,0,0,0,more schemes,https://whoholds.com/stock/indian-railway-catering-and-tourism-corporation
+2026-10,IndusInd Bank Limited,INE095A01012,INDUSINDBK,Banks,63,65,2,5021.69,5251.83,230.14,3,0,1,0,more schemes,https://whoholds.com/stock/indusind-bank
+2026-10,Interglobe Aviation Ltd,INE646L01027,INDIGO,Transport Services,101,103,2,17833.62,17166.78,-666.85,2,0,0,0,more schemes,https://whoholds.com/stock/interglobe-aviation
+2026-10,JSW Steel Ltd,INE019A01038,JSWSTEEL,Ferrous Metals,63,65,2,8593.08,8524.79,-68.28,2,0,0,0,more schemes,https://whoholds.com/stock/jsw-steel
+2026-10,L&T Technology Services Ltd,INE010V01017,LTTS,IT - Services,30,32,2,626.00,887.94,261.94,2,0,0,0,more schemes,https://whoholds.com/stock/l-t-technology-services
+2026-10,PTC Industries Ltd,INE596F01018,PTCIL,Industrial Products,16,18,2,35.91,159.21,123.30,2,0,0,0,more schemes,https://whoholds.com/stock/ptc-industries
+2026-10,SFC Environmental Technologies Limited,INE0PKN01028,SFCTECH,Miscellaneous,0,2,2,0.00,46.28,46.28,2,0,0,0,new holding,https://whoholds.com/stock/sfc-environmental-technologies
+2026-10,Sai Life Sciences Limited,INE570L01029,SAILIFE,Pharmaceuticals & Biotechnology,33,35,2,989.69,1172.07,182.38,2,0,0,0,more schemes,https://whoholds.com/stock/sai-life-sciences
+2026-10,Sansera Engineering Ltd,INE953O01021,SANSERA,Auto Components,19,21,2,1747.65,1603.01,-144.65,2,0,0,0,more schemes,https://whoholds.com/stock/sansera-engineering
+2026-10,Shree Cement Ltd,INE070A01015,SHREECEM,Cement & Cement Products,38,40,2,3931.50,3905.77,-25.73,2,0,0,0,more schemes,https://whoholds.com/stock/shree-cement
+2026-10,Siemens Energy India Limited,INE1NPP01017,ENRIN,Electrical Equipment,37,39,2,951.23,880.02,-71.21,3,0,1,0,more schemes,https://whoholds.com/stock/siemens-energy-india
+2026-10,Swiggy Ltd,INE00H001014,SWIGGY,Retailing,52,54,2,5855.33,4073.31,-1782.02,4,0,2,0,more schemes,https://whoholds.com/stock/swiggy
+2026-10,The South Indian Bank Ltd,INE683A01023,SOUTHBANK,Banks,5,7,2,316.35,485.89,169.54,2,0,0,0,more schemes,https://whoholds.com/stock/south-indian-bank
+2026-10,Ujjivan Small Finance Bank Ltd,INE551W01018,UJJIVANSFB,Banks,15,17,2,586.80,451.88,-134.92,2,0,0,0,more schemes,https://whoholds.com/stock/ujjivan-small-finance-bank
+2026-10,Union Bank of India,INE692A01016,UNIONBANK,Banks,46,48,2,2389.97,2694.63,304.66,2,0,0,0,more schemes,https://whoholds.com/stock/union-bank-of-india
+2026-10,Zydus Lifesciences Limited,INE010B01027,ZYDUSLIFE,Pharmaceuticals & Biotechnology,44,46,2,2629.08,2932.03,302.96,2,0,0,0,more schemes,https://whoholds.com/stock/zydus-lifesciences
+2026-10,360 One Wam Ltd,INE466L01038,360ONE,Capital Markets,44,45,1,1511.89,1493.35,-18.54,1,0,0,0,more schemes,https://whoholds.com/stock/360-one-wam
+2026-10,Aegis Logistics Ltd,INE208C01025,AEGISLOG,Gas,19,20,1,69.77,61.65,-8.12,1,0,0,0,more schemes,https://whoholds.com/stock/aegis-logistics
+2026-10,Angel One Ltd,INE732I01021,ANGELONE,Capital Markets,37,38,1,526.87,694.07,167.20,1,0,0,0,more schemes,https://whoholds.com/stock/angel-one-732i
+2026-10,Azad Engineering Ltd,INE02IJ01035,AZAD,Electrical Equipment,18,19,1,61.55,108.61,47.06,1,0,0,0,more schemes,https://whoholds.com/stock/azad-engineering
+2026-10,Bank of Baroda,INE028A01039,BANKBARODA,Banks,64,65,1,4789.30,4966.99,177.69,1,0,0,0,more schemes,https://whoholds.com/stock/bank-of-baroda
+2026-10,Bharat Petroleum Corporation Ltd,INE029A01011,BPCL,Petroleum Products,72,73,1,4679.39,4152.13,-527.26,1,0,0,0,more schemes,https://whoholds.com/stock/bharat-petroleum-corporation
+2026-10,Blue Star Ltd,INE472A01039,BLUESTARCO,Consumer Durables,32,33,1,992.39,1111.81,119.42,1,0,0,0,more schemes,https://whoholds.com/stock/blue-star
+2026-10,CESC Ltd,INE486A01021,CESC,Power,27,28,1,1766.35,1664.74,-101.62,1,0,0,0,more schemes,https://whoholds.com/stock/cesc
+2026-10,CIE Automotive India Ltd,INE536H01010,CIEINDIA,Auto Components,30,31,1,1731.74,1619.51,-112.23,1,0,0,0,more schemes,https://whoholds.com/stock/cie-automotive-india
+2026-10,Coforge Limited,INE591G01025,COFORGE,IT - Software,71,72,1,8754.57,10044.26,1289.70,2,0,1,0,more schemes,https://whoholds.com/stock/coforge-591g
+2026-10,Coromandel International Limited,INE169A01031,COROMANDEL,Fertilizers & Agrochemicals,42,43,1,2983.29,3059.51,76.22,1,0,0,0,more schemes,https://whoholds.com/stock/coromandel-international
+2026-10,Craftsman Automation Ltd,INE00LO01017,CRAFTSMAN,Auto Components,30,31,1,1253.48,1379.50,126.02,1,0,0,0,more schemes,https://whoholds.com/stock/craftsman-automation
+2026-10,Dr. Lal Path Labs Ltd,INE600L01024,LALPATHLAB,Healthcare Services,38,39,1,2311.53,2190.00,-121.53,1,0,0,0,more schemes,https://whoholds.com/stock/dr-lal-path-labs
+2026-10,E2E Networks Limited,INE255Z01027,E2E,IT - Services,3,4,1,18.02,20.66,2.64,1,0,0,0,more schemes,https://whoholds.com/stock/e2e-networks
+2026-10,Engineers India Ltd,INE510A01028,ENGINERSIN,Construction,24,25,1,408.39,403.24,-5.15,1,0,0,0,more schemes,https://whoholds.com/stock/engineers-india
+2026-10,Ennature Bio Pharma Limited,INE2WCT01016,ENNATURE,Pharmaceuticals & Biotechnology,1,2,1,0.02,0.02,0.00,0,1,0,0,more schemes,https://whoholds.com/stock/ennature-bio-pharma
+2026-10,Escorts Kubota Limited,INE042A01014,ESCORTS,"Agricultural, Commercial & Construction Vehicles",29,30,1,1582.21,1488.13,-94.09,1,0,0,0,more schemes,https://whoholds.com/stock/escorts-kubota
+2026-10,Finolex Cables Ltd,INE235A01022,FINCABLES,Industrial Products,24,25,1,404.86,382.71,-22.15,1,0,0,0,more schemes,https://whoholds.com/stock/finolex-cables
+2026-10,Force Motors Ltd,INE451A01017,FORCEMOT,Automobiles,20,21,1,40.19,45.17,4.98,1,0,0,0,more schemes,https://whoholds.com/stock/force-motors
+2026-10,Fractal Analytics Ltd,INE212S01015,FRACTAL,IT - Software,17,18,1,350.73,391.47,40.74,1,0,0,0,more schemes,https://whoholds.com/stock/fractal-analytics
+2026-10,GO Digit General Insurance Ltd,INE03JT01014,GODIGIT,Insurance,12,13,1,1006.87,1011.12,4.26,1,0,0,0,more schemes,https://whoholds.com/stock/go-digit-general-insurance
+2026-10,Glenmark Pharmaceuticals Ltd,INE935A01035,GLENMARK,Pharmaceuticals & Biotechnology,45,46,1,4340.53,4238.39,-102.14,1,0,0,0,more schemes,https://whoholds.com/stock/glenmark-pharmaceuticals
+2026-10,Godfrey Phillips India Ltd,INE260B01028,GODFRYPHLP,Cigarettes & Tobacco Products,27,28,1,154.16,158.44,4.28,1,0,0,0,more schemes,https://whoholds.com/stock/godfrey-phillips-india
+2026-10,Grasim Industries Ltd,INE047A01021,GRASIM,Cement & Cement Products,56,57,1,3743.69,3718.00,-25.69,1,0,0,0,more schemes,https://whoholds.com/stock/grasim-industries
+2026-10,Gujarat Fluorochemicals Ltd,INE09N301011,FLUOROCHEM,Chemicals & Petrochemicals,31,32,1,1729.34,1646.70,-82.64,1,0,0,0,more schemes,https://whoholds.com/stock/gujarat-fluorochemicals
+2026-10,Gulf Oil Lubricants India Ltd,INE635Q01029,GULFOILLUB,Petroleum Products,1,2,1,55.14,50.79,-4.35,2,0,1,0,more schemes,https://whoholds.com/stock/gulf-oil-lubricants-india
+2026-10,HDFC Asset Management Company Ltd,INE127D01025,HDFCAMC,Capital Markets,57,58,1,1423.59,1681.91,258.32,1,0,0,0,more schemes,https://whoholds.com/stock/hdfc-asset-management-company
+2026-10,Havells India Ltd,INE176B01034,HAVELLS,Consumer Durables,50,51,1,4209.59,4380.15,170.56,1,0,0,0,more schemes,https://whoholds.com/stock/havells-india
+2026-10,HeidelbergCement India Ltd,INE578A01017,HEIDELBERG,Cement & Cement Products,2,3,1,141.87,131.57,-10.30,1,0,0,0,more schemes,https://whoholds.com/stock/heidleberg-cement-india
+2026-10,Hindustan Aeronautics Ltd,INE066F01020,HAL,Aerospace & Defense,83,84,1,6153.92,7060.46,906.53,2,0,1,0,more schemes,https://whoholds.com/stock/hindustan-aeronautics
+2026-10,Hitachi Energy India Ltd,INE07Y701011,POWERINDIA,Electrical Equipment,47,48,1,767.34,744.90,-22.44,3,0,2,0,more schemes,https://whoholds.com/stock/hitachi-energy-india
+2026-10,ICICI Lombard General Insurance Company Ltd,INE765G01017,ICICIGI,Insurance,54,55,1,3876.78,4184.94,308.15,2,0,1,0,more schemes,https://whoholds.com/stock/icici-lombard-general-insurance-company
+2026-10,IDFC First Bank Limited,INE092T01019,IDFCFIRSTB,Banks,50,51,1,1371.66,1270.80,-100.86,1,0,0,0,more schemes,https://whoholds.com/stock/idfc-first-bank
+2026-10,IGL Spirits Limited,INE2W6901017,IGLSPIRITS,Beverages,1,2,1,0.02,0.02,0.00,0,1,0,0,more schemes,https://whoholds.com/stock/igl-spirits
+2026-10,ITC Hotels Limited,INE379A01028,ITCHOTELS,Leisure Services,23,24,1,269.03,303.31,34.28,1,0,0,0,more schemes,https://whoholds.com/stock/itc-hotels
+2026-10,ITC Ltd,INE154A01025,ITC,Diversified FMCG,111,112,1,26649.32,28378.63,1729.31,1,0,0,0,more schemes,https://whoholds.com/stock/itc
+2026-10,Indus Towers Ltd,INE121J01017,INDUSTOWER,Telecom - Services,74,75,1,6272.57,7172.11,899.54,2,0,1,0,more schemes,https://whoholds.com/stock/indus-towers
+2026-10,JK Cement Ltd,INE823G01014,JKCEMENT,Cement & Cement Products,40,41,1,2144.70,2068.15,-76.55,1,0,0,0,more schemes,https://whoholds.com/stock/jk-cement
+2026-10,JSW Dulux Limited,INE133A01029,JSWDULUX,Consumer Durables,12,13,1,1052.34,981.29,-71.05,1,0,0,0,more schemes,https://whoholds.com/stock/jsw-dulux-133a
+2026-10,K.P.R. Mill Ltd,INE930H01031,KPRMILL,Textiles & Apparels,33,34,1,2345.89,2320.52,-25.36,1,0,0,0,more schemes,https://whoholds.com/stock/k-p-r-mill
+2026-10,KEI Industries Ltd,INE878B01027,KEI,Industrial Products,44,45,1,1320.24,1126.61,-193.63,1,0,0,0,more schemes,https://whoholds.com/stock/kei-industries
+2026-10,KSH International Ltd,INE987S01020,KSHINTL,Industrial Products,1,2,1,79.78,80.41,0.62,1,0,0,0,more schemes,https://whoholds.com/stock/ksh-international
+2026-10,Kajaria Ceramics Ltd,INE217B01036,KAJARIACER,Consumer Durables,26,27,1,1400.32,1422.69,22.38,2,0,1,0,more schemes,https://whoholds.com/stock/kajaria-ceramics
+2026-10,LTM Limited,INE214T01019,LTM,IT - Software,50,51,1,1215.15,1490.46,275.31,2,0,1,0,more schemes,https://whoholds.com/stock/ltimindtree
+2026-10,Larsen & Toubro Ltd,INE018A01030,LT L&T,Construction,125,126,1,41570.44,43106.78,1536.34,1,0,0,0,more schemes,https://whoholds.com/stock/larsen-toubro
+2026-10,MRF Ltd,INE883A01011,MRF,Auto Components,25,26,1,2271.50,2130.96,-140.54,0,1,0,0,more schemes,https://whoholds.com/stock/mrf
+2026-10,Manipal Health Enterprises Ltd,INE459N01021,MANIPALHOS,Healthcare Services,5,6,1,452.21,535.32,83.11,1,0,0,0,more schemes,https://whoholds.com/stock/manipal-health-enterprises
+2026-10,Mazagon Dock Shipbuilders Ltd,INE249Z01020,MAZDOCK,Industrial Manufacturing,31,32,1,469.82,383.93,-85.88,1,0,0,0,more schemes,https://whoholds.com/stock/mazagon-dock-shipbuilders-249z
+2026-10,Meesho Ltd,INE0VDM01015,MEESHO,Retailing,33,34,1,2836.23,2982.26,146.03,1,0,0,0,more schemes,https://whoholds.com/stock/meesho
+2026-10,Mphasis Ltd,INE356A01018,MPHASIS,IT - Software,58,59,1,3972.52,4965.01,992.49,3,0,2,0,more schemes,https://whoholds.com/stock/mphasis
+2026-10,Narayana Hrudayalaya Limited,INE410P01011,NH,Healthcare Services,30,31,1,1794.12,1734.11,-60.01,1,0,0,0,more schemes,https://whoholds.com/stock/narayana-hrudayalaya
+2026-10,National Stock Exchange of India Ltd,INE721I01024,,Capital Markets,14,15,1,781.91,708.30,-73.60,0,3,2,0,more schemes,https://whoholds.com/stock/national-stock-exchange-of-india
+2026-10,Navin Fluorine International Ltd,INE048G01026,NAVINFLUOR,Chemicals & Petrochemicals,48,49,1,3283.95,3565.78,281.83,1,0,0,0,more schemes,https://whoholds.com/stock/navin-fluorine-international
+2026-10,Oracle Financial Services Software Ltd,INE881D01027,OFSS,IT - Software,42,43,1,668.87,687.20,18.32,1,0,0,0,more schemes,https://whoholds.com/stock/oracle-financial-services-software
+2026-10,Orient Cement Limited,INE876N01018,ORIENTCEM,Cement & Cement Products,1,2,1,1.29,1.83,0.54,1,0,0,0,more schemes,https://whoholds.com/stock/orient-cement
+2026-10,PB Fintech Ltd,INE417T01026,POLICYBZR,Financial Technology (Fintech),62,63,1,5482.65,5469.52,-13.13,3,0,2,0,more schemes,https://whoholds.com/stock/pb-fintech
+2026-10,Patanjali Foods Limited,INE619A01035,PATANJALI,Agricultural Food & other Products,22,23,1,164.84,123.49,-41.35,1,0,0,0,more schemes,https://whoholds.com/stock/patanjali-foods
+2026-10,Pearl Global Industries Ltd,INE940H01022,PGIL,Textiles & Apparels,9,10,1,1517.83,1439.17,-78.66,1,0,0,0,more schemes,https://whoholds.com/stock/pearl-global-industries
+2026-10,Pfizer Ltd,INE182A01018,PFIZER,Pharmaceuticals & Biotechnology,2,3,1,171.09,97.33,-73.76,0,2,1,0,more schemes,https://whoholds.com/stock/pfizer
+2026-10,Polycab India Limited,INE455K01017,POLYCAB,Industrial Products,45,46,1,683.10,852.48,169.38,1,0,0,0,more schemes,https://whoholds.com/stock/polycab-india
+2026-10,Punjab National Bank,INE160A01022,PNB,Banks,55,56,1,3721.75,3525.21,-196.54,2,0,1,0,more schemes,https://whoholds.com/stock/punjab-national-bank
+2026-10,Rail Vikas Nigam Ltd,INE415G01027,RVNL,Construction,23,24,1,64.48,58.05,-6.43,1,0,0,0,more schemes,https://whoholds.com/stock/rail-vikas-nigam
+2026-10,Rubicon Research Limited,INE506V01022,RUBICON,Pharmaceuticals & Biotechnology,27,28,1,1263.47,1309.67,46.20,1,0,0,0,more schemes,https://whoholds.com/stock/rubicon-research
+2026-10,S.J.S. Enterprises Ltd,INE284S01014,SJS,Auto Components,7,8,1,234.96,275.46,40.51,1,0,0,0,more schemes,https://whoholds.com/stock/sjs-enterprises-pvt
+2026-10,SJVN Limited,INE002L01015,SJVN,Power,16,17,1,10.89,15.42,4.53,1,0,0,0,more schemes,https://whoholds.com/stock/sjvn
+2026-10,Sagility Limited,INE0W2G01015,SAGILITY,IT - Services,34,35,1,656.66,667.00,10.34,1,0,0,0,more schemes,https://whoholds.com/stock/sagility
+2026-10,Sahajanand Medical Technologies Limited,INE356Y01018,SMT,Healthcare Equipment & Supplies,0,1,1,0.00,41.76,41.76,1,0,0,0,new holding,https://whoholds.com/stock/sahajanand-medical-technologies
+2026-10,Schneider Electric Infrastructure Ltd,INE839M01018,SCHNEIDER,Electrical Equipment,21,22,1,40.05,50.14,10.09,1,0,0,0,more schemes,https://whoholds.com/stock/schneider-electric-infrastructure
+2026-10,Sedemac Mechatronics Ltd,INE00XB01019,SEDEMAC,Auto Components,14,15,1,987.35,1106.07,118.73,1,0,0,0,more schemes,https://whoholds.com/stock/sedemac-mechatronics
+2026-10,Shadowfax Technologies Ltd,INE12UN01015,SHADOWFAX,Transport Services,6,7,1,44.18,140.80,96.61,1,0,0,0,more schemes,https://whoholds.com/stock/shadowfax-technologies
+2026-10,Sun Pharmaceutical Industries Ltd,INE044A01036,SUNPHARMA,Pharmaceuticals & Biotechnology,111,112,1,21114.73,20798.74,-315.99,3,0,2,0,more schemes,https://whoholds.com/stock/sun-pharmaceutical-industries
+2026-10,Sunflag Iron & Steel Company Ltd,INE947A01014,SUNFLAG,Industrial Products,2,3,1,0.06,11.20,11.14,1,0,0,0,more schemes,https://whoholds.com/stock/sunflag-iron-and-steel-company
+2026-10,Syrma SGS Technology Ltd,INE0DYJ01015,SYRMA,Industrial Manufacturing,22,23,1,277.92,289.17,11.25,1,0,0,0,more schemes,https://whoholds.com/stock/syrma-sgs-technology
+2026-10,Tata Consultancy Services Ltd,INE467B01029,TCS,IT - Software,102,103,1,19213.46,24254.49,5041.03,2,0,1,0,more schemes,https://whoholds.com/stock/tata-consultancy-services
+2026-10,The Federal Bank Ltd,INE171A01029,FEDERALBNK,Banks,72,73,1,8986.17,9822.10,835.93,2,0,1,0,more schemes,https://whoholds.com/stock/federal-bank
+2026-10,Thermax Ltd,INE152A01029,THERMAX,Electrical Equipment,36,37,1,2107.17,1582.35,-524.82,1,0,0,0,more schemes,https://whoholds.com/stock/thermax
+2026-10,Timken India Ltd,INE325A01013,TIMKEN,Industrial Products,46,47,1,3099.77,2853.45,-246.32,1,0,0,0,more schemes,https://whoholds.com/stock/timken-india
+2026-10,Tube Investments of India Ltd,INE974X01010,TIINDIA,Auto Components,41,42,1,1230.65,1628.96,398.32,1,0,0,0,more schemes,https://whoholds.com/stock/tube-investments-of-india
+2026-10,UNO Minda Ltd,INE405E01023,UNOMINDA,Auto Components,36,37,1,2258.44,2074.31,-184.13,1,0,0,0,more schemes,https://whoholds.com/stock/uno-minda
+2026-10,United Breweries Ltd,INE686F01025,UBL,Beverages,26,27,1,1991.04,2076.84,85.81,2,0,1,0,more schemes,https://whoholds.com/stock/united-breweries
+2026-10,Usha Martin Ltd,INE228A01035,USHAMART,Industrial Products,19,20,1,319.56,378.48,58.93,1,0,0,0,more schemes,https://whoholds.com/stock/usha-martin
+2026-10,Varun Beverages Ltd,INE200M01039,VBL,Beverages,66,67,1,4511.41,4041.92,-469.48,1,0,0,0,more schemes,https://whoholds.com/stock/varun-beverages-200m
+2026-10,Vesuvius India Ltd,INE386A01023,VESUVIUS,Industrial Products,8,9,1,653.98,559.35,-94.62,1,0,0,0,more schemes,https://whoholds.com/stock/vesuvius-india-386a
+2026-10,Vijaya Diagnostic Centre Limited,INE043W01024,VIJAYA,Healthcare Services,23,24,1,952.18,959.55,7.38,1,0,0,0,more schemes,https://whoholds.com/stock/vijaya-diagnostic-centre
+2026-10,Zensar Technologies Ltd,INE520A01027,ZENSARTECH,IT - Software,33,34,1,871.54,1180.14,308.61,1,0,0,0,more schemes,https://whoholds.com/stock/zensar-technologies
+2026-10,eClerx Services Limited,INE738I01010,ECLERX,Commercial Services & Supplies,24,25,1,2067.25,1795.47,-271.78,1,0,0,0,more schemes,https://whoholds.com/stock/eclerx-services
+2026-10,Acme Solar Holdings Ltd,INE622W01025,ACMESOLAR,Power,29,28,-1,1846.19,1658.83,-187.36,0,0,1,0,fewer schemes,https://whoholds.com/stock/acme-solar-holdings
+2026-10,Aditya Birla Real Estate Limited,INE055A01016,ABREL,Realty,25,24,-1,389.98,302.49,-87.48,0,0,1,0,fewer schemes,https://whoholds.com/stock/aditya-birla-real-estate
+2026-10,Aether Industries Ltd,INE0BWX01014,AETHER,Chemicals & Petrochemicals,21,20,-1,1025.38,966.52,-58.86,0,0,1,0,fewer schemes,https://whoholds.com/stock/aether-industries
+2026-10,Apar Industries Limited,INE372A01015,APARINDS,Electrical Equipment,37,36,-1,3133.18,2568.16,-565.02,0,0,1,0,fewer schemes,https://whoholds.com/stock/apar-industries
+2026-10,Archean Chemical Industries Limited,INE128X01021,ACI,Chemicals & Petrochemicals,9,8,-1,641.88,581.02,-60.85,0,0,1,0,fewer schemes,https://whoholds.com/stock/archean-chemical-industries
+2026-10,Asian Paints Ltd,INE021A01026,ASIANPAINT,Consumer Durables,101,100,-1,12384.05,12016.96,-367.08,0,0,1,0,fewer schemes,https://whoholds.com/stock/asian-paints
+2026-10,Axis Bank Ltd,INE238A01034,AXISBANK,Banks,135,134,-1,55282.14,55131.65,-150.49,0,0,1,0,fewer schemes,https://whoholds.com/stock/axis-bank
+2026-10,Bajaj Holdings & Investment Ltd,INE118A01012,BAJAJHLDNG,Finance,29,28,-1,7799.20,7382.74,-416.46,0,1,2,0,fewer schemes,https://whoholds.com/stock/bajaj-holdings-investment
+2026-10,Balrampur Chini Mills Ltd,INE119A01028,BALRAMCHIN,Agricultural Food & other Products,24,23,-1,1023.80,870.21,-153.60,0,0,1,0,fewer schemes,https://whoholds.com/stock/balrampur-chini-mills
+2026-10,Bandhan Bank Ltd,INE545U01014,BANDHANBNK,Banks,41,40,-1,3072.17,2624.84,-447.34,0,0,1,0,fewer schemes,https://whoholds.com/stock/bandhan-bank
+2026-10,Bharat Electronics Ltd,INE263A01024,BEL,Aerospace & Defense,99,98,-1,13111.02,12908.19,-202.83,0,0,1,0,fewer schemes,https://whoholds.com/stock/bharat-electronics
+2026-10,Brigade Hotel Ventures Ltd,INE03NU01014,BRIGHOTEL,Leisure Services,7,6,-1,96.75,72.39,-24.36,0,0,1,0,fewer schemes,https://whoholds.com/stock/brigade-hotel-ventures
+2026-10,Britannia Industries Ltd,INE216A01030,BRITANNIA,Food Products,71,70,-1,4187.19,3991.48,-195.71,0,0,1,0,fewer schemes,https://whoholds.com/stock/britannia-industries
+2026-10,Brookfield India Real Estate Trust,INE0FDU25010,,Realty,15,14,-1,1374.69,1227.87,-146.81,0,0,1,0,fewer schemes,https://whoholds.com/stock/brookfield-india-real-estate-trust
+2026-10,CMR Green Technologies Limited,INE00WV01027,CMRGREEN,Industrial Products,8,7,-1,91.90,101.14,9.24,0,0,1,0,fewer schemes,https://whoholds.com/stock/cmr-green-technologies
+2026-10,Campus Activewear Ltd,INE278Y01022,CAMPUS,Consumer Durables,10,9,-1,199.18,173.24,-25.94,0,0,1,0,fewer schemes,https://whoholds.com/stock/campus-activewear
+2026-10,Canara HSBC Life Insurance Co Limited,INE01TY01017,CANHLIFE,Insurance,31,30,-1,1525.24,1253.17,-272.06,0,0,1,0,fewer schemes,https://whoholds.com/stock/canara-hsbc-life-insurance-co
+2026-10,Ceigall India Ltd,INE0AG901020,CEIGALL,Construction,5,4,-1,97.09,88.35,-8.74,0,0,1,0,fewer schemes,https://whoholds.com/stock/ceigall-india
+2026-10,Cera Sanitaryware Ltd,INE739E01017,CERA,Consumer Durables,10,9,-1,309.03,263.09,-45.94,0,0,1,0,fewer schemes,https://whoholds.com/stock/cera-sanitaryware
+2026-10,Cholamandalam Investment and Finance Company Ltd,INE121A01024,CHOLAFIN,Finance,60,59,-1,6943.57,6426.30,-517.26,1,0,2,0,fewer schemes,https://whoholds.com/stock/cholamandalam-investment-and-finance-company
+2026-10,Cohance Lifesciences Limited,INE03QK01018,COHANCE,Pharmaceuticals & Biotechnology,35,34,-1,1453.46,1427.47,-25.98,0,0,1,0,fewer schemes,https://whoholds.com/stock/cohance-lifesciences
+2026-10,Creditaccess Grameen Limited,INE741K01010,CREDITACC,Finance,26,25,-1,453.13,324.26,-128.87,0,0,1,0,fewer schemes,https://whoholds.com/stock/creditaccess-grameen
+2026-10,Delhivery Ltd,INE148O01028,DELHIVERY,Transport Services,48,47,-1,5887.94,5495.55,-392.39,0,0,1,0,fewer schemes,https://whoholds.com/stock/delhivery
+2026-10,Devyani International Limited,INE872J01023,DEVYANI,Leisure Services,23,22,-1,309.73,282.98,-26.75,0,0,1,0,fewer schemes,https://whoholds.com/stock/devyani-international
+2026-10,Dhoot Transmission Ltd,INE01NH01023,DHOOTTRANS,Auto Components,14,13,-1,927.52,867.10,-60.42,0,0,1,0,fewer schemes,https://whoholds.com/stock/dhoot-transmission
+2026-10,Diamond Power Infrastructure Ltd,INE989C01038,DIACABS,Electrical Equipment,11,10,-1,487.15,439.59,-47.56,0,0,1,0,fewer schemes,https://whoholds.com/stock/diamond-power-infrastructure
+2026-10,EPL Ltd,INE255A01020,EPL,Industrial Products,6,5,-1,134.74,112.94,-21.81,0,0,1,0,fewer schemes,https://whoholds.com/stock/epl
+2026-10,Emami Ltd,INE548C01032,EMAMILTD,Personal Products,34,33,-1,1375.39,1277.19,-98.20,0,0,1,0,fewer schemes,https://whoholds.com/stock/emami
+2026-10,Five Star Business Finance Limited,INE128S01021,FIVESTAR,Finance,26,25,-1,1219.51,944.90,-274.62,0,0,1,0,fewer schemes,https://whoholds.com/stock/five-star-business-finance
+2026-10,GAIL (India) Ltd,INE129A01019,GAIL,Gas,51,50,-1,5269.86,5006.40,-263.46,0,0,1,0,fewer schemes,https://whoholds.com/stock/gail-india
+2026-10,Galaxy Surfactants Ltd,INE600K01018,GALAXYSURF,Chemicals & Petrochemicals,2,1,-1,15.42,12.81,-2.61,0,0,1,0,fewer schemes,https://whoholds.com/stock/galaxy-surfactants
+2026-10,Gateway Distriparks Ltd,INE079J01017,GATEWAY,Transport Services,9,8,-1,500.48,400.14,-100.34,0,0,1,0,fewer schemes,https://whoholds.com/stock/gateway-distriparks
+2026-10,General Insurance Corporation of India,INE481Y01014,GICRE,Insurance,20,19,-1,172.50,145.39,-27.12,0,0,1,0,fewer schemes,https://whoholds.com/stock/general-insurance-corporation-of-india
+2026-10,Gland Pharma Ltd,INE068V01023,GLAND,Pharmaceuticals & Biotechnology,47,46,-1,6371.66,6626.73,255.07,1,0,2,0,fewer schemes,https://whoholds.com/stock/gland-pharma
+2026-10,Godrej Consumer Products Ltd,INE102D01028,GODREJCP,Personal Products,66,65,-1,4563.69,4703.52,139.84,0,0,1,0,fewer schemes,https://whoholds.com/stock/godrej-consumer-products
+2026-10,HDFC Life Insurance Company Ltd,INE795G01014,HDFCLIFE,Insurance,79,78,-1,7157.93,7219.31,61.37,0,0,1,0,fewer schemes,https://whoholds.com/stock/hdfc-life-insurance-company
+2026-10,HEG Advanced Materials Limited,INE545A01024,HEGAM,Industrial Products,22,21,-1,277.33,282.78,5.44,0,0,1,0,fewer schemes,https://whoholds.com/stock/heg-545a
+2026-10,Hi-Tech Pipes Limited,INE106T01025,,Industrial Products,1,0,-1,4.00,0.00,-4.00,0,0,1,0,no longer held,https://whoholds.com/stock/hi-tech-pipes
+2026-10,Hindustan Zinc Ltd,INE267A01025,HINDZINC,Non - Ferrous Metals,42,41,-1,701.99,564.47,-137.53,0,0,1,0,fewer schemes,https://whoholds.com/stock/hindustan-zinc
+2026-10,Honeywell Automation India Ltd,INE671A01010,HONAUT,Industrial Manufacturing,29,28,-1,1873.88,1634.83,-239.05,0,0,1,0,fewer schemes,https://whoholds.com/stock/honeywell-automation-india
+2026-10,ICICI Life Insurance Limited,INE726G01019,ICICILIFE,Insurance,34,33,-1,2472.88,2313.05,-159.83,0,0,1,0,fewer schemes,https://whoholds.com/stock/icici-prudential-life-insurance-company
+2026-10,ICICI Prudential Asset Management Company Limited,INE346A01027,ICICIAMC,Capital Markets,41,40,-1,2990.57,2536.24,-454.33,0,0,1,0,fewer schemes,https://whoholds.com/stock/icici-prudential-asset-management-company
+2026-10,IPCA Laboratories Limited,INE571A01038,IPCALAB,Pharmaceuticals & Biotechnology,41,40,-1,6687.39,6585.44,-101.94,0,0,1,0,fewer schemes,https://whoholds.com/stock/ipca-laboratories
+2026-10,India Shelter Finance Corporation Limited,INE922K01024,INDIASHLTR,Finance,2,1,-1,17.22,8.30,-8.92,0,0,1,0,fewer schemes,https://whoholds.com/stock/india-shelter-finance-corporation
+2026-10,Indian Bank,INE562A01011,INDIANB,Banks,48,47,-1,4834.08,5191.55,357.47,1,0,2,0,fewer schemes,https://whoholds.com/stock/indian-bank
+2026-10,Infosys Ltd,INE009A01021,INFY INFOSYS,IT - Software,132,131,-1,34404.66,41319.13,6914.47,1,0,2,0,fewer schemes,https://whoholds.com/stock/infosys
+2026-10,JSW Cement Ltd,INE718I01012,JSWCEMENT,Cement & Cement Products,32,31,-1,696.85,656.56,-40.29,1,0,2,0,fewer schemes,https://whoholds.com/stock/jsw-cement
+2026-10,JSW Energy Ltd,INE121E01018,JSWENERGY,Power,51,50,-1,4112.00,4196.46,84.46,0,0,1,0,fewer schemes,https://whoholds.com/stock/jsw-energy
+2026-10,JSW Infrastructure Ltd,INE880J01026,JSWINFRA,Transport Infrastructure,40,39,-1,3805.86,3354.59,-451.27,0,0,1,0,fewer schemes,https://whoholds.com/stock/jsw-infrastructure
+2026-10,Jubilant Foodworks Ltd,INE797F01020,JUBLFOOD,Leisure Services,52,51,-1,3934.63,3635.85,-298.78,0,0,1,0,fewer schemes,https://whoholds.com/stock/jubilant-foodworks
+2026-10,KSB Ltd,INE999A01023,KSB,Industrial Products,17,16,-1,71.08,52.40,-18.68,0,0,1,0,fewer schemes,https://whoholds.com/stock/ksb-999a
+2026-10,Kansai Nerolac Paints Ltd,INE531A01024,KANSAINER,Consumer Durables,11,10,-1,87.96,77.15,-10.82,0,0,1,0,fewer schemes,https://whoholds.com/stock/kansai-nerolac-paints
+2026-10,Kwality Wall’s (India) Limited,INE2KCE01013,KWIL,Food Products,9,8,-1,11.94,11.15,-0.79,0,0,1,0,fewer schemes,https://whoholds.com/stock/kwality-wall-s-india
+2026-10,L&T Finance Ltd,INE498L01015,LTF,Finance,40,39,-1,1577.25,1525.58,-51.67,0,0,1,0,fewer schemes,https://whoholds.com/stock/l-t-finance
+2026-10,LT Foods Limited,INE818H01020,LTFOODS,Agricultural Food & other Products,20,19,-1,428.25,405.68,-22.57,0,0,1,0,fewer schemes,https://whoholds.com/stock/lt-foods
+2026-10,Laser Power and Infra Limited,INE17IR01028,LASERPOWER,Industrial Products,2,1,-1,63.89,29.90,-33.99,0,0,1,0,fewer schemes,https://whoholds.com/stock/laser-power-infra
+2026-10,Lodha Developers Limited,INE670K01029,LODHA,Realty,32,31,-1,418.20,398.74,-19.45,0,0,1,0,fewer schemes,https://whoholds.com/stock/lodha-developers
+2026-10,Lupin Ltd,INE326A01037,LUPIN,Pharmaceuticals & Biotechnology,64,63,-1,6534.47,6470.71,-63.76,0,0,1,0,fewer schemes,https://whoholds.com/stock/lupin
+2026-10,Mahindra & Mahindra Ltd,INE101A01026,M&M MM,Automobiles,121,120,-1,27575.37,27028.53,-546.85,0,0,1,0,fewer schemes,https://whoholds.com/stock/mahindra-mahindra
+2026-10,Manappuram Finance Ltd,INE522D01027,MANAPPURAM,Finance,28,27,-1,1094.34,993.30,-101.04,0,0,1,0,fewer schemes,https://whoholds.com/stock/manappuram-finance
+2026-10,Mankind Pharma Ltd,INE634S01028,MANKIND,Pharmaceuticals & Biotechnology,37,36,-1,2639.76,2482.63,-157.14,1,0,2,0,fewer schemes,https://whoholds.com/stock/mankind-pharma
+2026-10,Moneyview Ltd,INE0PTN01011,MONEYVIEW,Financial Technology (Fintech),12,11,-1,106.74,339.44,232.70,2,0,3,0,fewer schemes,https://whoholds.com/stock/moneyview-a
+2026-10,Nestle India Ltd,INE239A01024,NESTLEIND,Food Products,71,70,-1,3266.77,2898.31,-368.47,1,0,2,0,fewer schemes,https://whoholds.com/stock/nestle-india
+2026-10,Novartis India Ltd,INE234A01025,EVONILE,Pharmaceuticals & Biotechnology,3,2,-1,24.00,19.09,-4.91,0,0,1,0,fewer schemes,https://whoholds.com/stock/novartis-india
+2026-10,Orient Electric Ltd,INE142Z01019,ORIENTELEC,Consumer Durables,5,4,-1,141.44,148.00,6.56,0,0,1,0,fewer schemes,https://whoholds.com/stock/orient-electric
+2026-10,Patel Engineering Ltd,INE244B01030,PATELENG,Construction,1,0,-1,4.51,0.00,-4.51,0,0,1,0,no longer held,https://whoholds.com/stock/patel-engineering
+2026-10,Popular Vehicles and Services Limited,INE772T01024,PVSL,Automobiles,4,3,-1,65.80,62.22,-3.58,0,0,1,0,fewer schemes,https://whoholds.com/stock/popular-vehicles-and-services
+2026-10,RBL Bank Limited,INE976G01028,RBLBANK,Banks,39,38,-1,998.85,817.74,-181.11,1,0,2,0,fewer schemes,https://whoholds.com/stock/rbl-bank
+2026-10,REC Limited,INE020B01018,RECLTD,Finance,34,33,-1,798.05,775.95,-22.10,0,0,1,0,fewer schemes,https://whoholds.com/stock/rec
+2026-10,Rainbow Childrens Medicare Limited,INE961O01016,RAINBOW,Healthcare Services,22,21,-1,518.08,445.11,-72.96,0,0,1,0,fewer schemes,https://whoholds.com/stock/rainbow-childrens-medicare
+2026-10,Redington Limited,INE891D01026,REDINGTON,Commercial Services & Supplies,24,23,-1,2189.13,1717.18,-471.95,0,0,1,0,fewer schemes,https://whoholds.com/stock/redington
+2026-10,SBFC Finance Ltd,INE423Y01016,SBFC,Finance,6,5,-1,793.78,777.50,-16.29,0,0,1,0,fewer schemes,https://whoholds.com/stock/sbfc-finance
+2026-10,SBI Cards & Payment Services Ltd,INE018E01016,SBICARD,Finance,32,31,-1,828.06,867.65,39.60,2,0,3,0,fewer schemes,https://whoholds.com/stock/sbi-cards-payment-services
+2026-10,SBI Funds Management Limited,INE640G01020,SBIFUNDS,Capital Markets,12,11,-1,898.58,1013.70,115.12,2,0,3,0,fewer schemes,https://whoholds.com/stock/sbi-funds-management
+2026-10,SKF India (Industrial) Ltd,INE2J8701016,SKFINDUS,Industrial Products,16,15,-1,2583.03,2220.49,-362.54,0,0,1,0,fewer schemes,https://whoholds.com/stock/skf-india-industrial
+2026-10,Seshaasai Technologies Limited,INE04VU01023,STYL,Financial Technology (Fintech),3,2,-1,95.51,68.83,-26.68,0,0,1,0,fewer schemes,https://whoholds.com/stock/seshaasai-technologies
+2026-10,Sonata Software Ltd,INE269A01021,SONATSOFTW,IT - Software,17,16,-1,738.90,611.59,-127.31,0,0,1,0,fewer schemes,https://whoholds.com/stock/sonata-software
+2026-10,Sun TV Network Limited,INE424H01027,SUNTV,Entertainment,21,20,-1,319.70,312.14,-7.56,0,0,1,0,fewer schemes,https://whoholds.com/stock/sun-tv-network
+2026-10,Suzlon Energy Ltd,INE040H01021,SUZLON,Electrical Equipment,35,34,-1,256.06,219.85,-36.21,0,0,1,0,fewer schemes,https://whoholds.com/stock/suzlon-energy
+2026-10,Symbiotec Pharmalab Ltd,INE899I01028,SYMBIOTEC,Pharmaceuticals & Biotechnology,11,10,-1,347.49,296.43,-51.06,0,0,1,0,fewer schemes,https://whoholds.com/stock/symbiotec-pharmalab
+2026-10,Tata Consumer Products Limited,INE192A01025,TATACONSUM,Agricultural Food & other Products,59,58,-1,3416.91,3743.58,326.67,0,0,1,0,fewer schemes,https://whoholds.com/stock/tata-consumer-products
+2026-10,Tata Motors Ltd,INE1TAE01010,TMCV TATAMOTORS,"Agricultural, Commercial & Construction Vehicles",67,66,-1,7682.14,7450.60,-231.54,0,0,1,0,fewer schemes,https://whoholds.com/stock/tata-motors
+2026-10,Tempsens Instruments (India) Limited,INE1KZI01025,TEMPSENS,Industrial Manufacturing,4,3,-1,27.11,24.44,-2.67,0,0,1,0,fewer schemes,https://whoholds.com/stock/tempsens-instruments-india
+2026-10,Tenneco Clean Air India Ltd,INE19RI01016,TENNIND,Auto Components,42,41,-1,1831.98,1610.75,-221.22,0,0,1,0,fewer schemes,https://whoholds.com/stock/tenneco-clean-air-india
+2026-10,The Great Eastern Shipping Company Limited,INE017A01032,GESHIP,Transport Services,28,27,-1,1032.73,987.48,-45.26,0,0,1,0,fewer schemes,https://whoholds.com/stock/great-eastern-shipping-company
+2026-10,The India Cements Limited,INE383A01012,INDIACEM,Cement & Cement Products,19,18,-1,118.14,54.48,-63.67,0,0,1,0,fewer schemes,https://whoholds.com/stock/india-cements
+2026-10,Tinna Rubber and Infrastructure Limited,INE015C01016,TINNARUBR,Industrial Products,2,1,-1,17.15,7.39,-9.76,0,0,1,0,fewer schemes,https://whoholds.com/stock/tinna-rubber-and-infrastructure
+2026-10,Titagarh Rail Systems Limited,INE615H01020,TITAGARH,Industrial Manufacturing,25,24,-1,575.38,449.49,-125.90,0,0,1,0,fewer schemes,https://whoholds.com/stock/titagarh-rail-systems
+2026-10,Torrent Power Ltd,INE813H01021,TORNTPOWER,Power,43,42,-1,6501.50,6120.19,-381.32,0,0,1,0,fewer schemes,https://whoholds.com/stock/torrent-power
+2026-10,Trent Ltd,INE849A01020,TRENT,Retailing,66,65,-1,5225.62,5957.86,732.24,0,0,1,0,fewer schemes,https://whoholds.com/stock/trent
+2026-10,Triveni Power Transmission Limited,INE2WKE01011,TRIVENIPT,Industrial Manufacturing,3,2,-1,166.83,140.73,-26.11,0,0,0,1,fewer schemes,https://whoholds.com/stock/triveni-power-transmission
+2026-10,Uniparts India Ltd,INE244O01017,UNIPARTS,Auto Components,2,1,-1,22.52,14.03,-8.49,0,0,1,0,fewer schemes,https://whoholds.com/stock/uniparts-india
+2026-10,United Spirits Ltd,INE854D01024,UNITDSPR,Beverages,66,65,-1,6190.50,5989.69,-200.82,0,0,1,0,fewer schemes,https://whoholds.com/stock/united-spirits
+2026-10,Voltas Ltd,INE226A01021,VOLTAS,Consumer Durables,43,42,-1,1260.31,1168.61,-91.70,0,0,1,0,fewer schemes,https://whoholds.com/stock/voltas
+2026-10,Waaree Energies Limited,INE377N01017,WAAREEENER,Electrical Equipment,22,21,-1,62.44,55.45,-6.98,0,0,1,0,fewer schemes,https://whoholds.com/stock/waaree-energies
+2026-10,Wework India Management Limited,INE085001019,WEWORK,Commercial Services & Supplies,13,12,-1,741.75,705.08,-36.67,0,0,1,0,fewer schemes,https://whoholds.com/stock/wework-india-management
+2026-10,AU Small Finance Bank Ltd,INE949L01017,AUBANK,Banks,57,55,-2,6775.76,5901.83,-873.93,0,0,2,0,fewer schemes,https://whoholds.com/stock/au-small-finance-bank
+2026-10,Adani Ports and Special Economic Zone Ltd,INE742F01042,ADANIPORTS,Transport Infrastructure,66,64,-2,7753.64,8173.81,420.18,0,0,2,0,fewer schemes,https://whoholds.com/stock/adani-ports-and-special-economic-zone
+2026-10,Alembic Pharmaceuticals Limited,INE901L01018,APLLTD,Pharmaceuticals & Biotechnology,11,9,-2,461.73,436.93,-24.80,0,0,2,0,fewer schemes,https://whoholds.com/stock/alembic-pharmaceuticals
+2026-10,Alok Industries Ltd,INE270A01029,ALOKINDS,Textiles & Apparels,2,0,-2,0.02,0.00,-0.02,0,0,0,2,no longer held,https://whoholds.com/stock/alok-industries
+2026-10,Anthem Biosciences Limited,INE0CZ201020,ANTHEM,Pharmaceuticals & Biotechnology,38,36,-2,1999.23,1891.22,-108.01,0,0,2,0,fewer schemes,https://whoholds.com/stock/anthem-biosciences
+2026-10,Can Fin Homes Ltd,INE477A01020,CANFINHOME,Finance,21,19,-2,189.41,127.73,-61.68,1,0,3,0,fewer schemes,https://whoholds.com/stock/can-fin-homes
+2026-10,Cochin Shipyard Ltd,INE704P01025,COCHINSHIP,Industrial Manufacturing,27,25,-2,144.57,81.72,-62.85,0,0,2,0,fewer schemes,https://whoholds.com/stock/cochin-shipyard
+2026-10,Dabur India Ltd,INE016A01026,DABUR,Personal Products,41,39,-2,3337.58,3337.05,-0.53,0,0,2,0,fewer schemes,https://whoholds.com/stock/dabur-india
+2026-10,Dalmia Bharat Limited,INE00R701025,DALBHARAT,Cement & Cement Products,24,22,-2,1626.29,857.41,-768.88,0,0,2,0,fewer schemes,https://whoholds.com/stock/dalmia-bharat
+2026-10,Fortis Healthcare Limited,INE061F01013,FORTIS,Healthcare Services,51,49,-2,5082.07,5047.35,-34.72,1,1,4,0,fewer schemes,https://whoholds.com/stock/fortis-healthcare
+2026-10,Global Health Limited,INE474Q01031,MEDANTA,Healthcare Services,33,31,-2,1164.59,1102.22,-62.37,0,0,2,0,fewer schemes,https://whoholds.com/stock/global-health
+2026-10,HDFC Bank Ltd,INE040A01034,HDFCBANK,Banks,161,159,-2,125475.90,123416.90,-2059.00,0,0,2,0,fewer schemes,https://whoholds.com/stock/hdfc-bank
+2026-10,Hero MotoCorp Ltd,INE158A01026,HEROMOTOCO,Automobiles,69,67,-2,3421.24,3561.28,140.04,1,0,3,0,fewer schemes,https://whoholds.com/stock/hero-motocorp
+2026-10,Home First Finance Company India Ltd,INE481N01025,HOMEFIRST,Finance,28,26,-2,1242.49,1213.96,-28.53,0,0,2,0,fewer schemes,https://whoholds.com/stock/home-first-finance-company-india
+2026-10,Kotak Mahindra Bank Ltd,INE237A01036,KOTAKBANK,Banks,147,145,-2,55460.50,60139.16,4678.66,3,0,5,0,fewer schemes,https://whoholds.com/stock/kotak-mahindra-bank-237a
+2026-10,Maruti Suzuki India Limited,INE585B01010,MARUTI,Automobiles,129,127,-2,24528.33,23974.05,-554.28,1,0,3,0,fewer schemes,https://whoholds.com/stock/maruti-suzuki-india
+2026-10,Max Financial Services Ltd,INE180A01020,MFSL,Insurance,58,56,-2,7117.89,6285.99,-831.90,0,0,2,0,fewer schemes,https://whoholds.com/stock/max-financial-services
+2026-10,Motherson Sumi Wiring India Ltd,INE0FS801015,MSUMI,Auto Components,34,32,-2,1287.09,1332.14,45.04,0,0,2,0,fewer schemes,https://whoholds.com/stock/motherson-sumi-wiring-india
+2026-10,National Aluminium Company Ltd,INE139A01034,NATIONALUM,Non - Ferrous Metals,43,41,-2,581.11,565.41,-15.70,0,0,2,0,fewer schemes,https://whoholds.com/stock/national-aluminium-company
+2026-10,Power Finance Corporation Ltd,INE134E01011,PFC,Finance,60,58,-2,2591.28,2497.92,-93.37,0,0,2,0,fewer schemes,https://whoholds.com/stock/power-finance-corporation
+2026-10,Power Grid Corporation of India Ltd,INE752E01010,POWERGRID,Power,85,83,-2,17631.29,17935.26,303.97,0,0,2,0,fewer schemes,https://whoholds.com/stock/power-grid-corporation-of-india
+2026-10,Premier Energies Limited,INE0BS701011,PREMIERENE,Electrical Equipment,27,25,-2,317.70,293.04,-24.66,0,0,2,0,fewer schemes,https://whoholds.com/stock/premier-energies
+2026-10,SBI Life Insurance Company Ltd,INE123W01016,SBILIFE,Insurance,94,92,-2,12779.15,12599.43,-179.72,0,0,2,0,fewer schemes,https://whoholds.com/stock/sbi-life-insurance-company
+2026-10,SRF Ltd,INE647A01010,SRF,Chemicals & Petrochemicals,45,43,-2,2559.15,2524.81,-34.34,0,0,2,0,fewer schemes,https://whoholds.com/stock/srf
+2026-10,Shriram Finance Ltd,INE721A01047,SHRIRAMFIN,Finance,85,83,-2,7713.15,6620.34,-1092.82,1,0,3,0,fewer schemes,https://whoholds.com/stock/shriram-finance-721a
+2026-10,Tech Mahindra Ltd,INE669C01036,TECHM,IT - Software,100,98,-2,10015.19,11437.76,1422.57,3,0,5,0,fewer schemes,https://whoholds.com/stock/tech-mahindra
+2026-10,The Jammu & Kashmir Bank Limited,INE168A01041,J&KBANK,Banks,23,21,-2,43.67,31.14,-12.53,0,0,2,0,fewer schemes,https://whoholds.com/stock/jammu-kashmir-bank
+2026-10,Titan Company Ltd,INE280A01028,TITAN,Consumer Durables,92,90,-2,12207.12,11729.57,-477.55,0,0,2,0,fewer schemes,https://whoholds.com/stock/titan-company
+2026-10,Ashok Leyland Ltd,INE208A01029,ASHOKLEY,"Agricultural, Commercial & Construction Vehicles",53,50,-3,2066.43,1949.82,-116.61,1,0,4,0,fewer schemes,https://whoholds.com/stock/ashok-leyland
+2026-10,Bajaj Auto Ltd,INE917I01010,BAJAJ-AUTO,Automobiles,91,88,-3,8454.44,7443.06,-1011.38,2,0,5,0,fewer schemes,https://whoholds.com/stock/bajaj-auto
+2026-10,Bajaj Finserv Ltd,INE918I01026,BAJAJFINSV,Finance,74,71,-3,6916.71,6621.89,-294.82,0,0,3,0,fewer schemes,https://whoholds.com/stock/bajaj-finserv
+2026-10,Container Corporation of India Ltd,INE111A01025,CONCOR,Transport Services,40,37,-3,1368.56,1270.72,-97.84,0,0,3,0,fewer schemes,https://whoholds.com/stock/container-corporation-of-india
+2026-10,DLF Ltd,INE271C01023,DLF,Realty,59,56,-3,7032.10,8343.68,1311.58,0,0,3,0,fewer schemes,https://whoholds.com/stock/dlf
+2026-10,Equitas Small Finance Bank Ltd,INE063P01018,EQUITASBNK,Banks,20,17,-3,1962.60,1254.65,-707.95,0,0,3,0,fewer schemes,https://whoholds.com/stock/equitas-small-finance-bank
+2026-10,Hindalco Industries Ltd,INE038A01020,HINDALCO,Non - Ferrous Metals,83,80,-3,7745.25,7482.52,-262.73,0,0,3,0,fewer schemes,https://whoholds.com/stock/hindalco-industries
+2026-10,Oil & Natural Gas Corporation Ltd,INE213A01029,ONGC,Oil,85,82,-3,7243.77,6711.42,-532.35,1,0,4,0,fewer schemes,https://whoholds.com/stock/oil-natural-gas-corporation
+2026-10,Atul Ltd,INE100A01010,ATUL,Chemicals & Petrochemicals,31,27,-4,1076.75,899.18,-177.57,0,0,4,0,fewer schemes,https://whoholds.com/stock/atul
+2026-10,AvenuesAI Limited,INE483S01020,,Financial Technology (Fintech),4,0,-4,0.53,0.00,-0.53,0,0,0,4,no longer held,https://whoholds.com/stock/infibeam-avenues
+2026-10,FSN E-Commerce Ventures Ltd,INE388Y01029,NYKAA,Retailing,66,62,-4,6882.19,7404.74,522.55,0,0,4,0,fewer schemes,https://whoholds.com/stock/fsn-e-commerce-ventures
+2026-10,Gujarat Energy Ltd,INE844O01030,GUJENERGY,Gas,22,18,-4,1436.03,1198.61,-237.42,0,0,4,0,fewer schemes,https://whoholds.com/stock/gujarat-energy
+2026-10,Life Insurance Corporation of India,INE0J1Y01017,LICI,Insurance,55,50,-5,8393.56,6974.25,-1419.31,0,0,5,0,fewer schemes,https://whoholds.com/stock/life-insurance-corporation-of-india
+2026-10,One 97 Communications Ltd,INE982J01020,PAYTM,Financial Technology (Fintech),62,55,-7,3763.07,3038.52,-724.54,0,0,7,0,fewer schemes,https://whoholds.com/stock/one-97-communications
+2026-10,GSPL Transmission Ltd,INE1TUG01013,GSPLTRANS,Gas,30,17,-13,324.22,344.06,19.84,0,0,11,2,fewer schemes,https://whoholds.com/stock/gspl-india-transco

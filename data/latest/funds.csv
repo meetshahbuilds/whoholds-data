@@ -1,0 +1,986 @@
+scheme,fund_house_code,category,stocks_held,aum_cr,equity_value_cr,whoholds_url
+SBI Nifty 50 ETF,sbi,ETF,50,212777.23,207220.24,https://whoholds.com/fund/sbi-nifty-50-etf
+Parag Parikh Flexi Cap Fund,ppfas,Flexi Cap,56,147064.47,112439.65,https://whoholds.com/fund/parag-parikh-flexi-cap-fund
+SBI BSE Sensex ETF,sbi,ETF,30,121078.56,119507.18,https://whoholds.com/fund/sbi-bse-sensex-etf
+HDFC Flexi Cap Fund,hdfc,Flexi Cap,83,110925.07,105369.67,https://whoholds.com/fund/hdfc-flexi-cap-fund
+HDFC Balanced Advantage Fund,hdfc,Hybrid,171,106770.38,74923.09,https://whoholds.com/fund/hdfc-balanced-advantage-fund
+HDFC Mid Cap Fund,hdfc,Mid Cap,79,105346.18,93759.33,https://whoholds.com/fund/hdfc-mid-cap-fund
+SBI Aggressive Hybrid Fund,sbi,Hybrid,44,83250.73,64021.62,https://whoholds.com/fund/sbi-aggressive-hybrid-fund
+Nippon India Small Cap Fund,nippon,Small Cap,260,80840.60,74883.09,https://whoholds.com/fund/nippon-india-small-cap-fund
+Kotak Arbitrage Fund,kotak,Arbitrage,195,74962.54,-256.14,https://whoholds.com/fund/kotak-arbitrage-fund
+UTI Nifty 50 ETF,uti,ETF,50,72547.01,69623.41,https://whoholds.com/fund/uti-nifty-50-etf
+Kotak Mid Cap Fund,kotak,Mid Cap,70,69654.80,65656.46,https://whoholds.com/fund/kotak-mid-cap-fund
+Nippon India ETF Nifty 50 Bees,nippon,ETF,50,66345.76,68016.65,https://whoholds.com/fund/nippon-india-etf-nifty-50-bees
+UTI BSE Sensex ETF,uti,ETF,30,56503.19,54460.53,https://whoholds.com/fund/uti-bse-sensex-etf
+Nippon India Multi Cap Fund,nippon,Multi Cap,123,55565.94,51279.52,https://whoholds.com/fund/nippon-india-multi-cap-fund
+Kotak Flexi Cap Fund,kotak,Flexi Cap,55,54881.03,52310.23,https://whoholds.com/fund/kotak-flexi-cap-fund
+SBI Large Cap Fund,sbi,Large Cap,54,54695.81,51217.04,https://whoholds.com/fund/sbi-large-cap-fund
+Nippon India Large Cap Fund,nippon,Large Cap,68,53646.10,50963.53,https://whoholds.com/fund/nippon-india-large-cap-fund
+Nippon India Growth Mid Cap Fund,nippon,Mid Cap,101,51138.15,48830.64,https://whoholds.com/fund/nippon-india-growth-mid-cap-fund
+SBI Focused Fund,sbi,Focused,25,50167.35,41163.85,https://whoholds.com/fund/sbi-focused-fund
+SBI Contra Fund,sbi,Contra,86,47464.77,37914.40,https://whoholds.com/fund/sbi-contra-fund
+SBI Arbitrage Fund,sbi,Arbitrage,199,46866.99,35199.52,https://whoholds.com/fund/sbi-arbitrage-fund
+Mirae Asset Large & Midcap Fund,mirae,Large & Mid Cap,80,44975.97,41947.55,https://whoholds.com/fund/mirae-asset-large-midcap-fund
+ICICI Prudential Nifty 50 ETF,icici,ETF,50,43810.26,42733.63,https://whoholds.com/fund/icici-prudential-nifty-50-etf
+SBI Large and Midcap Fund,sbi,Large & Mid Cap,86,41910.30,38166.41,https://whoholds.com/fund/sbi-large-and-midcap-fund
+SBI Balanced Advantage Fund,sbi,Hybrid,86,41731.30,27882.65,https://whoholds.com/fund/sbi-balanced-advantage-fund
+HDFC Small Cap Fund,hdfc,Small Cap,88,41670.43,35137.63,https://whoholds.com/fund/hdfc-small-cap-fund
+Motilal Oswal Midcap Fund,motilaloswal,Mid Cap,30,40809.17,41292.16,https://whoholds.com/fund/motilal-oswal-midcap-fund
+HDFC Large Cap Fund,hdfc,Large Cap,45,39519.32,35999.44,https://whoholds.com/fund/hdfc-large-cap-fund
+Mirae Asset Large Cap Fund,mirae,Large Cap,70,38047.36,35180.88,https://whoholds.com/fund/mirae-asset-large-cap-fund
+quant Small Cap Fund,quant,Small Cap,104,35053.68,31408.43,https://whoholds.com/fund/quant-small-cap-fund
+ICICI Prudential Arbitrage Fund,icici,Arbitrage,182,34615.44,25312.08,https://whoholds.com/fund/icici-prudential-arbitrage-fund
+Axis Midcap Fund,axis,Mid Cap,84,34576.14,30260.44,https://whoholds.com/fund/axis-midcap-fund
+ICICI Prudential Large & Mid Cap Fund,icici,Large & Mid Cap,120,32638.25,30971.94,https://whoholds.com/fund/icici-prudential-large-mid-cap-fund
+Axis ELSS- Tax Saver Fund,axis,ELSS (Tax Saver),71,32143.76,29629.67,https://whoholds.com/fund/axis-elss-tax-saver-fund
+ICICI Prudential BSE Sensex ETF,icici,ETF,30,32129.66,31609.22,https://whoholds.com/fund/icici-prudential-bse-sensex-etf
+Kotak Large & Mid Cap Fund,kotak,Large & Mid Cap,67,31891.46,30107.07,https://whoholds.com/fund/kotak-large-mid-cap-fund
+SBI ELSS Tax Saver Fund,sbi,ELSS (Tax Saver),89,31724.49,29165.65,https://whoholds.com/fund/sbi-elss-tax-saver-fund
+Axis Large Cap Fund,axis,Large Cap,47,31015.29,27502.98,https://whoholds.com/fund/axis-large-cap-fund
+Axis Small Cap Fund,axis,Small Cap,127,30704.89,27707.93,https://whoholds.com/fund/axis-small-cap-fund
+Kotak Multi Cap Fund,kotak,Multi Cap,72,29878.05,29881.89,https://whoholds.com/fund/kotak-multi-cap-fund
+HDFC Large & Mid Cap Fund .,hdfc,Large & Mid Cap,241,29864.25,27831.90,https://whoholds.com/fund/hdfc-large-mid-cap-fund
+Aditya Birla Sun Life Large Cap Fund,absl,Large Cap,70,29442.57,27706.17,https://whoholds.com/fund/aditya-birla-sun-life-large-cap-fund
+UTI Nifty 50 Index Fund,uti,Index Fund,50,29284.79,28075.26,https://whoholds.com/fund/uti-nifty-50-index-fund
+Nippon India ETF BSE Sensex,nippon,ETF,30,28247.21,29287.00,https://whoholds.com/fund/nippon-india-etf-bse-sensex
+Aditya Birla Sun Life Flexi Cap Fund,absl,Flexi Cap,84,28241.20,27563.50,https://whoholds.com/fund/aditya-birla-sun-life-flexi-cap-fund
+HDFC Focused Fund,hdfc,Focused,29,27716.14,25159.06,https://whoholds.com/fund/hdfc-focused-fund
+Aditya Birla Sun Life Arbitrage Fund,absl,Arbitrage,183,27070.58,18090.79,https://whoholds.com/fund/aditya-birla-sun-life-arbitrage-fund
+Mirae Asset ELSS Tax Saver Fund,mirae,ELSS (Tax Saver),69,26128.14,24043.68,https://whoholds.com/fund/mirae-asset-elss-tax-saver-fund
+Canara Robeco Large And Mid Cap Fund,canararobeco,Large & Mid Cap,112,25850.36,23950.65,https://whoholds.com/fund/canara-robeco-large-and-mid-cap-fund
+HDFC Arbitrage Fund,hdfc,Arbitrage,172,25148.62,17516.40,https://whoholds.com/fund/hdfc-arbitrage-fund
+Tata Arbitrage Fund,tata,Arbitrage,151,24673.67,-89.09,https://whoholds.com/fund/tata-arbitrage-fund
+ICICI Prudential Flexi Cap Fund,icici,Flexi Cap,74,24585.71,24427.61,https://whoholds.com/fund/icici-prudential-flexi-cap-fund
+SBI Midcap Fund,sbi,Mid Cap,56,24261.59,21497.50,https://whoholds.com/fund/sbi-midcap-fund
+SBI MultiCap Fund,sbi,Multi Cap,71,24131.73,22198.82,https://whoholds.com/fund/sbi-multicap-fund
+HDFC Nifty 50 Index Fund,hdfc,Index Fund,50,23710.13,22733.44,https://whoholds.com/fund/hdfc-nifty-50-index-fund
+UTI - Flexi Cap Fund.,uti,Flexi Cap,56,23664.48,21825.15,https://whoholds.com/fund/uti-flexi-cap-fund
+SBI Flexicap Fund,sbi,Flexi Cap,61,22863.04,20379.68,https://whoholds.com/fund/sbi-flexicap-fund
+HDFC Aggressive Hybrid Fund .,hdfc,Hybrid,63,22245.89,15415.16,https://whoholds.com/fund/hdfc-aggressive-hybrid-fund
+DSP Small Cap Fund,dsp,Small Cap,85,20856.57,17807.35,https://whoholds.com/fund/dsp-small-cap-fund
+SBI Multi Asset Allocation Fund,sbi,Hybrid,80,20580.37,10316.11,https://whoholds.com/fund/sbi-multi-asset-allocation-fund
+HDFC Multi Cap Fund,hdfc,Multi Cap,117,20439.05,18800.35,https://whoholds.com/fund/hdfc-multi-cap-fund
+Cpse ETF,nippon,ETF,11,19406.01,18124.07,https://whoholds.com/fund/cpse-etf
+Motilal Oswal Large and Midcap Fund,motilaloswal,Large & Mid Cap,34,19249.51,19552.31,https://whoholds.com/fund/motilal-oswal-large-and-midcap-fund
+Edelweiss Mid Cap Fund,edelweiss,Mid Cap,106,19084.30,18663.79,https://whoholds.com/fund/edelweiss-mid-cap-fund
+Kotak Small Cap Fund,kotak,Small Cap,79,19028.91,18929.93,https://whoholds.com/fund/kotak-small-cap-fund
+ICICI Prudential Multi Cap Fund,icici,Multi Cap,169,18973.04,18381.92,https://whoholds.com/fund/icici-prudential-multi-cap-fund
+DSP Large & Mid Cap Fund,dsp,Large & Mid Cap,72,18128.97,21066.23,https://whoholds.com/fund/dsp-large-mid-cap-fund
+ICICI Prudential Focused Fund,icici,Focused,29,17696.43,16237.33,https://whoholds.com/fund/icici-prudential-focused-fund
+"Nippon India Multi Asset Allocation Fund (An open ended scheme investing in Equity, Debt and Exchange Traded Commodity Derivatives and Gold ETF & Silver ETF)",nippon,Hybrid,90,17454.27,10687.62,https://whoholds.com/fund/nippon-india-multi-asset-allocation-fund-an-open-ended-scheme-investing-in-equity-debt-and-exchange-traded-commodity-derivatives-and-gold-etf-silver-etf
+Kotak Balanced Advantage Fund,kotak,Hybrid,147,17304.44,10815.91,https://whoholds.com/fund/kotak-balanced-advantage-fund
+Nippon India Arbitrage Fund,nippon,Arbitrage,164,17157.34,12271.47,https://whoholds.com/fund/nippon-india-arbitrage-fund
+Axis Large & Mid Cap Fund,axis,Large & Mid Cap,87,16880.62,14826.96,https://whoholds.com/fund/axis-large-mid-cap-fund
+Canara Robeco Large Cap Fund,canararobeco,Large Cap,62,16879.43,15847.17,https://whoholds.com/fund/canara-robeco-large-cap-fund
+DSP ELSS Tax Saver Fund,dsp,ELSS (Tax Saver),58,16505.22,15384.07,https://whoholds.com/fund/dsp-elss-tax-saver-fund
+HDFC ELSS - Tax Saver Fund .,hdfc,ELSS (Tax Saver),61,15818.41,14942.92,https://whoholds.com/fund/hdfc-elss-tax-saver-fund
+Kotak Multi Asset Allocation Fund,kotak,Hybrid,70,15047.64,10714.96,https://whoholds.com/fund/kotak-multi-asset-allocation-fund
+Edelweiss Arbitrage Fund,edelweiss,Arbitrage,168,14904.05,9857.53,https://whoholds.com/fund/edelweiss-arbitrage-fund
+Nippon India ELSS Tax Saver Fund,nippon,ELSS (Tax Saver),62,14730.08,13806.88,https://whoholds.com/fund/nippon-india-elss-tax-saver-fund
+Aditya Birla Sun Life ELSS Tax Saver Fund,absl,ELSS (Tax Saver),65,14476.27,13218.74,https://whoholds.com/fund/aditya-birla-sun-life-elss-tax-saver-fund
+Canara Robeco Small Cap Fund,canararobeco,Small Cap,98,14356.36,12531.15,https://whoholds.com/fund/canara-robeco-small-cap-fund
+ICICI Prudential ELSS – Tax Saver Fund,icici,ELSS (Tax Saver),85,14107.30,12958.47,https://whoholds.com/fund/icici-prudential-elss-tax-saver-fund
+SBI Nifty Index Fund,sbi,Index Fund,50,13870.55,13585.15,https://whoholds.com/fund/sbi-nifty-index-fund
+Axis Flexi Cap Fund,axis,Flexi Cap,66,13587.90,11953.21,https://whoholds.com/fund/axis-flexi-cap-fund
+quant ELSS Tax Saver Fund,quant,ELSS (Tax Saver),33,13377.01,11704.32,https://whoholds.com/fund/quant-elss-tax-saver-fund
+ICICI Prudential Technology Fund,icici,Sectoral / Thematic,63,13265.23,11574.55,https://whoholds.com/fund/icici-prudential-technology-fund
+Edelweiss Balanced Advantage Fund,edelweiss,Hybrid,107,13230.35,10196.36,https://whoholds.com/fund/edelweiss-balanced-advantage-fund
+Tata Small Cap Fund,tata,Small Cap,65,12908.63,12264.43,https://whoholds.com/fund/tata-small-cap-fund
+ICICI Prudential India Opportunities Fund,icici,Sectoral / Thematic,68,12478.59,34969.75,https://whoholds.com/fund/icici-prudential-india-opportunities-fund
+UTI - Mid Cap Fund,uti,Mid Cap,80,12421.44,11527.48,https://whoholds.com/fund/uti-mid-cap-fund
+DSP Flexi Cap Fund,dsp,Flexi Cap,68,12312.97,11415.81,https://whoholds.com/fund/dsp-flexi-cap-fund
+UTI - Large Cap Fund,uti,Large Cap,66,12097.92,10933.23,https://whoholds.com/fund/uti-large-cap-fund
+DSP Aggressive Hybrid Fund,dsp,Hybrid,48,11762.94,8505.26,https://whoholds.com/fund/dsp-aggressive-hybrid-fund
+Axis Multicap Fund,axis,Multi Cap,108,11430.26,11423.89,https://whoholds.com/fund/axis-multicap-fund
+Franklin India Focused Equity Fund,franklin,Focused,30,11337.43,9834.98,https://whoholds.com/fund/franklin-india-focused-equity-fund
+Canara Robeco Aggressive Hybrid Fund,canararobeco,Hybrid,72,11272.77,8531.09,https://whoholds.com/fund/canara-robeco-aggressive-hybrid-fund
+UTI - Arbitrage Fund,uti,Arbitrage,150,11248.89,7182.66,https://whoholds.com/fund/uti-arbitrage-fund
+ICICI Prudential Banking & Financial Services Fund,icici,Sectoral / Thematic,50,11188.05,10458.84,https://whoholds.com/fund/icici-prudential-banking-financial-services-fund
+Axis Focused Fund,axis,Focused,27,11180.70,9828.68,https://whoholds.com/fund/axis-focused-fund
+HDFC Defence Fund,hdfc,Sectoral / Thematic,27,11128.23,11025.19,https://whoholds.com/fund/hdfc-defence-fund
+SBI Banking And Financial Services Fund,sbi,Sectoral / Thematic,38,10818.37,9632.26,https://whoholds.com/fund/sbi-banking-and-financial-services-fund
+DSP Multi Asset Allocation Fund,dsp,Hybrid,51,10741.54,4502.99,https://whoholds.com/fund/dsp-multi-asset-allocation-fund
+Kotak Large Cap Fund,kotak,Large Cap,60,10740.07,9892.04,https://whoholds.com/fund/kotak-large-cap-fund
+HDFC Children's Fund,hdfc,Solution-Oriented,62,10583.58,7222.94,https://whoholds.com/fund/hdfc-children-s-fund
+HDFC Manufacturing Fund,hdfc,Sectoral / Thematic,88,10559.19,9371.26,https://whoholds.com/fund/hdfc-manufacturing-fund
+Kotak Equity Savings Fund,kotak,Hybrid,97,10517.78,3880.15,https://whoholds.com/fund/kotak-equity-savings-fund
+Axis Arbitrage Fund,axis,Arbitrage,150,10421.76,7087.09,https://whoholds.com/fund/axis-arbitrage-fund
+SBI Conservative Hybrid Fund,sbi,Hybrid,43,10194.97,2348.97,https://whoholds.com/fund/sbi-conservative-hybrid-fund
+Bharat 22 ETF,icici,ETF,22,10057.09,9529.36,https://whoholds.com/fund/bharat-22-etf
+ICICI Prudential Nifty Next 50 Index Fund,icici,Index Fund,50,9921.25,9739.77,https://whoholds.com/fund/icici-prudential-nifty-next-50-index-fund
+Aditya Birla Sun Life Balanced Advantage Fund,absl,Hybrid,100,9894.88,7790.83,https://whoholds.com/fund/aditya-birla-sun-life-balanced-advantage-fund
+Nippon India Balanced Advantage Fund,nippon,Hybrid,72,9855.47,6903.13,https://whoholds.com/fund/nippon-india-balanced-advantage-fund
+Tata Digital India Fund,tata,Sectoral / Thematic,50,9828.79,9990.54,https://whoholds.com/fund/tata-digital-india-fund
+"Nippon India Flexi Cap Fund (An open ended dynamic equity scheme investing across large cap, mid cap, small cap stocks)",nippon,Flexi Cap,86,9655.71,8915.45,https://whoholds.com/fund/nippon-india-flexi-cap-fund-an-open-ended-dynamic-equity-scheme-investing-across-large-cap-mid-cap-small-cap-stocks
+ICICI Prudential Small Cap Fund,icici,Small Cap,118,9651.48,9459.41,https://whoholds.com/fund/icici-prudential-small-cap-fund
+UTI Value Fund,uti,Value,65,9536.71,8962.47,https://whoholds.com/fund/uti-value-fund
+Franklin India Opportunities Fund,franklin,Sectoral / Thematic,49,9526.60,8700.60,https://whoholds.com/fund/franklin-india-opportunities-fund
+Mirae Asset Aggressive Hybrid Fund,mirae,Hybrid,84,9512.39,7212.58,https://whoholds.com/fund/mirae-asset-aggressive-hybrid-fund
+Nippon India Pharma Fund,nippon,Sectoral / Thematic,37,9271.70,9051.24,https://whoholds.com/fund/nippon-india-pharma-fund
+Kotak Aggressive Hybrid Fund,kotak,Hybrid,59,9212.32,6726.88,https://whoholds.com/fund/kotak-aggressive-hybrid-fund
+Nippon India Value Fund,nippon,Value,89,8975.78,7972.23,https://whoholds.com/fund/nippon-india-value-fund
+Nippon India ETF Nifty Next 50 Junior Bees,nippon,ETF,50,8729.34,8535.17,https://whoholds.com/fund/nippon-india-etf-nifty-next-50-junior-bees
+Canara Robeco ELSS - Tax Saver Fund,canararobeco,ELSS (Tax Saver),74,8640.76,7970.69,https://whoholds.com/fund/canara-robeco-elss-tax-saver-fund
+Nippon India Focused Fund,nippon,Focused,30,8540.47,7873.94,https://whoholds.com/fund/nippon-india-focused-fund
+Tata Balanced Advantage Fund,tata,Hybrid,62,8536.47,5742.08,https://whoholds.com/fund/tata-balanced-advantage-fund
+SBI Dividend Yield Fund,sbi,Dividend Yield,56,8487.52,7398.01,https://whoholds.com/fund/sbi-dividend-yield-fund
+HDFC BSE Sensex Index Fund,hdfc,Index Fund,30,8484.10,8219.46,https://whoholds.com/fund/hdfc-bse-sensex-index-fund
+SBI Energy Opportunities Fund,sbi,Sectoral / Thematic,42,8466.41,7480.09,https://whoholds.com/fund/sbi-energy-opportunities-fund
+UTI Nifty 200 Momentum 30 Index Fund,uti,Index Fund,30,8383.88,7956.11,https://whoholds.com/fund/uti-nifty-200-momentum-30-index-fund
+ICICI Prudential Equity Savings Fund,icici,Hybrid,85,8383.27,10899.52,https://whoholds.com/fund/icici-prudential-equity-savings-fund
+Tata Value Fund,tata,Value,39,8320.87,8195.53,https://whoholds.com/fund/tata-value-fund
+Nippon India ETF Nifty Bank Bees,nippon,ETF,14,8305.69,8001.79,https://whoholds.com/fund/nippon-india-etf-nifty-bank-bees
+ICICI Prudential Energy Opportunities Fund,icici,Sectoral / Thematic,82,8236.33,7646.33,https://whoholds.com/fund/icici-prudential-energy-opportunities-fund
+ICICI Prudential Mid Cap Fund,icici,Mid Cap,82,8094.43,7797.38,https://whoholds.com/fund/icici-prudential-mid-cap-fund
+Nippon India Power & Infra Fund,nippon,Sectoral / Thematic,86,8072.62,7438.35,https://whoholds.com/fund/nippon-india-power-infra-fund
+HDFC Value Fund,hdfc,Value,80,8029.76,7945.59,https://whoholds.com/fund/hdfc-value-fund
+quant Mid Cap Fund,quant,Mid Cap,23,8022.97,6640.81,https://whoholds.com/fund/quant-mid-cap-fund
+Aditya Birla Sun Life Focused Fund,absl,Focused,30,7914.58,6990.61,https://whoholds.com/fund/aditya-birla-sun-life-focused-fund
+Motilal Oswal Small Cap Fund,motilaloswal,Small Cap,61,7882.76,7545.79,https://whoholds.com/fund/motilal-oswal-small-cap-fund
+ICICI Prudential Innovation Fund,icici,Sectoral / Thematic,81,7835.97,7156.66,https://whoholds.com/fund/icici-prudential-innovation-fund
+Nippon India Banking & Financial Services Fund,nippon,Sectoral / Thematic,35,7795.17,7098.78,https://whoholds.com/fund/nippon-india-banking-financial-services-fund
+quant Multi Cap Fund,quant,Multi Cap,52,7721.23,6341.27,https://whoholds.com/fund/quant-multi-cap-fund
+SBI Children's Fund - Investment Plan,sbi,Solution-Oriented,34,7530.50,5824.72,https://whoholds.com/fund/sbi-children-s-fund-investment-plan
+Aditya Birla Sun Life Multi Asset Allocation Fund,absl,Hybrid,79,7410.43,5179.17,https://whoholds.com/fund/aditya-birla-sun-life-multi-asset-allocation-fund
+UTI - Nifty Next 50 Index Fund,uti,Index Fund,50,7368.30,7298.57,https://whoholds.com/fund/uti-nifty-next-50-index-fund
+quant Flexi Cap Fund,quant,Flexi Cap,26,7340.05,5302.59,https://whoholds.com/fund/quant-flexi-cap-fund
+Aditya Birla Sun Life Multi-Cap Fund,absl,Multi Cap,85,7305.82,6668.31,https://whoholds.com/fund/aditya-birla-sun-life-multi-cap-fund
+Tata Large & Mid Cap Fund,tata,Large & Mid Cap,49,7271.92,7260.37,https://whoholds.com/fund/tata-large-mid-cap-fund
+Aditya Birla Sun Life Aggressive Hybrid Fund,absl,Hybrid,82,7142.96,5163.89,https://whoholds.com/fund/aditya-birla-sun-life-aggressive-hybrid-fund
+DSP Large Cap Fund,dsp,Large Cap,42,7113.28,6653.67,https://whoholds.com/fund/dsp-large-cap-fund
+Edelweiss Small Cap Fund,edelweiss,Small Cap,94,6985.56,6862.05,https://whoholds.com/fund/edelweiss-small-cap-fund
+UTI Multi Asset Allocation Fund,uti,Hybrid,92,6967.88,4315.60,https://whoholds.com/fund/uti-multi-asset-allocation-fund
+HDFC Retirement Fund - Equity Plan,hdfc,Solution-Oriented,71,6923.34,6265.31,https://whoholds.com/fund/hdfc-retirement-fund-equity-plan
+Aditya Birla Sun Life Value Fund,absl,Value,71,6806.89,6068.75,https://whoholds.com/fund/aditya-birla-sun-life-value-fund
+Aditya Birla Sun Life Midcap Fund,absl,Mid Cap,79,6788.14,6160.23,https://whoholds.com/fund/aditya-birla-sun-life-midcap-fund
+UTI Aggressive Hybrid Fund,uti,Hybrid,59,6714.12,4532.19,https://whoholds.com/fund/uti-aggressive-hybrid-fund
+SBI PSU Fund,sbi,Sectoral / Thematic,24,6655.05,6126.32,https://whoholds.com/fund/sbi-psu-fund
+Mirae Asset Focused Fund,mirae,Focused,30,6649.15,6022.15,https://whoholds.com/fund/mirae-asset-focused-fund
+SBI MNC Fund,sbi,Sectoral / Thematic,49,6504.22,5959.81,https://whoholds.com/fund/sbi-mnc-fund
+SBI Medium Term Fund,sbi,Equity (Diversified),3,6483.09,147.76,https://whoholds.com/fund/sbi-medium-term-fund
+quant Multi Asset Allocation Fund,quant,Hybrid,26,6467.35,4461.72,https://whoholds.com/fund/quant-multi-asset-allocation-fund
+UTI Large & Mid Cap Fund,uti,Large & Mid Cap,70,6413.47,5924.32,https://whoholds.com/fund/uti-large-mid-cap-fund
+DSP India T.I.G.E.R. Fund,dsp,Equity (Diversified),66,6384.67,5250.58,https://whoholds.com/fund/dsp-india-t-i-g-e-r-fund
+Kotak ELSS Tax Saver Fund,kotak,ELSS (Tax Saver),53,6072.71,5979.16,https://whoholds.com/fund/kotak-elss-tax-saver-fund
+Aditya Birla Sun Life Consumption Fund,absl,Sectoral / Thematic,65,6044.40,5542.25,https://whoholds.com/fund/aditya-birla-sun-life-consumption-fund
+Aditya Birla Sun Life Small Cap Fund,absl,Small Cap,86,6029.99,5618.13,https://whoholds.com/fund/aditya-birla-sun-life-small-cap-fund
+Aditya Birla Sun Life PSU Equity Fund,absl,Sectoral / Thematic,33,6010.76,5541.45,https://whoholds.com/fund/aditya-birla-sun-life-psu-equity-fund
+HDFC Multi Asset Allocation Fund .,hdfc,Hybrid,72,5967.78,4080.27,https://whoholds.com/fund/hdfc-multi-asset-allocation-fund
+SBI Automotive Opportunities Fund,sbi,Sectoral / Thematic,35,5933.23,5732.38,https://whoholds.com/fund/sbi-automotive-opportunities-fund
+Aditya Birla Sun Life Large & Mid Cap Fund,absl,Large & Mid Cap,82,5842.49,5364.89,https://whoholds.com/fund/aditya-birla-sun-life-large-mid-cap-fund
+Canara Robeco Multi Cap Fund,canararobeco,Multi Cap,111,5779.80,5481.25,https://whoholds.com/fund/canara-robeco-multi-cap-fund
+HDFC Equity Savings Fund,hdfc,Hybrid,85,5698.50,3712.16,https://whoholds.com/fund/hdfc-equity-savings-fund
+Parag Parikh ELSS Tax Saver Fund,ppfas,ELSS (Tax Saver),40,5618.74,4896.56,https://whoholds.com/fund/parag-parikh-elss-tax-saver-fund
+HDFC Dividend Yield Fund,hdfc,Dividend Yield,126,5587.66,5121.05,https://whoholds.com/fund/hdfc-dividend-yield-fund
+Axis India Manufacturing Fund,axis,Sectoral / Thematic,73,5568.54,5368.61,https://whoholds.com/fund/axis-india-manufacturing-fund
+SBI Healthcare Opportunities Fund,sbi,Sectoral / Thematic,37,5565.35,5890.27,https://whoholds.com/fund/sbi-healthcare-opportunities-fund
+SBI Equity Savings Fund,sbi,Hybrid,82,5539.41,3630.92,https://whoholds.com/fund/sbi-equity-savings-fund
+Mirae Asset Multicap Fund,mirae,Multi Cap,83,5501.71,5205.59,https://whoholds.com/fund/mirae-asset-multicap-fund
+Mirae Asset Small Cap Fund,mirae,Small Cap,84,5462.91,5623.99,https://whoholds.com/fund/mirae-asset-small-cap-fund
+Kotak Contra Fund,kotak,Contra,63,5427.60,5141.68,https://whoholds.com/fund/kotak-contra-fund
+Mirae Asset Nifty 50 ETF,mirae,ETF,50,5397.41,5349.32,https://whoholds.com/fund/mirae-asset-nifty-50-etf
+Hdfc Nifty 50 ETF,hdfc,ETF,50,5356.16,5000.20,https://whoholds.com/fund/hdfc-nifty-50-etf
+UTI Small Cap Fund,uti,Small Cap,107,5348.15,4930.73,https://whoholds.com/fund/uti-small-cap-fund
+SBI ESG Exclusionary Strategy Fund,sbi,Sectoral / Thematic,45,5304.37,4955.11,https://whoholds.com/fund/sbi-esg-exclusionary-strategy-fund
+SBI Innovative Opportunities Fund,sbi,Sectoral / Thematic,38,5280.64,4917.20,https://whoholds.com/fund/sbi-innovative-opportunities-fund
+Tata Multi Asset Allocation Fund,tata,Hybrid,72,5218.71,3344.86,https://whoholds.com/fund/tata-multi-asset-allocation-fund
+Franklin India Multi Cap Fund,franklin,Multi Cap,51,5172.10,4802.30,https://whoholds.com/fund/franklin-india-multi-cap-fund
+UTI - Unit Linked Insurance Plan,uti,Hybrid,52,5076.00,1872.17,https://whoholds.com/fund/uti-unit-linked-insurance-plan
+Canara Robeco Mid Cap Fund,canararobeco,Mid Cap,57,5058.13,4586.03,https://whoholds.com/fund/canara-robeco-mid-cap-fund
+Motilal Oswal ELSS Tax Saver Fund,motilaloswal,ELSS (Tax Saver),29,4928.63,4785.96,https://whoholds.com/fund/motilal-oswal-elss-tax-saver-fund
+SBI Infrastructure Fund,sbi,Sectoral / Thematic,47,4868.22,4483.66,https://whoholds.com/fund/sbi-infrastructure-fund
+Edelweiss Large & Mid Cap Fund,edelweiss,Large & Mid Cap,90,4805.86,4487.04,https://whoholds.com/fund/edelweiss-large-mid-cap-fund
+UTI Retirement Fund,uti,Solution-Oriented,59,4697.89,1680.38,https://whoholds.com/fund/uti-retirement-fund
+HDFC Banking & Financial Services Fund,hdfc,Sectoral / Thematic,37,4626.88,4265.15,https://whoholds.com/fund/hdfc-banking-financial-services-fund
+Kotak Nifty Bank ETF,kotak,ETF,14,4548.98,4124.05,https://whoholds.com/fund/kotak-nifty-bank-etf
+Kotak Focused Fund,kotak,Focused,29,4437.98,4092.53,https://whoholds.com/fund/kotak-focused-fund
+Mirae Asset Flexi Cap Fund,mirae,Flexi Cap,86,4422.56,4342.26,https://whoholds.com/fund/mirae-asset-flexi-cap-fund
+SBI Technology Opportunities Fund,sbi,Sectoral / Thematic,22,4412.07,3796.67,https://whoholds.com/fund/sbi-technology-opportunities-fund
+UTI Children's Hybrid Fund,uti,Solution-Oriented,72,4384.93,1544.07,https://whoholds.com/fund/uti-children-s-hybrid-fund
+UTI - Transportation and Logistics Fund,uti,Sectoral / Thematic,44,4216.64,3945.28,https://whoholds.com/fund/uti-transportation-and-logistics-fund
+Kotak Pioneer Fund,kotak,Sectoral / Thematic,53,4153.03,3317.21,https://whoholds.com/fund/kotak-pioneer-fund
+ICICI Prudential Commodities Fund,icici,Sectoral / Thematic,48,4145.31,3711.08,https://whoholds.com/fund/icici-prudential-commodities-fund
+ICICI Prudential Nifty Private Bank ETF,icici,ETF,10,4092.38,4179.28,https://whoholds.com/fund/icici-prudential-nifty-private-bank-etf
+Nippon India ETF Nifty PSU Bank Bees,nippon,ETF,12,4053.71,3944.31,https://whoholds.com/fund/nippon-india-etf-nifty-psu-bank-bees
+Nippon India Aggressive Hybrid Fund,nippon,Hybrid,79,4033.81,2810.19,https://whoholds.com/fund/nippon-india-aggressive-hybrid-fund
+Motilal Oswal Nifty Midcap 150 Index Fund,motilaloswal,Index Fund,150,3995.19,4151.22,https://whoholds.com/fund/motilal-oswal-nifty-midcap-150-index-fund
+Tata Aggressive Hybrid Fund,tata,Hybrid,48,3976.95,3019.45,https://whoholds.com/fund/tata-aggressive-hybrid-fund
+ICICI Prudential Transportation and Logistics Fund,icici,Sectoral / Thematic,39,3925.68,3696.26,https://whoholds.com/fund/icici-prudential-transportation-and-logistics-fund
+Edelweiss Aggressive Hybrid Fund,edelweiss,Hybrid,92,3917.83,2953.39,https://whoholds.com/fund/edelweiss-aggressive-hybrid-fund
+Aditya Birla Sun Life Digital India Fund,absl,Sectoral / Thematic,34,3907.94,3427.57,https://whoholds.com/fund/aditya-birla-sun-life-digital-india-fund
+Nippon India ETF Nifty Midcap 150,nippon,ETF,148,3850.34,3796.21,https://whoholds.com/fund/nippon-india-etf-nifty-midcap-150
+Axis Balanced Advantage Fund,axis,Hybrid,109,3812.11,2742.68,https://whoholds.com/fund/axis-balanced-advantage-fund
+Tata Ethical Fund,tata,Sectoral / Thematic,56,3797.63,3701.93,https://whoholds.com/fund/tata-ethical-fund
+Nippon India Index Fund - Nifty 50 Plan,nippon,Index Fund,50,3792.89,3658.73,https://whoholds.com/fund/nippon-india-index-fund-nifty-50-plan
+DSP Dynamic Asset Allocation Fund,dsp,Hybrid,46,3791.95,2831.11,https://whoholds.com/fund/dsp-dynamic-asset-allocation-fund
+Nippon India ETF Nifty IT,nippon,ETF,10,3746.75,3777.20,https://whoholds.com/fund/nippon-india-etf-nifty-it
+DSP Healthcare Fund,dsp,Sectoral / Thematic,28,3720.95,3288.49,https://whoholds.com/fund/dsp-healthcare-fund
+SBI Nifty Bank ETF,sbi,ETF,14,3681.15,3569.93,https://whoholds.com/fund/sbi-nifty-bank-etf
+Aditya Birla Sun Life Banking And Financial Services Fund,absl,Sectoral / Thematic,41,3628.95,3271.82,https://whoholds.com/fund/aditya-birla-sun-life-banking-and-financial-services-fund
+quant Large Cap Fund,quant,Large Cap,14,3628.01,2557.58,https://whoholds.com/fund/quant-large-cap-fund
+Mirae Asset Multi Asset Allocation Fund,mirae,Hybrid,139,3621.56,2470.61,https://whoholds.com/fund/mirae-asset-multi-asset-allocation-fund
+Edelweiss Flexi-Cap Fund,edelweiss,Flexi Cap,93,3616.44,3340.00,https://whoholds.com/fund/edelweiss-flexi-cap-fund
+Tata Flexi Cap Fund,tata,Flexi Cap,66,3593.85,3478.06,https://whoholds.com/fund/tata-flexi-cap-fund
+Tata Multicap Fund,tata,Multi Cap,81,3532.12,3432.52,https://whoholds.com/fund/tata-multicap-fund
+quant Large & Mid Cap Fund,quant,Large & Mid Cap,20,3477.13,2482.30,https://whoholds.com/fund/quant-large-mid-cap-fund
+Parag Parikh Conservative Hybrid Fund,ppfas,Hybrid,7,3475.14,341.99,https://whoholds.com/fund/parag-parikh-conservative-hybrid-fund
+Kotak Nifty 50 ETF,kotak,ETF,50,3471.42,3248.66,https://whoholds.com/fund/kotak-nifty-50-etf
+UTI ELSS Tax Saver Fund,uti,ELSS (Tax Saver),60,3468.40,3221.75,https://whoholds.com/fund/uti-elss-tax-saver-fund
+Nippon India Nifty Smallcap 250 Index Fund,nippon,Index Fund,248,3463.17,3086.31,https://whoholds.com/fund/nippon-india-nifty-smallcap-250-index-fund
+Mirae Asset Healthcare Fund,mirae,Sectoral / Thematic,28,3457.59,3557.89,https://whoholds.com/fund/mirae-asset-healthcare-fund
+Edelweiss Multi Cap Fund,edelweiss,Multi Cap,96,3443.73,3165.85,https://whoholds.com/fund/edelweiss-multi-cap-fund
+ICICI Prudential Nifty 100 Low Volatility 30 ETF,icici,ETF,30,3400.25,3113.58,https://whoholds.com/fund/icici-prudential-nifty-100-low-volatility-30-etf
+NJ Balanced Advantage Fund,nj,Hybrid,119,3374.73,2959.28,https://whoholds.com/fund/nj-balanced-advantage-fund
+DSP Equity Savings Fund,dsp,Hybrid,60,3334.43,2117.87,https://whoholds.com/fund/dsp-equity-savings-fund
+Motilal Oswal Arbitrage Fund,motilaloswal,Arbitrage,113,3318.53,2531.62,https://whoholds.com/fund/motilal-oswal-arbitrage-fund
+Aditya Birla Sun Life Medium Term Fund,absl,Equity (Diversified),2,3308.23,48.93,https://whoholds.com/fund/aditya-birla-sun-life-medium-term-fund
+Aditya Birla Sun Life Nifty 50 ETF,absl,ETF,50,3288.97,3290.84,https://whoholds.com/fund/aditya-birla-sun-life-nifty-50-etf
+Kotak Business Cycle Fund,kotak,Sectoral / Thematic,52,3279.96,3367.54,https://whoholds.com/fund/kotak-business-cycle-fund
+Aditya Birla Sun Life MNC Fund,absl,Sectoral / Thematic,61,3252.19,2833.43,https://whoholds.com/fund/aditya-birla-sun-life-mnc-fund
+HDFC Conservative Hybrid Fund .,hdfc,Hybrid,38,3216.98,610.53,https://whoholds.com/fund/hdfc-conservative-hybrid-fund
+ICICI Prudential Bharat Consumption Fund,icici,Sectoral / Thematic,57,3212.41,2871.73,https://whoholds.com/fund/icici-prudential-bharat-consumption-fund
+Tata Banking & Financial Services Fund,tata,Sectoral / Thematic,36,3177.50,3293.31,https://whoholds.com/fund/tata-banking-financial-services-fund
+quant Infrastructure Fund,quant,Sectoral / Thematic,20,3175.92,2344.02,https://whoholds.com/fund/quant-infrastructure-fund
+Sbi Retirement Benefit Fund - Aggressive Plan,sbi,Solution-Oriented,57,3166.30,2957.64,https://whoholds.com/fund/sbi-retirement-benefit-fund-aggressive-plan
+HDFC Pharma and Healthcare Fund,hdfc,Sectoral / Thematic,38,3128.00,3621.02,https://whoholds.com/fund/hdfc-pharma-and-healthcare-fund
+Lic Mf Large & Mid Cap Fund,lic,Large & Mid Cap,40,3123.85,3151.28,https://whoholds.com/fund/lic-mf-large-mid-cap-fund
+Motilal Oswal Nifty 500 Index Fund,motilaloswal,Index Fund,499,3114.02,3193.45,https://whoholds.com/fund/motilal-oswal-nifty-500-index-fund
+NIPPON INDIA RETIREMENT FUND - WEALTH CREATION SCHEME (An open ended retirement solution oriented scheme having a lock-in of 5 years or till retirement age ),nippon,Solution-Oriented,71,3100.27,2848.63,https://whoholds.com/fund/nippon-india-retirement-fund-wealth-creation-scheme-an-open-ended-retirement-solution-oriented-scheme-having-a-lock-in-of-5-years-or-till-retirement-age
+UTI Nifty Bank ETF,uti,ETF,14,3089.36,2877.39,https://whoholds.com/fund/uti-nifty-bank-etf
+ICICI Prudential Healthcare Fund,icici,Sectoral / Thematic,39,3071.18,6786.13,https://whoholds.com/fund/icici-prudential-healthcare-fund
+HDFC Innovation Fund,hdfc,Sectoral / Thematic,87,3054.48,2961.31,https://whoholds.com/fund/hdfc-innovation-fund
+Kotak Manufacture In India Fund,kotak,Sectoral / Thematic,59,3027.43,3001.97,https://whoholds.com/fund/kotak-manufacture-in-india-fund
+Nippon India Innovation Fund,nippon,Sectoral / Thematic,59,3018.68,2799.33,https://whoholds.com/fund/nippon-india-innovation-fund
+SBI Nifty Next 50 ETF,sbi,ETF,50,3017.27,2835.22,https://whoholds.com/fund/sbi-nifty-next-50-etf
+UTI Balanced Advantage Fund,uti,Hybrid,58,3016.08,1962.31,https://whoholds.com/fund/uti-balanced-advantage-fund
+ICICI Prudential Nifty Bank ETF,icici,ETF,14,2993.09,2438.08,https://whoholds.com/fund/icici-prudential-nifty-bank-etf
+DSP Multi Cap Fund,dsp,Multi Cap,55,2973.57,2617.82,https://whoholds.com/fund/dsp-multi-cap-fund
+Edelweiss Multi Asset Allocation Fund,edelweiss,Hybrid,52,2931.03,737.64,https://whoholds.com/fund/edelweiss-multi-asset-allocation-fund
+SBI Quant Fund,sbi,Sectoral / Thematic,34,2910.20,2491.49,https://whoholds.com/fund/sbi-quant-fund
+Franklin India Multi Asset Allocation Fund,franklin,Hybrid,45,2883.54,1819.60,https://whoholds.com/fund/franklin-india-multi-asset-allocation-fund
+SBI Consumption Opportunities Fund,sbi,Sectoral / Thematic,46,2859.29,2338.99,https://whoholds.com/fund/sbi-consumption-opportunities-fund
+Canara Robeco Focused Fund,canararobeco,Focused,30,2844.75,2625.64,https://whoholds.com/fund/canara-robeco-focused-fund
+Kotak Conservative Hybrid Fund,kotak,Hybrid,52,2839.10,652.33,https://whoholds.com/fund/kotak-conservative-hybrid-fund
+Franklin India Balanced Advantage Fund,franklin,Hybrid,51,2809.91,1831.53,https://whoholds.com/fund/franklin-india-balanced-advantage-fund
+UTI - Master Equity Plan Unit Scheme,uti,Sectoral / Thematic,67,2794.32,2496.10,https://whoholds.com/fund/uti-master-equity-plan-unit-scheme
+Tata India Consumer Fund,tata,Sectoral / Thematic,36,2761.04,2743.43,https://whoholds.com/fund/tata-india-consumer-fund
+Nippon India Nifty Midcap 150 Index Fund,nippon,Index Fund,148,2751.71,2593.78,https://whoholds.com/fund/nippon-india-nifty-midcap-150-index-fund
+Parag Parikh Arbitrage Fund,ppfas,Arbitrage,75,2744.68,1826.69,https://whoholds.com/fund/parag-parikh-arbitrage-fund
+UTI - MNC Fund,uti,Sectoral / Thematic,57,2744.59,2431.06,https://whoholds.com/fund/uti-mnc-fund
+HDFC Business Cycle Fund,hdfc,Sectoral / Thematic,65,2744.17,2296.67,https://whoholds.com/fund/hdfc-business-cycle-fund
+Tata Large Cap Fund,tata,Large Cap,45,2735.46,2696.77,https://whoholds.com/fund/tata-large-cap-fund
+ICICI Prudential Equity Minimum Variance Fund,icici,Sectoral / Thematic,30,2721.45,2180.22,https://whoholds.com/fund/icici-prudential-equity-minimum-variance-fund
+ICICI Prudential Nifty Next 50 ETF,icici,ETF,50,2688.45,2611.73,https://whoholds.com/fund/icici-prudential-nifty-next-50-etf
+Hdfc Nifty Smallcap 250 ETF,hdfc,ETF,248,2670.11,2628.50,https://whoholds.com/fund/hdfc-nifty-smallcap-250-etf
+NJ Flexi Cap Fund,nj,Flexi Cap,51,2659.84,2550.09,https://whoholds.com/fund/nj-flexi-cap-fund
+HDFC NIFTY Next 50 Index Fund,hdfc,Index Fund,50,2656.92,2553.95,https://whoholds.com/fund/hdfc-nifty-next-50-index-fund
+DSP Nifty 50 Equal Weight Index Fund,dsp,Index Fund,50,2647.34,2552.96,https://whoholds.com/fund/dsp-nifty-50-equal-weight-index-fund
+DSP Focused Fund,dsp,Focused,30,2625.15,2357.02,https://whoholds.com/fund/dsp-focused-fund
+Tata Business Cycle Fund,tata,Sectoral / Thematic,50,2603.58,2533.23,https://whoholds.com/fund/tata-business-cycle-fund
+Parag Parikh Dynamic Asset Allocation Fund,ppfas,Hybrid,26,2595.97,559.85,https://whoholds.com/fund/parag-parikh-dynamic-asset-allocation-fund
+SBI Quality Fund,sbi,Sectoral / Thematic,49,2555.53,2473.98,https://whoholds.com/fund/sbi-quality-fund
+Axis Multi Asset Allocation Fund,axis,Hybrid,86,2553.34,1845.08,https://whoholds.com/fund/axis-multi-asset-allocation-fund
+Kotak Nifty PSU Bank ETF,kotak,ETF,12,2548.51,2490.38,https://whoholds.com/fund/kotak-nifty-psu-bank-etf
+DSP Natural Resources & New Energy Fund,dsp,Sectoral / Thematic,24,2511.75,2001.09,https://whoholds.com/fund/dsp-natural-resources-new-energy-fund
+Aditya Birla Sun Life Nifty Bank ETF,absl,ETF,14,2493.46,2123.60,https://whoholds.com/fund/aditya-birla-sun-life-nifty-bank-etf
+Motilal Oswal Nifty Microcap 250 Index Fund,motilaloswal,Index Fund,252,2452.33,2491.34,https://whoholds.com/fund/motilal-oswal-nifty-microcap-250-index-fund
+Nippon India Consumption Fund,nippon,Sectoral / Thematic,44,2439.51,2180.25,https://whoholds.com/fund/nippon-india-consumption-fund
+UTI Focused Fund,uti,Focused,29,2383.14,2262.02,https://whoholds.com/fund/uti-focused-fund
+HDFC Infrastructure Fund,hdfc,Sectoral / Thematic,71,2359.10,2079.88,https://whoholds.com/fund/hdfc-infrastructure-fund
+Mirae Asset Banking and Financial Services Fund,mirae,Sectoral / Thematic,29,2312.21,2128.24,https://whoholds.com/fund/mirae-asset-banking-and-financial-services-fund
+UTI - Nifty Next 50 Exchange Traded Fund,uti,ETF,50,2302.97,2196.64,https://whoholds.com/fund/uti-nifty-next-50-exchange-traded-fund
+SBI Nifty Next 50 Index Fund,sbi,Index Fund,50,2302.35,2307.48,https://whoholds.com/fund/sbi-nifty-next-50-index-fund
+Kotak MNC Fund,kotak,Sectoral / Thematic,45,2250.45,2235.99,https://whoholds.com/fund/kotak-mnc-fund
+Tata Retirement Savings Fund-Moderate Plan,tata,Solution-Oriented,53,2212.48,1817.57,https://whoholds.com/fund/tata-retirement-savings-fund-moderate-plan
+Tata Retirement Savings Fund-Progressive Plan,tata,Solution-Oriented,53,2211.17,2134.34,https://whoholds.com/fund/tata-retirement-savings-fund-progressive-plan
+Hdfc Nifty Bank ETF,hdfc,ETF,14,2193.74,2049.79,https://whoholds.com/fund/hdfc-nifty-bank-etf
+Lic Mf Multi Cap Fund,lic,Multi Cap,63,2173.42,2123.77,https://whoholds.com/fund/lic-mf-multi-cap-fund
+DSP Value Fund,dsp,Value,46,2166.80,1804.95,https://whoholds.com/fund/dsp-value-fund
+quant Aggressive Hybrid Fund,quant,Hybrid,11,2164.68,1432.48,https://whoholds.com/fund/quant-aggressive-hybrid-fund
+Mirae Asset Balanced Advantage Fund,mirae,Hybrid,108,2157.25,1412.93,https://whoholds.com/fund/mirae-asset-balanced-advantage-fund
+UTI - Infrastructure Fund,uti,Sectoral / Thematic,64,2135.10,1976.26,https://whoholds.com/fund/uti-infrastructure-fund
+UTI Multi Cap Fund,uti,Multi Cap,68,2131.64,1959.15,https://whoholds.com/fund/uti-multi-cap-fund
+Axis Business Cycles Fund,axis,Sectoral / Thematic,85,2127.20,1949.84,https://whoholds.com/fund/axis-business-cycles-fund
+ICICI Prudential Quality Fund,icici,Sectoral / Thematic,71,2126.45,1913.66,https://whoholds.com/fund/icici-prudential-quality-fund
+ICICI Prudential Active Momentum Fund,icici,Sectoral / Thematic,46,2109.51,1965.46,https://whoholds.com/fund/icici-prudential-active-momentum-fund
+DSP Banking & Financial Services Fund,dsp,Sectoral / Thematic,33,2102.33,1970.43,https://whoholds.com/fund/dsp-banking-financial-services-fund
+Axis Medium Term Fund,axis,Equity (Diversified),8,2084.97,73.25,https://whoholds.com/fund/axis-medium-term-fund
+Axis Nifty 100 Index Fund,axis,Index Fund,100,2077.25,1989.42,https://whoholds.com/fund/axis-nifty-100-index-fund
+ICICI Prudential Rural Opportunities Fund,icici,Sectoral / Thematic,47,2060.05,1833.08,https://whoholds.com/fund/icici-prudential-rural-opportunities-fund
+Mirae Asset Equity Savings Fund,mirae,Hybrid,147,2018.48,1336.03,https://whoholds.com/fund/mirae-asset-equity-savings-fund
+Aditya Birla Sun Life Quant Fund,absl,Sectoral / Thematic,43,2000.25,1836.56,https://whoholds.com/fund/aditya-birla-sun-life-quant-fund
+HDFC Transportation and Logistics Fund,hdfc,Sectoral / Thematic,35,1997.22,1999.12,https://whoholds.com/fund/hdfc-transportation-and-logistics-fund
+Canara Robeco Consumption Fund,canararobeco,Sectoral / Thematic,43,1971.31,1809.84,https://whoholds.com/fund/canara-robeco-consumption-fund
+quant Value Fund,quant,Value,21,1966.68,1470.13,https://whoholds.com/fund/quant-value-fund
+Templeton India Value Fund,franklin,Value,48,1955.74,1655.40,https://whoholds.com/fund/templeton-india-value-fund
+Icici Prudential PSU Equity Fund,icici,Sectoral / Thematic,45,1854.60,1717.72,https://whoholds.com/fund/icici-prudential-psu-equity-fund
+Mirae Asset Nifty Midcap 150 ETF,mirae,ETF,150,1847.64,1783.76,https://whoholds.com/fund/mirae-asset-nifty-midcap-150-etf
+TRUSTMF Small Cap Fund,trust,Small Cap,72,1818.72,2751.04,https://whoholds.com/fund/trustmf-small-cap-fund
+Kotak MSCI India ETF,kotak,ETF,165,1811.05,1748.17,https://whoholds.com/fund/kotak-msci-india-etf
+Kotak Medium Term Fund,kotak,Debt,5,1808.63,186.36,https://whoholds.com/fund/kotak-medium-term-fund
+Axis Value Fund,axis,Value,86,1804.06,1707.26,https://whoholds.com/fund/axis-value-fund
+HDFC NIFTY50 Equal weight Index Fund,hdfc,Index Fund,50,1790.83,1660.66,https://whoholds.com/fund/hdfc-nifty50-equal-weight-index-fund
+Aditya Birla Sun Life Business Cycle Fund,absl,Sectoral / Thematic,57,1790.62,1665.97,https://whoholds.com/fund/aditya-birla-sun-life-business-cycle-fund
+ICICI Prudential MNC Fund,icici,Sectoral / Thematic,49,1783.23,1633.32,https://whoholds.com/fund/icici-prudential-mnc-fund
+Tata Infrastructure Fund,tata,Sectoral / Thematic,54,1771.06,1926.56,https://whoholds.com/fund/tata-infrastructure-fund
+Edelweiss Nifty Midcap150 Momentum 50 Index Fund,edelweiss,Index Fund,50,1762.28,1726.07,https://whoholds.com/fund/edelweiss-nifty-midcap150-momentum-50-index-fund
+SBI Nifty Smallcap 250 Index Fund,sbi,Index Fund,251,1759.43,1668.30,https://whoholds.com/fund/sbi-nifty-smallcap-250-index-fund
+Motilal Oswal Focused Fund,motilaloswal,Focused,30,1734.85,1710.42,https://whoholds.com/fund/motilal-oswal-focused-fund
+Kotak Consumption Fund,kotak,Sectoral / Thematic,46,1732.91,1661.98,https://whoholds.com/fund/kotak-consumption-fund
+Franklin India Technology Fund,franklin,Sectoral / Thematic,15,1720.34,1228.92,https://whoholds.com/fund/franklin-india-technology-fund
+Canara Robeco Manufacturing Fund,canararobeco,Sectoral / Thematic,60,1715.41,1547.97,https://whoholds.com/fund/canara-robeco-manufacturing-fund
+Tata Focused Fund,tata,Focused,28,1714.88,1658.12,https://whoholds.com/fund/tata-focused-fund
+Aditya Birla Sun Life Transportation And Logistics Fund,absl,Sectoral / Thematic,33,1714.52,1634.26,https://whoholds.com/fund/aditya-birla-sun-life-transportation-and-logistics-fund
+Tata Nifty 50 Index Fund,tata,Index Fund,50,1700.35,1706.59,https://whoholds.com/fund/tata-nifty-50-index-fund
+Nippon India Nifty Pharma ETF,nippon,ETF,20,1700.17,1756.23,https://whoholds.com/fund/nippon-india-nifty-pharma-etf
+Franklin India Arbitrage Fund,franklin,Arbitrage,133,1675.86,1371.28,https://whoholds.com/fund/franklin-india-arbitrage-fund
+UTI Conservative Hybrid Fund,uti,Hybrid,69,1648.84,386.70,https://whoholds.com/fund/uti-conservative-hybrid-fund
+Sbi Retirement Benefit Fund - Aggressive Hybrid Plan,sbi,Solution-Oriented,57,1636.30,1231.86,https://whoholds.com/fund/sbi-retirement-benefit-fund-aggressive-hybrid-plan
+quant Quantamental Fund,quant,Sectoral / Thematic,13,1635.14,1090.79,https://whoholds.com/fund/quant-quantamental-fund
+Kotak Special Opportunities Fund,kotak,Sectoral / Thematic,46,1635.13,1866.74,https://whoholds.com/fund/kotak-special-opportunities-fund
+Aditya Birla Sun Life Conglomerate Fund,absl,Sectoral / Thematic,47,1618.73,1395.53,https://whoholds.com/fund/aditya-birla-sun-life-conglomerate-fund
+Kotak Active Momentum Fund,kotak,Sectoral / Thematic,50,1608.77,1537.24,https://whoholds.com/fund/kotak-active-momentum-fund
+HDFC Retirement Fund - Hybrid-Equity Plan,hdfc,Solution-Oriented,61,1603.24,1110.06,https://whoholds.com/fund/hdfc-retirement-fund-hybrid-equity-plan
+ICICI Prudential FMCG Fund,icici,Sectoral / Thematic,35,1593.79,1450.13,https://whoholds.com/fund/icici-prudential-fmcg-fund
+Edelweiss Equity Savings Fund,edelweiss,Hybrid,140,1592.44,1155.86,https://whoholds.com/fund/edelweiss-equity-savings-fund
+Aditya Birla Sun Life Credit Risk Fund,absl,Debt,2,1569.18,35.19,https://whoholds.com/fund/aditya-birla-sun-life-credit-risk-fund
+ICICI Prudential Nifty Alpha Low- Volatility 30 ETF,icici,ETF,30,1562.01,1470.46,https://whoholds.com/fund/icici-prudential-nifty-alpha-low-volatility-30-etf
+Kotak Banking & Financial Services Fund,kotak,Sectoral / Thematic,35,1537.26,1431.31,https://whoholds.com/fund/kotak-banking-financial-services-fund
+Motilal Oswal Business Cycle Fund,motilaloswal,Sectoral / Thematic,31,1525.18,1475.14,https://whoholds.com/fund/motilal-oswal-business-cycle-fund
+Axis Services Opportunities Fund,axis,Sectoral / Thematic,37,1522.08,1303.08,https://whoholds.com/fund/axis-services-opportunities-fund
+Aditya Birla Sun Life Conservative Hybrid Fund,absl,Hybrid,48,1496.61,318.72,https://whoholds.com/fund/aditya-birla-sun-life-conservative-hybrid-fund
+UTI Quant Fund,uti,Smart-Beta / Factor,108,1495.37,1299.48,https://whoholds.com/fund/uti-quant-fund
+Tata India Pharma & Healthcare Fund,tata,Sectoral / Thematic,41,1494.01,1557.64,https://whoholds.com/fund/tata-india-pharma-healthcare-fund
+ICICI Prudential Exports and Services Fund,icici,Sectoral / Thematic,60,1484.40,1382.98,https://whoholds.com/fund/icici-prudential-exports-and-services-fund
+Aditya Birla Sun Life Nifty 50 Index Fund,absl,Index Fund,50,1478.16,1480.88,https://whoholds.com/fund/aditya-birla-sun-life-nifty-50-index-fund
+Axis Aggressive Hybrid Fund,axis,Hybrid,97,1462.07,1034.00,https://whoholds.com/fund/axis-aggressive-hybrid-fund
+Aditya Birla Sun Life Dividend Yield Fund,absl,Dividend Yield,81,1451.95,1234.79,https://whoholds.com/fund/aditya-birla-sun-life-dividend-yield-fund
+HDFC Technology Fund,hdfc,Sectoral / Thematic,27,1441.96,1527.24,https://whoholds.com/fund/hdfc-technology-fund
+Mirae Asset Nifty Next 50 ETF,mirae,ETF,50,1436.42,1400.21,https://whoholds.com/fund/mirae-asset-nifty-next-50-etf
+ICICI Prudential BSE Sensex Index Fund,icici,Index Fund,30,1432.95,1739.25,https://whoholds.com/fund/icici-prudential-bse-sensex-index-fund
+UTI - Banking and Financial Services Fund,uti,Sectoral / Thematic,37,1430.75,1322.13,https://whoholds.com/fund/uti-banking-and-financial-services-fund
+Motilal Oswal Multi Cap Fund,motilaloswal,Multi Cap,36,1427.53,4596.45,https://whoholds.com/fund/motilal-oswal-multi-cap-fund
+Edelweiss Large Cap Fund,edelweiss,Large Cap,81,1424.70,1341.79,https://whoholds.com/fund/edelweiss-large-cap-fund
+DSP Business Cycle Fund,dsp,Sectoral / Thematic,60,1422.90,1294.55,https://whoholds.com/fund/dsp-business-cycle-fund
+UTI - Dividend Yield Fund,uti,Dividend Yield,56,1403.45,3281.26,https://whoholds.com/fund/uti-dividend-yield-fund
+UTI - Healthcare Fund,uti,Sectoral / Thematic,44,1399.13,1345.83,https://whoholds.com/fund/uti-healthcare-fund
+Tata Resources & Energy Fund,tata,Sectoral / Thematic,45,1394.53,1389.38,https://whoholds.com/fund/tata-resources-energy-fund
+DSP Nifty Next 50 Index Fund,dsp,Index Fund,50,1385.39,1334.74,https://whoholds.com/fund/dsp-nifty-next-50-index-fund
+Canara Robeco Multi Asset Allocation Fund,canararobeco,Hybrid,39,1377.84,905.61,https://whoholds.com/fund/canara-robeco-multi-asset-allocation-fund
+DSP Nifty 50 Equal Weight ETF,dsp,ETF,50,1376.94,1315.48,https://whoholds.com/fund/dsp-nifty-50-equal-weight-etf
+Lic Mf Large Cap Fund,lic,Large Cap,46,1367.07,1363.67,https://whoholds.com/fund/lic-mf-large-cap-fund
+Aditya Birla Sun Life Nifty India Defence Index Fund,absl,Index Fund,22,1349.28,1378.02,https://whoholds.com/fund/aditya-birla-sun-life-nifty-india-defence-index-fund
+quant Momentum Fund,quant,Sectoral / Thematic,12,1347.82,937.53,https://whoholds.com/fund/quant-momentum-fund
+Tata India Innovation Fund,tata,Sectoral / Thematic,60,1347.60,1252.41,https://whoholds.com/fund/tata-india-innovation-fund
+ICICI Prudential ESG Exclusionary Strategy Fund,icici,Sectoral / Thematic,52,1344.09,1233.19,https://whoholds.com/fund/icici-prudential-esg-exclusionary-strategy-fund
+Motilal Oswal Nifty India Defence ETF,motilaloswal,ETF,19,1337.50,1357.18,https://whoholds.com/fund/motilal-oswal-nifty-india-defence-etf
+Aditya Birla Sun Life Manufacturing Equity Fund,absl,Sectoral / Thematic,70,1334.79,1213.83,https://whoholds.com/fund/aditya-birla-sun-life-manufacturing-equity-fund
+Axis Innovation Fund,axis,Sectoral / Thematic,50,1307.00,1056.96,https://whoholds.com/fund/axis-innovation-fund
+Dsp Nifty PSU Bank ETF,dsp,ETF,12,1303.13,1410.71,https://whoholds.com/fund/dsp-nifty-psu-bank-etf
+Kotak Dynamic Term Fund,kotak,Equity (Diversified),3,1287.50,83.20,https://whoholds.com/fund/kotak-dynamic-term-fund
+Nippon India Nifty 500 Momentum 50 Index Fund,nippon,Index Fund,50,1281.03,1253.31,https://whoholds.com/fund/nippon-india-nifty-500-momentum-50-index-fund
+Canara Robeco Value Fund,canararobeco,Value,57,1278.15,1126.18,https://whoholds.com/fund/canara-robeco-value-fund
+Nippon India Nifty Alpha Low Volatility 30 Index Fund (An open-ended scheme replicating/ tracking Nifty Alpha Low Volatility 30 Index),nippon,Index Fund,30,1278.02,1100.09,https://whoholds.com/fund/nippon-india-nifty-alpha-low-volatility-30-index-fund-an-open-ended-scheme-replicating-tracking-nifty-alpha-low-volatility-30-index
+Aditya Birla Sun Life Special Opportunities Fund,absl,Sectoral / Thematic,68,1272.85,1318.88,https://whoholds.com/fund/aditya-birla-sun-life-special-opportunities-fund
+Kotak Nifty Next 50 Index Fund,kotak,Index Fund,50,1267.14,1297.68,https://whoholds.com/fund/kotak-nifty-next-50-index-fund
+ICICI Prudential Manufacturing Fund,icici,Sectoral / Thematic,68,1252.43,6707.21,https://whoholds.com/fund/icici-prudential-manufacturing-fund
+SBI Nifty Midcap 150 Index Fund,sbi,Index Fund,150,1239.21,1225.39,https://whoholds.com/fund/sbi-nifty-midcap-150-index-fund
+Aditya Birla Sun Life Infrastructure Fund,absl,Sectoral / Thematic,54,1237.18,1115.37,https://whoholds.com/fund/aditya-birla-sun-life-infrastructure-fund
+Tata Nifty Midcap 150 Momentum 50 Index Fund,tata,Index Fund,50,1227.87,1274.50,https://whoholds.com/fund/tata-nifty-midcap-150-momentum-50-index-fund
+SBI Comma Fund,sbi,Sectoral / Thematic,40,1202.32,1036.76,https://whoholds.com/fund/sbi-comma-fund
+HDFC Housing Opportunities Fund,hdfc,Sectoral / Thematic,36,1166.31,1027.47,https://whoholds.com/fund/hdfc-housing-opportunities-fund
+Lic Mf Infrastructure Fund,lic,Sectoral / Thematic,52,1158.22,1105.74,https://whoholds.com/fund/lic-mf-infrastructure-fund
+Kotak Nifty 50 Index Fund,kotak,Index Fund,50,1155.95,1113.53,https://whoholds.com/fund/kotak-nifty-50-index-fund
+Motilal Oswal Consumption Fund,motilaloswal,Sectoral / Thematic,33,1146.02,1129.81,https://whoholds.com/fund/motilal-oswal-consumption-fund
+Tata Dividend Yield Fund,tata,Dividend Yield,76,1132.35,1093.13,https://whoholds.com/fund/tata-dividend-yield-fund
+DSP Nifty Top 10 Equal Weight Index Fund,dsp,Index Fund,10,1127.34,1122.17,https://whoholds.com/fund/dsp-nifty-top-10-equal-weight-index-fund
+Aditya Birla Sun Life Equity Savings Fund,absl,Hybrid,99,1126.13,866.39,https://whoholds.com/fund/aditya-birla-sun-life-equity-savings-fund
+UTI Children's Equity Fund,uti,Solution-Oriented,70,1121.95,1004.24,https://whoholds.com/fund/uti-children-s-equity-fund
+DSP Nifty 50 Index Fund,dsp,Index Fund,50,1104.05,1029.54,https://whoholds.com/fund/dsp-nifty-50-index-fund
+Canara Robeco Balanced Advantage Fund,canararobeco,Hybrid,62,1088.05,770.92,https://whoholds.com/fund/canara-robeco-balanced-advantage-fund
+Lic Mf Flexi Cap Fund,lic,Flexi Cap,42,1085.88,1107.63,https://whoholds.com/fund/lic-mf-flexi-cap-fund
+Aditya Birla Sun Life Pharma & Healthcare Fund,absl,Sectoral / Thematic,40,1075.95,1081.56,https://whoholds.com/fund/aditya-birla-sun-life-pharma-healthcare-fund
+Motilal Oswal Active Momentum Fund,motilaloswal,Sectoral / Thematic,25,1065.83,1114.18,https://whoholds.com/fund/motilal-oswal-active-momentum-fund
+Axis ESG Integration Strategy Fund,axis,Sectoral / Thematic,41,1062.72,880.39,https://whoholds.com/fund/axis-esg-integration-strategy-fund
+SBI Nifty50 Equal Weight Index Fund,sbi,Index Fund,50,1058.57,938.03,https://whoholds.com/fund/sbi-nifty50-equal-weight-index-fund
+TRUSTMF Flexi Cap Fund,trust,Flexi Cap,66,1044.82,952.48,https://whoholds.com/fund/trustmf-flexi-cap-fund
+Edelweiss Focused Fund,edelweiss,Focused,29,1028.64,945.55,https://whoholds.com/fund/edelweiss-focused-fund
+Axis Nifty 50 Index Fund,axis,Index Fund,50,1024.37,993.65,https://whoholds.com/fund/axis-nifty-50-index-fund
+Axis NIFTY 50 ETF,axis,ETF,50,1023.66,1050.80,https://whoholds.com/fund/axis-nifty-50-etf
+Lic Mf ELSS Tax Saver Fund,lic,ELSS (Tax Saver),53,1016.10,1011.18,https://whoholds.com/fund/lic-mf-elss-tax-saver-fund
+HDFC Consumption Fund,hdfc,Sectoral / Thematic,51,1013.07,953.00,https://whoholds.com/fund/hdfc-consumption-fund
+ICICI Prudential Nifty Metal ETF,icici,ETF,15,996.38,978.00,https://whoholds.com/fund/icici-prudential-nifty-metal-etf
+Lic Mf Multi Asset Allocation Fund,lic,Hybrid,48,987.11,688.50,https://whoholds.com/fund/lic-mf-multi-asset-allocation-fund
+quant Business Cycle Fund,quant,Sectoral / Thematic,12,985.42,653.61,https://whoholds.com/fund/quant-business-cycle-fund
+Canara Robeco Infrastructure Fund,canararobeco,Sectoral / Thematic,51,981.26,850.04,https://whoholds.com/fund/canara-robeco-infrastructure-fund
+Franklin Asian Equity Fund,franklin,Sectoral / Thematic,30,978.69,429.89,https://whoholds.com/fund/franklin-asian-equity-fund
+Nippon India Conservative Hybrid Fund,nippon,Hybrid,46,978.51,104.02,https://whoholds.com/fund/nippon-india-conservative-hybrid-fund
+Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF,mirae,ETF,100,964.02,881.54,https://whoholds.com/fund/mirae-asset-nifty-smallcap-250-momentum-quality-100-etf
+Tata Mid Cap Fund,tata,Mid Cap,61,961.83,6166.77,https://whoholds.com/fund/tata-mid-cap-fund
+Kotak Infrastructure & Economic Reform Fund,kotak,Sectoral / Thematic,48,956.82,2302.62,https://whoholds.com/fund/kotak-infrastructure-economic-reform-fund
+Motilal Oswal Nifty Smallcap 250 Index Fund,motilaloswal,Index Fund,249,950.68,1289.92,https://whoholds.com/fund/motilal-oswal-nifty-smallcap-250-index-fund
+Tata Nifty Capital Markets Index Fund,tata,Index Fund,17,943.51,983.48,https://whoholds.com/fund/tata-nifty-capital-markets-index-fund
+Motilal Oswal Nifty 200 Momentum 30 Index Fund,motilaloswal,Index Fund,30,942.44,955.12,https://whoholds.com/fund/motilal-oswal-nifty-200-momentum-30-index-fund
+Motilal Oswal Digital India Fund,motilaloswal,Sectoral / Thematic,27,936.52,893.79,https://whoholds.com/fund/motilal-oswal-digital-india-fund
+Nippon India Index Fund - BSE Sensex Plan,nippon,Index Fund,30,923.03,905.72,https://whoholds.com/fund/nippon-india-index-fund-bse-sensex-plan
+Axis Momentum Fund,axis,Smart-Beta / Factor,42,921.57,757.10,https://whoholds.com/fund/axis-momentum-fund
+Franklin Build India Fund,franklin,Sectoral / Thematic,43,918.47,2850.98,https://whoholds.com/fund/franklin-build-india-fund
+quant BFSI Fund,quant,Sectoral / Thematic,11,902.75,703.80,https://whoholds.com/fund/quant-bfsi-fund
+Kotak Nifty Alpha 50 ETF,kotak,ETF,50,896.11,886.30,https://whoholds.com/fund/kotak-nifty-alpha-50-etf
+Motilal Oswal Nifty 50 Index Fund,motilaloswal,Index Fund,50,889.80,892.77,https://whoholds.com/fund/motilal-oswal-nifty-50-index-fund
+Motilal Oswal Nifty Midcap 100 ETF,motilaloswal,ETF,100,889.75,916.39,https://whoholds.com/fund/motilal-oswal-nifty-midcap-100-etf
+Axis Equity Savings Fund,axis,Hybrid,91,880.97,606.58,https://whoholds.com/fund/axis-equity-savings-fund
+Sundaram Multi-Factor Fund,sundaram,Sectoral / Thematic,68,873.98,853.24,https://whoholds.com/fund/sundaram-multi-factor-fund
+quant Dynamic Asset Allocation Fund,quant,Hybrid,11,865.62,481.90,https://whoholds.com/fund/quant-dynamic-asset-allocation-fund
+Lic Mf Nifty 50 ETF,lic,ETF,50,863.20,867.20,https://whoholds.com/fund/lic-mf-nifty-50-etf
+Canara Robeco Conservative Hybrid Fund,canararobeco,Hybrid,42,854.90,196.10,https://whoholds.com/fund/canara-robeco-conservative-hybrid-fund
+quant Focused Fund,quant,Focused,10,848.89,612.11,https://whoholds.com/fund/quant-focused-fund
+SBI Nifty Private Bank ETF,sbi,ETF,10,848.25,1649.81,https://whoholds.com/fund/sbi-nifty-private-bank-etf
+Parag Parikh Large Cap Fund,ppfas,Large Cap,101,845.25,926.28,https://whoholds.com/fund/parag-parikh-large-cap-fund
+UTI - Equity Savings Fund,uti,Hybrid,44,832.66,530.68,https://whoholds.com/fund/uti-equity-savings-fund
+UTI Nifty 500 Value 50 Index Fund,uti,Index Fund,50,830.22,839.37,https://whoholds.com/fund/uti-nifty-500-value-50-index-fund
+Axis Quant Fund,axis,Smart-Beta / Factor,25,829.40,671.67,https://whoholds.com/fund/axis-quant-fund
+quant Arbitrage Fund,quant,Arbitrage,93,817.40,769.91,https://whoholds.com/fund/quant-arbitrage-fund
+Nippon India Nifty 50 Value 20 Index Fund,nippon,Index Fund,20,812.45,717.13,https://whoholds.com/fund/nippon-india-nifty-50-value-20-index-fund
+ICICI Prudential Conglomerate Fund,icici,Sectoral / Thematic,44,811.10,738.79,https://whoholds.com/fund/icici-prudential-conglomerate-fund
+UTI Innovation Fund,uti,Sectoral / Thematic,32,807.05,738.22,https://whoholds.com/fund/uti-innovation-fund
+Motilal Oswal Nifty 500 Momentum 50 Index Fund,motilaloswal,Index Fund,49,803.89,821.74,https://whoholds.com/fund/motilal-oswal-nifty-500-momentum-50-index-fund
+Lic Mf Small Cap Fund,lic,Small Cap,56,796.80,789.36,https://whoholds.com/fund/lic-mf-small-cap-fund
+Nippon India Equity Savings Fund,nippon,Hybrid,46,789.17,500.78,https://whoholds.com/fund/nippon-india-equity-savings-fund
+Lic Mf Manufacturing Fund,lic,Sectoral / Thematic,50,779.88,755.00,https://whoholds.com/fund/lic-mf-manufacturing-fund
+ICICI Prudential Nifty Bank Index Fund,icici,Index Fund,14,778.25,733.16,https://whoholds.com/fund/icici-prudential-nifty-bank-index-fund
+Edelweiss Technology Fund,edelweiss,Sectoral / Thematic,31,777.16,535.93,https://whoholds.com/fund/edelweiss-technology-fund
+SBI Nifty 500 Index Fund,sbi,Index Fund,501,775.31,739.66,https://whoholds.com/fund/sbi-nifty-500-index-fund
+Kotak Rural Opportunities Fund,kotak,Sectoral / Thematic,44,772.64,696.29,https://whoholds.com/fund/kotak-rural-opportunities-fund
+Kotak Credit Risk Fund,kotak,Debt,4,772.05,75.65,https://whoholds.com/fund/kotak-credit-risk-fund
+DSP Nifty Private Bank ETF,dsp,ETF,10,769.90,697.99,https://whoholds.com/fund/dsp-nifty-private-bank-etf
+DSP Quant Fund,dsp,Smart-Beta / Factor,42,759.72,671.19,https://whoholds.com/fund/dsp-quant-fund
+ICICI Prudential Nifty FMCG ETF,icici,ETF,15,759.62,757.27,https://whoholds.com/fund/icici-prudential-nifty-fmcg-etf
+Axis Nifty Smallcap 50 Index Fund,axis,Index Fund,49,757.50,757.34,https://whoholds.com/fund/axis-nifty-smallcap-50-index-fund
+Motilal Oswal Innovation Opportunities Fund,motilaloswal,Sectoral / Thematic,33,754.58,720.66,https://whoholds.com/fund/motilal-oswal-innovation-opportunities-fund
+Hdfc Nifty Smallcap 250 Index Fund,hdfc,Index Fund,248,752.22,715.38,https://whoholds.com/fund/hdfc-nifty-smallcap-250-index-fund
+Nippon India Vision Large & Mid Cap Fund,nippon,Large & Mid Cap,99,750.54,6878.52,https://whoholds.com/fund/nippon-india-vision-large-mid-cap-fund
+Kotak Services Fund,kotak,Sectoral / Thematic,49,750.09,692.47,https://whoholds.com/fund/kotak-services-fund
+Axis Nifty Midcap 50 Index Fund,axis,Index Fund,50,744.04,732.44,https://whoholds.com/fund/axis-nifty-midcap-50-index-fund
+Kotak Healthcare Fund,kotak,Sectoral / Thematic,35,743.32,814.43,https://whoholds.com/fund/kotak-healthcare-fund
+Lic Mf Dividend Yield Fund,lic,Dividend Yield,57,740.63,730.67,https://whoholds.com/fund/lic-mf-dividend-yield-fund
+quant Manufacturing Fund,quant,Sectoral / Thematic,14,739.37,582.26,https://whoholds.com/fund/quant-manufacturing-fund
+Kotak ESG Exclusionary Strategy Fund,kotak,Sectoral / Thematic,45,738.60,675.62,https://whoholds.com/fund/kotak-esg-exclusionary-strategy-fund
+Lic Mf Nifty 100 ETF,lic,ETF,100,736.81,741.25,https://whoholds.com/fund/lic-mf-nifty-100-etf
+UTI - India Consumer Fund,uti,Sectoral / Thematic,43,720.01,664.71,https://whoholds.com/fund/uti-india-consumer-fund
+Lic Mf BSE Sensex ETF,lic,ETF,30,714.40,717.30,https://whoholds.com/fund/lic-mf-bse-sensex-etf
+Tata Nifty 50 Exchange Traded Fund,tata,ETF,50,713.35,715.77,https://whoholds.com/fund/tata-nifty-50-exchange-traded-fund
+Axis Retirement Fund - Aggressive Plan,axis,Solution-Oriented,89,701.90,489.33,https://whoholds.com/fund/axis-retirement-fund-aggressive-plan
+Hdfc Nifty Midcap 150 Index Fund,hdfc,Index Fund,149,700.43,686.99,https://whoholds.com/fund/hdfc-nifty-midcap-150-index-fund
+DSP Nifty Top 10 Equal Weight ETF,dsp,ETF,10,694.89,705.44,https://whoholds.com/fund/dsp-nifty-top-10-equal-weight-etf
+Lic Mf Balanced Advantage Fund,lic,Hybrid,48,682.50,543.63,https://whoholds.com/fund/lic-mf-balanced-advantage-fund
+Lic Mf Nifty Midcap 100 ETF,lic,ETF,100,667.02,681.58,https://whoholds.com/fund/lic-mf-nifty-midcap-100-etf
+Motilal Oswal Nifty Capital Market Index Fund,motilaloswal,Index Fund,17,648.34,680.49,https://whoholds.com/fund/motilal-oswal-nifty-capital-market-index-fund
+SBI Balanced Hybrid Fund,sbi,Hybrid,43,616.16,1061.20,https://whoholds.com/fund/sbi-balanced-hybrid-fund
+Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund,edelweiss,Index Fund,50,607.51,600.79,https://whoholds.com/fund/edelweiss-nifty500-multicap-momentum-quality-50-index-fund
+Franklin India Multi-Factor Fund,franklin,Sectoral / Thematic,90,602.52,567.55,https://whoholds.com/fund/franklin-india-multi-factor-fund
+Hdfc Nifty200 Momentum 30 Index Fund,hdfc,Index Fund,30,602.33,543.70,https://whoholds.com/fund/hdfc-nifty200-momentum-30-index-fund
+Franklin India Equity Savings Fund,franklin,Hybrid,49,589.87,377.15,https://whoholds.com/fund/franklin-india-equity-savings-fund
+Kotak Nifty 200 Momentum 30 Index Fund,kotak,Index Fund,30,587.48,562.20,https://whoholds.com/fund/kotak-nifty-200-momentum-30-index-fund
+Aditya Birla Sun Life ESG Integration Strategy Fund,absl,Sectoral / Thematic,52,572.20,529.33,https://whoholds.com/fund/aditya-birla-sun-life-esg-integration-strategy-fund
+SBI BSE PSU Bank ETF,sbi,ETF,11,569.35,115.61,https://whoholds.com/fund/sbi-bse-psu-bank-etf
+ICICI Prudential Nifty 200 Momentum 30 ETF,icici,ETF,30,560.93,522.61,https://whoholds.com/fund/icici-prudential-nifty-200-momentum-30-etf
+ICICI Prudential Nifty IT ETF,icici,ETF,10,560.39,514.65,https://whoholds.com/fund/icici-prudential-nifty-it-etf
+Motilal Oswal Nifty Bank Index Fund,motilaloswal,Index Fund,14,556.93,675.97,https://whoholds.com/fund/motilal-oswal-nifty-bank-index-fund
+ICICI Prudential Nifty 200 Momentum 30 Index Fund,icici,Index Fund,30,555.29,518.08,https://whoholds.com/fund/icici-prudential-nifty-200-momentum-30-index-fund
+HDFC MNC Fund,hdfc,Sectoral / Thematic,44,552.24,512.03,https://whoholds.com/fund/hdfc-mnc-fund
+Lic Mf Aggressive Hybrid Fund,lic,Hybrid,43,550.22,386.50,https://whoholds.com/fund/lic-mf-aggressive-hybrid-fund
+UTI Nifty 200 Quality 30 Index Fund,uti,Index Fund,30,538.00,501.85,https://whoholds.com/fund/uti-nifty-200-quality-30-index-fund
+Hdfc BSE Sensex ETF,hdfc,ETF,30,537.40,525.54,https://whoholds.com/fund/hdfc-bse-sensex-etf
+Axis Nifty Next 50 Index Fund,axis,Index Fund,50,537.27,533.03,https://whoholds.com/fund/axis-nifty-next-50-index-fund
+Mirae Asset Nifty Metal ETF,mirae,ETF,15,536.98,510.43,https://whoholds.com/fund/mirae-asset-nifty-metal-etf
+Kotak Technology Fund,kotak,Sectoral / Thematic,25,536.44,455.60,https://whoholds.com/fund/kotak-technology-fund
+Nippon India Active Momentum Fund,nippon,Smart-Beta / Factor,38,535.64,559.99,https://whoholds.com/fund/nippon-india-active-momentum-fund
+Kotak Transportation & Logistics Fund,kotak,Sectoral / Thematic,34,532.76,537.86,https://whoholds.com/fund/kotak-transportation-logistics-fund
+HDFC NIFTY 100 Equal Weight Index Fund,hdfc,Index Fund,100,526.30,477.71,https://whoholds.com/fund/hdfc-nifty-100-equal-weight-index-fund
+Aditya Birla Sun Life Nifty 50 Equal Weight Index Fund,absl,Index Fund,50,523.68,527.05,https://whoholds.com/fund/aditya-birla-sun-life-nifty-50-equal-weight-index-fund
+Nippon India Nifty 500 Equal Weight Index Fund,nippon,Index Fund,496,513.32,426.64,https://whoholds.com/fund/nippon-india-nifty-500-equal-weight-index-fund
+Motilal Oswal Nifty Next 50 Index Fund,motilaloswal,Index Fund,50,510.58,521.72,https://whoholds.com/fund/motilal-oswal-nifty-next-50-index-fund
+TRUSTMF Multi Cap Fund,trust,Multi Cap,70,504.93,655.67,https://whoholds.com/fund/trustmf-multi-cap-fund
+HDFC NIFTY Private Bank ETF,hdfc,ETF,10,492.81,488.33,https://whoholds.com/fund/hdfc-nifty-private-bank-etf
+Edelweiss Consumption Fund,edelweiss,Sectoral / Thematic,44,489.04,457.93,https://whoholds.com/fund/edelweiss-consumption-fund
+Aditya Birla Sun Life Nifty Midcap 150 Index Fund,absl,Index Fund,150,488.68,449.72,https://whoholds.com/fund/aditya-birla-sun-life-nifty-midcap-150-index-fund
+Kotak Quant Fund,kotak,Sectoral / Thematic,89,486.40,444.16,https://whoholds.com/fund/kotak-quant-fund
+Tata Housing Opportunities Fund,tata,Sectoral / Thematic,30,479.81,452.16,https://whoholds.com/fund/tata-housing-opportunities-fund
+Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF,mirae,ETF,100,477.18,459.87,https://whoholds.com/fund/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf
+Mirae Asset Infrastructure Fund,mirae,Sectoral / Thematic,47,476.73,462.67,https://whoholds.com/fund/mirae-asset-infrastructure-fund
+Aditya Birla Sun Life Retirement Fund - The 30S Plan,absl,Solution-Oriented,76,476.41,447.97,https://whoholds.com/fund/aditya-birla-sun-life-retirement-fund-the-30s-plan
+Nippon India Nifty Auto ETF,nippon,ETF,15,474.60,456.09,https://whoholds.com/fund/nippon-india-nifty-auto-etf
+HDFC NIFTY 100 Index Fund,hdfc,Index Fund,100,469.19,467.88,https://whoholds.com/fund/hdfc-nifty-100-index-fund
+Lic Mf Consumption Fund,lic,Sectoral / Thematic,55,463.48,457.26,https://whoholds.com/fund/lic-mf-consumption-fund
+UTI BSE Low Volatility Index Fund,uti,Index Fund,29,459.33,397.81,https://whoholds.com/fund/uti-bse-low-volatility-index-fund
+Edelweiss ELSS Tax saver Fund,edelweiss,ELSS (Tax Saver),93,451.98,407.83,https://whoholds.com/fund/edelweiss-elss-tax-saver-fund
+Kotak Nifty Midcap 150 Momentum 50 Index Fund,kotak,Index Fund,50,450.77,447.03,https://whoholds.com/fund/kotak-nifty-midcap-150-momentum-50-index-fund
+ICICI Prudential Nifty IT Index Fund,icici,Index Fund,10,442.82,422.12,https://whoholds.com/fund/icici-prudential-nifty-it-index-fund
+quant PSU Fund,quant,Sectoral / Thematic,9,440.36,309.84,https://whoholds.com/fund/quant-psu-fund
+Dsp Nifty Bank ETF,dsp,ETF,14,439.54,391.78,https://whoholds.com/fund/dsp-nifty-bank-etf
+Mirae Asset Nifty 200 Alpha 30 ETF,mirae,ETF,30,414.62,377.40,https://whoholds.com/fund/mirae-asset-nifty-200-alpha-30-etf
+quant Healthcare Fund,quant,Sectoral / Thematic,13,411.56,285.73,https://whoholds.com/fund/quant-healthcare-fund
+Mirae Asset Nifty Financial Services ETF,mirae,ETF,20,401.28,368.76,https://whoholds.com/fund/mirae-asset-nifty-financial-services-etf
+Motilal Oswal Nifty 500 Momentum 50 ETF,motilaloswal,ETF,49,395.64,395.46,https://whoholds.com/fund/motilal-oswal-nifty-500-momentum-50-etf
+Motilal Oswal Contra Fund,motilaloswal,Contra,38,386.11,397.26,https://whoholds.com/fund/motilal-oswal-contra-fund
+Axis Credit Risk Fund,axis,Sectoral / Thematic,8,383.97,32.59,https://whoholds.com/fund/axis-credit-risk-fund
+Lic Mf Mid Cap Fund,lic,Mid Cap,51,380.98,385.02,https://whoholds.com/fund/lic-mf-mid-cap-fund
+SBI Long Term Advantage Fund - Series V,sbi,Equity (Diversified),30,375.86,337.06,https://whoholds.com/fund/sbi-long-term-advantage-fund-series-v
+Aditya Birla Sun Life BSE Top 10 Banks ETF,absl,ETF,10,370.46,368.27,https://whoholds.com/fund/aditya-birla-sun-life-bse-top-10-banks-etf
+ICICI Prudential Nifty Infrastructure ETF,icici,ETF,30,369.53,244.06,https://whoholds.com/fund/icici-prudential-nifty-infrastructure-etf
+Lic Mf Nifty 50 Index Fund,lic,Index Fund,50,364.51,365.78,https://whoholds.com/fund/lic-mf-nifty-50-index-fund
+ICICI Prudential BSE 500 ETF,icici,ETF,502,362.05,347.43,https://whoholds.com/fund/icici-prudential-bse-500-etf
+Aditya Birla Sun Life Nifty Smallcap 50 Index Fund,absl,Index Fund,50,358.84,325.01,https://whoholds.com/fund/aditya-birla-sun-life-nifty-smallcap-50-index-fund
+quant Commodities Fund,quant,Sectoral / Thematic,11,355.81,227.04,https://whoholds.com/fund/quant-commodities-fund
+Nippon India ETF Nifty 100,nippon,ETF,100,349.56,341.60,https://whoholds.com/fund/nippon-india-etf-nifty-100
+SBI BSE PSU Bank Index Fund,sbi,Index Fund,11,347.72,347.28,https://whoholds.com/fund/sbi-bse-psu-bank-index-fund
+Tata Childrens Fund,tata,Solution-Oriented,52,331.87,326.52,https://whoholds.com/fund/tata-childrens-fund
+Axis Nifty India Defence Index Fund,axis,Index Fund,22,329.51,364.21,https://whoholds.com/fund/axis-nifty-india-defence-index-fund
+quant ESG Integration Strategy Fund,quant,Sectoral / Thematic,12,328.47,243.88,https://whoholds.com/fund/quant-esg-integration-strategy-fund
+Axis NIFTY Bank ETF,axis,ETF,14,324.51,292.61,https://whoholds.com/fund/axis-nifty-bank-etf
+Mirae Asset Nifty Bank ETF,mirae,ETF,14,323.94,318.49,https://whoholds.com/fund/mirae-asset-nifty-bank-etf
+SBI Nifty200 Quality 30 Index Fund,sbi,Index Fund,30,323.44,306.74,https://whoholds.com/fund/sbi-nifty200-quality-30-index-fund
+Hdfc BSE 500 Index Fund,hdfc,Index Fund,500,322.63,319.23,https://whoholds.com/fund/hdfc-bse-500-index-fund
+DSP BSE Top 10 Banks ETF,dsp,ETF,10,321.13,448.20,https://whoholds.com/fund/dsp-bse-top-10-banks-etf
+Tata Nifty Midcap 150 Index Fund,tata,Index Fund,150,320.39,332.86,https://whoholds.com/fund/tata-nifty-midcap-150-index-fund
+Axis Nifty 500 Index Fund,axis,Index Fund,501,319.47,314.06,https://whoholds.com/fund/axis-nifty-500-index-fund
+DSP Nifty Smallcap250 Quality 50 Index Fund,dsp,Index Fund,50,313.90,287.41,https://whoholds.com/fund/dsp-nifty-smallcap250-quality-50-index-fund
+Kotak Nifty IT ETF,kotak,ETF,10,311.94,294.51,https://whoholds.com/fund/kotak-nifty-it-etf
+SBI BSE Sensex Index Fund,sbi,Index Fund,30,302.37,299.33,https://whoholds.com/fund/sbi-bse-sensex-index-fund
+ICICI Prudential Nifty Oil & Gas ETF,icici,ETF,15,301.15,278.16,https://whoholds.com/fund/icici-prudential-nifty-oil-gas-etf
+Motilal Oswal Nifty 500 ETF,motilaloswal,ETF,499,297.99,298.03,https://whoholds.com/fund/motilal-oswal-nifty-500-etf
+Kotak Nifty Commodities Index Fund,kotak,Index Fund,30,295.65,283.62,https://whoholds.com/fund/kotak-nifty-commodities-index-fund
+Mirae Asset Nifty Energy ETF,mirae,ETF,40,294.74,267.93,https://whoholds.com/fund/mirae-asset-nifty-energy-etf
+Edelweiss Nifty Next 50 Index Fund,edelweiss,Index Fund,50,294.24,294.91,https://whoholds.com/fund/edelweiss-nifty-next-50-index-fund
+Lic Mf Arbitrage Fund,lic,Arbitrage,34,293.38,210.85,https://whoholds.com/fund/lic-mf-arbitrage-fund
+Lic Mf Value Fund,lic,Value,50,283.29,284.89,https://whoholds.com/fund/lic-mf-value-fund
+Edelweiss Financial Services Fund,edelweiss,Sectoral / Thematic,34,282.37,264.98,https://whoholds.com/fund/edelweiss-financial-services-fund
+Axis Retirement Fund - Dynamic Plan,axis,Solution-Oriented,93,282.12,211.81,https://whoholds.com/fund/axis-retirement-fund-dynamic-plan
+Kotak Nifty 100 Low Volatility 30 ETF,kotak,ETF,30,278.43,286.78,https://whoholds.com/fund/kotak-nifty-100-low-volatility-30-etf
+Aditya Birla Sun Life Nifty Next 50 Index Fund,absl,Index Fund,50,277.53,262.02,https://whoholds.com/fund/aditya-birla-sun-life-nifty-next-50-index-fund
+Kotak Energy Opportunities Fund,kotak,Sectoral / Thematic,39,273.31,254.13,https://whoholds.com/fund/kotak-energy-opportunities-fund
+Edelweiss Nifty Smallcap 250 Index Fund,edelweiss,Index Fund,250,271.81,273.13,https://whoholds.com/fund/edelweiss-nifty-smallcap-250-index-fund
+Lic Mf Banking And Financial Services Fund,lic,Sectoral / Thematic,24,270.75,269.35,https://whoholds.com/fund/lic-mf-banking-and-financial-services-fund
+Aditya Birla Sun Life BSE Sensex ETF,absl,ETF,30,269.37,261.87,https://whoholds.com/fund/aditya-birla-sun-life-bse-sensex-etf
+Tata Nifty India Tourism Index Fund,tata,Index Fund,15,266.99,263.88,https://whoholds.com/fund/tata-nifty-india-tourism-index-fund
+ICICI Prudential Nifty50 Equal Weight Index Fund,icici,Index Fund,50,263.91,266.83,https://whoholds.com/fund/icici-prudential-nifty50-equal-weight-index-fund
+Motilal Oswal Nifty Realty ETF,motilaloswal,ETF,10,262.84,273.14,https://whoholds.com/fund/motilal-oswal-nifty-realty-etf
+quant Teck Fund,quant,Sectoral / Thematic,12,262.57,180.32,https://whoholds.com/fund/quant-teck-fund
+SBI Nifty India Consumption Index Fund,sbi,Index Fund,30,261.33,239.40,https://whoholds.com/fund/sbi-nifty-india-consumption-index-fund
+Mirae Asset Nifty India Manufacturing ETF,mirae,ETF,77,259.95,243.43,https://whoholds.com/fund/mirae-asset-nifty-india-manufacturing-etf
+SBI Long Term Advantage Fund - Series VI,sbi,Equity (Diversified),31,259.06,218.38,https://whoholds.com/fund/sbi-long-term-advantage-fund-series-vi
+Motilal Oswal Nifty Capital Market ETF,motilaloswal,ETF,17,258.39,300.53,https://whoholds.com/fund/motilal-oswal-nifty-capital-market-etf
+NJ Arbitrage Fund,nj,Arbitrage,65,255.15,195.76,https://whoholds.com/fund/nj-arbitrage-fund
+Motilal Oswal Nifty Smallcap 250 ETF,motilaloswal,ETF,249,254.23,252.08,https://whoholds.com/fund/motilal-oswal-nifty-smallcap-250-etf
+Sbi Retirement Benefit Fund - Conservative Hybrid Plan,sbi,Solution-Oriented,56,254.15,95.91,https://whoholds.com/fund/sbi-retirement-benefit-fund-conservative-hybrid-plan
+UTI Nifty Midcap 150 Quality 50 Index Fund,uti,Index Fund,50,252.71,249.08,https://whoholds.com/fund/uti-nifty-midcap-150-quality-50-index-fund
+Kotak Dividend Yield Fund,kotak,Dividend Yield,57,251.50,256.76,https://whoholds.com/fund/kotak-dividend-yield-fund
+Motilal Oswal Quant Fund,motilaloswal,Sectoral / Thematic,26,249.30,253.99,https://whoholds.com/fund/motilal-oswal-quant-fund
+Nippon India Nifty IT Index Fund,nippon,Index Fund,10,247.01,292.55,https://whoholds.com/fund/nippon-india-nifty-it-index-fund
+Kotak Nifty Smallcap 50 Index Fund,kotak,Index Fund,49,243.86,255.92,https://whoholds.com/fund/kotak-nifty-smallcap-50-index-fund
+ICICI Prudential Nifty Auto Index Fund,icici,Index Fund,15,241.22,234.39,https://whoholds.com/fund/icici-prudential-nifty-auto-index-fund
+Axis Nifty500 Value 50 Index Fund,axis,Index Fund,50,232.40,234.04,https://whoholds.com/fund/axis-nifty500-value-50-index-fund
+ICICI Prudential Nifty Healthcare ETF,icici,ETF,20,232.18,231.36,https://whoholds.com/fund/icici-prudential-nifty-healthcare-etf
+NJ Momentum Fund,nj,Smart-Beta / Factor,40,230.16,406.35,https://whoholds.com/fund/nj-momentum-fund
+Tata BSE Select Business Groups Index Fund,tata,Index Fund,30,228.27,225.23,https://whoholds.com/fund/tata-bse-select-business-groups-index-fund
+Nippon India Nifty Bank Index Fund,nippon,Index Fund,14,226.95,209.05,https://whoholds.com/fund/nippon-india-nifty-bank-index-fund
+ICICI Prudential Nifty Auto ETF,icici,ETF,15,224.67,216.59,https://whoholds.com/fund/icici-prudential-nifty-auto-etf
+UTI Nifty Private Bank Index Fund,uti,Index Fund,10,223.74,226.24,https://whoholds.com/fund/uti-nifty-private-bank-index-fund
+TRUSTMF Mid Cap Fund,trust,Mid Cap,69,221.86,414.74,https://whoholds.com/fund/trustmf-mid-cap-fund
+Axis Conservative Hybrid Fund,axis,Hybrid,30,220.02,38.99,https://whoholds.com/fund/axis-conservative-hybrid-fund
+Dsp Nifty 50 ETF,dsp,ETF,50,218.63,389.76,https://whoholds.com/fund/dsp-nifty-50-etf
+ICICI Prudential Nifty Financial Services Ex-Bank ETF,icici,ETF,30,212.88,198.22,https://whoholds.com/fund/icici-prudential-nifty-financial-services-ex-bank-etf
+Tata Nifty Midsmall Healthcare Index Fund,tata,Index Fund,30,210.49,219.37,https://whoholds.com/fund/tata-nifty-midsmall-healthcare-index-fund
+SBI Equity Minimum Variance Fund,sbi,Sectoral / Thematic,50,208.53,194.16,https://whoholds.com/fund/sbi-equity-minimum-variance-fund
+Kotak Nifty Midcap 50 ETF,kotak,ETF,50,207.42,201.75,https://whoholds.com/fund/kotak-nifty-midcap-50-etf
+Motilal Oswal Financial Services Fund,motilaloswal,Sectoral / Thematic,30,207.42,212.88,https://whoholds.com/fund/motilal-oswal-financial-services-fund
+SBI Nifty Bank Index Fund,sbi,Index Fund,14,204.89,200.26,https://whoholds.com/fund/sbi-nifty-bank-index-fund
+Tata Nifty200 Alpha 30 Index Fund,tata,Index Fund,30,203.15,212.99,https://whoholds.com/fund/tata-nifty200-alpha-30-index-fund
+DSP Nifty500 Flexicap Quality 30 Index Fund,dsp,Index Fund,30,199.50,207.34,https://whoholds.com/fund/dsp-nifty500-flexicap-quality-30-index-fund
+Nippon India ETF Nifty India Consumption,nippon,ETF,30,196.69,191.06,https://whoholds.com/fund/nippon-india-etf-nifty-india-consumption
+Hdfc Nifty Next 50 ETF,hdfc,ETF,50,195.97,154.47,https://whoholds.com/fund/hdfc-nifty-next-50-etf
+Motilal Oswal Manufacturing Fund,motilaloswal,Sectoral / Thematic,28,195.26,642.43,https://whoholds.com/fund/motilal-oswal-manufacturing-fund
+ICICI Prudential Nifty200 Value 30 Index Fund,icici,Index Fund,30,195.12,187.57,https://whoholds.com/fund/icici-prudential-nifty200-value-30-index-fund
+SBI Long Term Advantage Fund - Series IV,sbi,Equity (Diversified),29,194.46,167.03,https://whoholds.com/fund/sbi-long-term-advantage-fund-series-iv
+UTI BSE Sensex Index Fund,uti,Index Fund,30,194.20,183.81,https://whoholds.com/fund/uti-bse-sensex-index-fund
+quant Consumption Fund,quant,Sectoral / Thematic,13,192.32,147.87,https://whoholds.com/fund/quant-consumption-fund
+Nippon India ETF Nifty Infrastructure Bees,nippon,ETF,30,185.46,181.19,https://whoholds.com/fund/nippon-india-etf-nifty-infrastructure-bees
+Axis Nifty Bank Index Fund,axis,Index Fund,14,181.30,174.66,https://whoholds.com/fund/axis-nifty-bank-index-fund
+DSP Conservative Hybrid Fund,dsp,Hybrid,34,178.28,39.87,https://whoholds.com/fund/dsp-conservative-hybrid-fund
+Mirae Asset Nifty EV and New Age Automotive ETF,mirae,ETF,37,176.33,157.81,https://whoholds.com/fund/mirae-asset-nifty-ev-and-new-age-automotive-etf
+ICICI Prudential Nifty50 Value 20 ETF,icici,ETF,20,176.18,169.30,https://whoholds.com/fund/icici-prudential-nifty50-value-20-etf
+Lic Mf Focused Fund,lic,Focused,29,173.42,166.49,https://whoholds.com/fund/lic-mf-focused-fund
+Axis Nifty500 Momentum 50 Index Fund,axis,Index Fund,50,171.35,175.55,https://whoholds.com/fund/axis-nifty500-momentum-50-index-fund
+Tata Nifty India Digital Exchange Traded Fund,tata,ETF,51,170.77,176.04,https://whoholds.com/fund/tata-nifty-india-digital-exchange-traded-fund
+Dsp Nifty IT ETF,dsp,ETF,10,170.08,191.98,https://whoholds.com/fund/dsp-nifty-it-etf
+Tata Retirement Savings Fund-Conservative Plan,tata,Solution-Oriented,50,169.19,48.94,https://whoholds.com/fund/tata-retirement-savings-fund-conservative-plan
+ICICI Prudential Balanced Hybrid Fund,icici,Hybrid,39,164.95,115.28,https://whoholds.com/fund/icici-prudential-balanced-hybrid-fund
+Mirae Asset BSE India Defence ETF,mirae,ETF,33,161.07,179.72,https://whoholds.com/fund/mirae-asset-bse-india-defence-etf
+Hdfc Nifty Midcap 150 ETF,hdfc,ETF,149,159.50,151.02,https://whoholds.com/fund/hdfc-nifty-midcap-150-etf
+Edelweiss Nifty LargeMidcap 250 ETF,edelweiss,ETF,250,159.33,157.06,https://whoholds.com/fund/edelweiss-nifty-largemidcap-250-etf
+ICICI Prudential Nifty 100 ETF,icici,ETF,100,158.46,150.51,https://whoholds.com/fund/icici-prudential-nifty-100-etf
+UTI Nifty50 Equal Weight Index Fund,uti,Index Fund,50,151.79,147.00,https://whoholds.com/fund/uti-nifty50-equal-weight-index-fund
+ICICI Prudential Nifty Pharma Index Fund,icici,Index Fund,20,150.77,163.00,https://whoholds.com/fund/icici-prudential-nifty-pharma-index-fund
+Motilal Oswal Infrastructure Fund,motilaloswal,Sectoral / Thematic,26,149.28,137.63,https://whoholds.com/fund/motilal-oswal-infrastructure-fund
+SBI Children's Fund - Savings Plan,sbi,Solution-Oriented,21,148.17,30.43,https://whoholds.com/fund/sbi-children-s-fund-savings-plan
+HDFC Retirement Fund - Hybrid-Debt Plan .,hdfc,Solution-Oriented,42,147.04,61.88,https://whoholds.com/fund/hdfc-retirement-fund-hybrid-debt-plan
+Motilal Oswal Nifty 50 Equal Weight ETF,motilaloswal,ETF,50,145.85,157.71,https://whoholds.com/fund/motilal-oswal-nifty-50-equal-weight-etf
+Nippon India ETF BSE Sensex Next 50,nippon,ETF,50,145.82,134.42,https://whoholds.com/fund/nippon-india-etf-bse-sensex-next-50
+Axis Floating Interest Rates Fund,axis,Equity (Diversified),3,145.64,8.18,https://whoholds.com/fund/axis-floating-interest-rates-fund
+Nippon India ETF Nifty 50 Value 20,nippon,ETF,20,143.26,136.28,https://whoholds.com/fund/nippon-india-etf-nifty-50-value-20
+NIPPON INDIA RETIREMENT FUND - INCOME GENERATION SCHEME (An open ended retirement solution oriented scheme having a lock-in of 5 years or till retirement age ),nippon,Solution-Oriented,21,143.21,26.53,https://whoholds.com/fund/nippon-india-retirement-fund-income-generation-scheme-an-open-ended-retirement-solution-oriented-scheme-having-a-lock-in-of-5-years-or-till-retirement-age
+Sbi Retirement Benefit Fund - Conservative Plan,sbi,Solution-Oriented,56,140.77,26.39,https://whoholds.com/fund/sbi-retirement-benefit-fund-conservative-plan
+ICICI Prudential Nifty 200 Quality 30 ETF,icici,ETF,30,139.68,129.94,https://whoholds.com/fund/icici-prudential-nifty-200-quality-30-etf
+NJ Value Fund,nj,Value,75,135.97,212.12,https://whoholds.com/fund/nj-value-fund
+ICICI Prudential Nifty PSU Bank ETF,icici,ETF,12,131.14,118.60,https://whoholds.com/fund/icici-prudential-nifty-psu-bank-etf
+Axis Nifty IT Index Fund,axis,Index Fund,10,130.00,123.43,https://whoholds.com/fund/axis-nifty-it-index-fund
+Motilal Oswal Services Fund,motilaloswal,Sectoral / Thematic,34,129.08,126.40,https://whoholds.com/fund/motilal-oswal-services-fund
+UTI Nifty Midsmallcap 400 Momentum Quality 100 Index Fund,uti,Index Fund,100,128.89,130.16,https://whoholds.com/fund/uti-nifty-midsmallcap-400-momentum-quality-100-index-fund
+ICICI Prudential Nifty Commodities ETF,icici,ETF,30,128.28,117.06,https://whoholds.com/fund/icici-prudential-nifty-commodities-etf
+Axis BSE Sensex ETF,axis,ETF,30,127.24,121.21,https://whoholds.com/fund/axis-bse-sensex-etf
+SBI Nifty IT Index Fund,sbi,Index Fund,10,126.38,142.95,https://whoholds.com/fund/sbi-nifty-it-index-fund
+Motilal Oswal Nifty 200 Momentum 30 ETF,motilaloswal,ETF,30,123.88,125.44,https://whoholds.com/fund/motilal-oswal-nifty-200-momentum-30-etf
+Tata Nifty Next 50 Index Fund,tata,Index Fund,50,123.79,125.58,https://whoholds.com/fund/tata-nifty-next-50-index-fund
+HDFC Nifty India Consumption Index Fund,hdfc,Index Fund,30,119.69,104.48,https://whoholds.com/fund/hdfc-nifty-india-consumption-index-fund
+SBI Nifty200 Momentum 30 Index Fund,sbi,Index Fund,30,117.14,111.27,https://whoholds.com/fund/sbi-nifty200-momentum-30-index-fund
+Nippon India Quant Fund,nippon,Sectoral / Thematic,32,115.22,101.17,https://whoholds.com/fund/nippon-india-quant-fund
+Aditya Birla Sun Life Retirement Fund - The 40S Plan,absl,Solution-Oriented,57,114.54,85.52,https://whoholds.com/fund/aditya-birla-sun-life-retirement-fund-the-40s-plan
+ICICI Prudential BSE Midcap Select ETF,icici,ETF,30,113.67,111.70,https://whoholds.com/fund/icici-prudential-bse-midcap-select-etf
+Axis Nifty Capital Markets Index Fund,axis,Index Fund,17,113.20,124.31,https://whoholds.com/fund/axis-nifty-capital-markets-index-fund
+Kotak Nifty 100 Low Volatility 30 Index Fund,kotak,Index Fund,30,112.09,102.17,https://whoholds.com/fund/kotak-nifty-100-low-volatility-30-index-fund
+Lic Mf Nifty Next 50 Index Fund,lic,Index Fund,50,111.26,114.08,https://whoholds.com/fund/lic-mf-nifty-next-50-index-fund
+Kotak Nifty Chemicals ETF,kotak,ETF,20,107.56,105.58,https://whoholds.com/fund/kotak-nifty-chemicals-etf
+Tata Nifty Auto Index Fund,tata,Index Fund,16,106.90,109.02,https://whoholds.com/fund/tata-nifty-auto-index-fund
+Hdfc BSE 500 ETF,hdfc,ETF,500,104.77,337.43,https://whoholds.com/fund/hdfc-bse-500-etf
+DSP Nifty IT Index Fund,dsp,Index Fund,10,103.40,119.63,https://whoholds.com/fund/dsp-nifty-it-index-fund
+DSP Nifty Private Bank Index Fund,dsp,Index Fund,10,103.28,109.38,https://whoholds.com/fund/dsp-nifty-private-bank-index-fund
+Mirae Asset Nifty IT ETF,mirae,ETF,10,101.08,96.86,https://whoholds.com/fund/mirae-asset-nifty-it-etf
+Hdfc Nifty200 Momentum 30 ETF,hdfc,ETF,30,100.58,99.98,https://whoholds.com/fund/hdfc-nifty200-momentum-30-etf
+Lic Mf Healthcare Fund,lic,Sectoral / Thematic,23,99.40,101.58,https://whoholds.com/fund/lic-mf-healthcare-fund
+ICICI Prudential Nifty50 Value 20 Index Fund,icici,Index Fund,20,99.38,94.50,https://whoholds.com/fund/icici-prudential-nifty50-value-20-index-fund
+Dsp Nifty Midcap 150 Quality 50 ETF,dsp,ETF,50,98.97,87.98,https://whoholds.com/fund/dsp-nifty-midcap-150-quality-50-etf
+Mirae Asset Nifty 100 ESG Sector Leaders ETF,mirae,ETF,60,98.34,92.51,https://whoholds.com/fund/mirae-asset-nifty-100-esg-sector-leaders-etf
+Kotak Nifty Financial Services Ex-Bank Index Fund,kotak,Index Fund,30,97.69,91.16,https://whoholds.com/fund/kotak-nifty-financial-services-ex-bank-index-fund
+Hdfc Nifty Realty Index Fund,hdfc,Index Fund,10,96.61,170.82,https://whoholds.com/fund/hdfc-nifty-realty-index-fund
+Axis NIFTY IT ETF,axis,ETF,10,94.48,51.80,https://whoholds.com/fund/axis-nifty-it-etf
+Lic Mf Technology Fund,lic,Sectoral / Thematic,32,92.59,90.20,https://whoholds.com/fund/lic-mf-technology-fund
+HDFC NIFTY Top 20 Equal Weight Index Fund,hdfc,Index Fund,20,91.16,94.84,https://whoholds.com/fund/hdfc-nifty-top-20-equal-weight-index-fund
+Lic Mf BSE Sensex Index Fund,lic,Index Fund,30,91.05,91.01,https://whoholds.com/fund/lic-mf-bse-sensex-index-fund
+Motilal Oswal Special Opportunities Fund,motilaloswal,Sectoral / Thematic,23,90.14,90.67,https://whoholds.com/fund/motilal-oswal-special-opportunities-fund
+UTI Nifty500 Shariah Index Fund,uti,Index Fund,203,87.73,87.77,https://whoholds.com/fund/uti-nifty500-shariah-index-fund
+Nippon India BSE Sensex Next 30 Index Fund,nippon,Index Fund,30,87.59,86.30,https://whoholds.com/fund/nippon-india-bse-sensex-next-30-index-fund
+TRUSTMF Arbitrage Fund,trust,Arbitrage,60,85.39,116.98,https://whoholds.com/fund/trustmf-arbitrage-fund
+Kotak Nifty Midcap 50 Index Fund,kotak,Index Fund,50,83.42,83.02,https://whoholds.com/fund/kotak-nifty-midcap-50-index-fund
+Aditya Birla Sun Life Nifty Healthcare ETF,absl,ETF,20,81.44,80.00,https://whoholds.com/fund/aditya-birla-sun-life-nifty-healthcare-etf
+Kotak BSE PSU Index Fund,kotak,Index Fund,61,81.19,75.62,https://whoholds.com/fund/kotak-bse-psu-index-fund
+Axis Nifty500 Quality 50 Index Fund,axis,Index Fund,50,81.00,75.93,https://whoholds.com/fund/axis-nifty500-quality-50-index-fund
+SBI NIFTY 200 Quality 30 ETF,sbi,ETF,30,80.76,77.46,https://whoholds.com/fund/sbi-nifty-200-quality-30-etf
+SBI Nifty Midcap 150 Momentum 50 ETF,sbi,ETF,50,80.19,133.97,https://whoholds.com/fund/sbi-nifty-midcap-150-momentum-50-etf
+SBI Nifty IT ETF,sbi,ETF,10,79.24,77.41,https://whoholds.com/fund/sbi-nifty-it-etf
+Aditya Birla Sun Life BSE 500 Momentum 50 Index Fund,absl,Index Fund,50,79.00,108.38,https://whoholds.com/fund/aditya-birla-sun-life-bse-500-momentum-50-index-fund
+Motilal Oswal BSE Midcap 150 Momentum 30 Index Fund,motilaloswal,Index Fund,30,78.81,116.95,https://whoholds.com/fund/motilal-oswal-bse-midcap-150-momentum-30-index-fund
+Hdfc Nifty IT ETF,hdfc,ETF,10,78.75,76.23,https://whoholds.com/fund/hdfc-nifty-it-etf
+Motilal Oswal Nifty 50 ETF,motilaloswal,ETF,50,78.27,82.60,https://whoholds.com/fund/motilal-oswal-nifty-50-etf
+Kotak Nifty Smallcap 250 Index Fund,kotak,Index Fund,251,77.77,86.86,https://whoholds.com/fund/kotak-nifty-smallcap-250-index-fund
+UTI Nifty Midcap 150 Index Fund,uti,Index Fund,149,76.60,75.30,https://whoholds.com/fund/uti-nifty-midcap-150-index-fund
+Axis Nifty50 Equal Weight Index Fund,axis,Index Fund,50,75.48,86.76,https://whoholds.com/fund/axis-nifty50-equal-weight-index-fund
+Tata Nifty Financial Services Index Fund,tata,Index Fund,20,73.52,72.22,https://whoholds.com/fund/tata-nifty-financial-services-index-fund
+ICICI Prudential Nifty EV & New Age Automotive ETF,icici,ETF,37,73.22,74.68,https://whoholds.com/fund/icici-prudential-nifty-ev-new-age-automotive-etf
+Mirae Asset Nifty 50 Index Fund,mirae,Index Fund,50,72.12,72.22,https://whoholds.com/fund/mirae-asset-nifty-50-index-fund
+Aditya Birla Sun Life BSE 500 Quality 50 Index Fund,absl,Index Fund,50,71.61,61.31,https://whoholds.com/fund/aditya-birla-sun-life-bse-500-quality-50-index-fund
+UTI Nifty Alpha Low-Volatility 30 Index Fund,uti,Index Fund,30,71.48,63.20,https://whoholds.com/fund/uti-nifty-alpha-low-volatility-30-index-fund
+Nippon India ETF Nifty Dividend Opportunities 50,nippon,ETF,50,70.50,69.71,https://whoholds.com/fund/nippon-india-etf-nifty-dividend-opportunities-50
+Kotak Nifty 50 Equal Weight Index Fund,kotak,Index Fund,50,67.14,72.37,https://whoholds.com/fund/kotak-nifty-50-equal-weight-index-fund
+Motilal Oswal Nifty Energy ETF,motilaloswal,ETF,40,66.04,61.16,https://whoholds.com/fund/motilal-oswal-nifty-energy-etf
+Tata Nifty Realty Index Fund,tata,Index Fund,10,63.70,63.72,https://whoholds.com/fund/tata-nifty-realty-index-fund
+DSP Nifty Bank Index Fund,dsp,Index Fund,14,63.51,62.43,https://whoholds.com/fund/dsp-nifty-bank-index-fund
+Edelweiss Nifty REITs & Realty Index Fund,edelweiss,Index Fund,15,63.00,167.66,https://whoholds.com/fund/edelweiss-nifty-reits-realty-index-fund
+Motilal Oswal BSE 1000 Index Fund,motilaloswal,Index Fund,1004,62.39,62.57,https://whoholds.com/fund/motilal-oswal-bse-1000-index-fund
+Mirae Asset Nifty India New Age Consumption ETF,mirae,ETF,75,59.01,53.34,https://whoholds.com/fund/mirae-asset-nifty-india-new-age-consumption-etf
+Nippon India ETF Nifty 50 Shariah BeES,nippon,ETF,17,58.21,61.18,https://whoholds.com/fund/nippon-india-etf-nifty-50-shariah-bees
+Nippon India Nifty Realty Index Fund,nippon,Index Fund,10,57.99,53.73,https://whoholds.com/fund/nippon-india-nifty-realty-index-fund
+SBI Nifty100 Low Volatility 30 Index Fund,sbi,Index Fund,30,57.22,51.88,https://whoholds.com/fund/sbi-nifty100-low-volatility-30-index-fund
+quant Equity Savings Fund,quant,Hybrid,21,56.71,43.98,https://whoholds.com/fund/quant-equity-savings-fund
+ICICI Prudential Nifty India Consumption ETF,icici,ETF,30,54.43,52.37,https://whoholds.com/fund/icici-prudential-nifty-india-consumption-etf
+Mirae Asset BSE Midcap 150 Momentum 30 ETF,mirae,ETF,30,54.04,127.37,https://whoholds.com/fund/mirae-asset-bse-midcap-150-momentum-30-etf
+Axis BSE Sensex Index Fund,axis,Index Fund,30,53.90,51.13,https://whoholds.com/fund/axis-bse-sensex-index-fund
+Mirae Asset Nifty Total Market Index Fund,mirae,Index Fund,753,50.98,35.22,https://whoholds.com/fund/mirae-asset-nifty-total-market-index-fund
+Motilal Oswal Nifty MidSmall IT and Telecom Index Fund,motilaloswal,Index Fund,20,50.81,54.14,https://whoholds.com/fund/motilal-oswal-nifty-midsmall-it-and-telecom-index-fund
+ICICI Prudential Nifty Private Bank Index Fund,icici,Index Fund,10,49.48,57.35,https://whoholds.com/fund/icici-prudential-nifty-private-bank-index-fund
+Mirae Asset Nifty PSU Bank ETF,mirae,ETF,12,48.87,46.24,https://whoholds.com/fund/mirae-asset-nifty-psu-bank-etf
+Nippon India Nifty Auto Index Fund,nippon,Index Fund,15,48.60,45.14,https://whoholds.com/fund/nippon-india-nifty-auto-index-fund
+Motilal Oswal Nifty MidSmall Healthcare Index Fund,motilaloswal,Index Fund,30,48.15,50.96,https://whoholds.com/fund/motilal-oswal-nifty-midsmall-healthcare-index-fund
+ICICI Prudential Nifty200 Value 30 ETF,icici,ETF,30,48.13,46.35,https://whoholds.com/fund/icici-prudential-nifty200-value-30-etf
+Kotak Nifty 100 Equal Weight Index Fund,kotak,Index Fund,100,47.46,47.65,https://whoholds.com/fund/kotak-nifty-100-equal-weight-index-fund
+Axis Retirement Fund - Conservative Plan,axis,Solution-Oriented,32,46.92,16.63,https://whoholds.com/fund/axis-retirement-fund-conservative-plan
+Kotak Nifty MNC ETF,kotak,ETF,30,46.70,44.60,https://whoholds.com/fund/kotak-nifty-mnc-etf
+DSP BSE Sensex Next 30 ETF,dsp,ETF,30,46.53,46.85,https://whoholds.com/fund/dsp-bse-sensex-next-30-etf
+Kotak Nifty Alpha 50 Index Fund,kotak,Index Fund,50,46.12,55.65,https://whoholds.com/fund/kotak-nifty-alpha-50-index-fund
+Motilal Oswal BSE Clean Environment Index Fund,motilaloswal,Index Fund,29,45.24,47.20,https://whoholds.com/fund/motilal-oswal-bse-clean-environment-index-fund
+Kotak Nifty Midcap 150 Index Fund,kotak,Index Fund,150,44.46,46.50,https://whoholds.com/fund/kotak-nifty-midcap-150-index-fund
+Mirae Asset Nifty 100 Low Volatility 30 ETF,mirae,ETF,30,44.29,40.59,https://whoholds.com/fund/mirae-asset-nifty-100-low-volatility-30-etf
+Hdfc Nifty 100 ETF,hdfc,ETF,100,43.84,42.36,https://whoholds.com/fund/hdfc-nifty-100-etf
+Nippon India Nifty 500 Quality 50 Index Fund,nippon,Index Fund,49,42.84,39.51,https://whoholds.com/fund/nippon-india-nifty-500-quality-50-index-fund
+Mirae Asset BSE Sensex ETF,mirae,ETF,30,42.65,42.66,https://whoholds.com/fund/mirae-asset-bse-sensex-etf
+UTI Balanced Hybrid Fund,uti,Hybrid,25,41.71,62.38,https://whoholds.com/fund/uti-balanced-hybrid-fund
+Aditya Birla Sun Life Nifty 200 Momentum 30 ETF,absl,ETF,30,39.52,37.92,https://whoholds.com/fund/aditya-birla-sun-life-nifty-200-momentum-30-etf
+SBI Nifty50 Equal Weight ETF,sbi,ETF,50,39.47,38.50,https://whoholds.com/fund/sbi-nifty50-equal-weight-etf
+Kotak Nifty Top 10 Equal Weight Index Fund,kotak,Index Fund,10,39.31,37.48,https://whoholds.com/fund/kotak-nifty-top-10-equal-weight-index-fund
+Edelweiss BSE Internet Economy Index Fund,edelweiss,Index Fund,20,38.22,39.23,https://whoholds.com/fund/edelweiss-bse-internet-economy-index-fund
+Kotak Nifty India Tourism Index Fund,kotak,Index Fund,11,38.13,36.67,https://whoholds.com/fund/kotak-nifty-india-tourism-index-fund
+Lic Mf Equity Savings Fund,lic,Hybrid,59,37.97,26.42,https://whoholds.com/fund/lic-mf-equity-savings-fund
+Axis Nifty Energy Index Fund,axis,Index Fund,40,36.61,89.29,https://whoholds.com/fund/axis-nifty-energy-index-fund
+Mirae Asset Nifty India Internet ETF,mirae,ETF,23,35.16,34.96,https://whoholds.com/fund/mirae-asset-nifty-india-internet-etf
+Kotak Nifty India Consumption ETF,kotak,ETF,30,34.90,31.55,https://whoholds.com/fund/kotak-nifty-india-consumption-etf
+Kotak Nifty 100 Equal Weight ETF,kotak,ETF,100,34.59,38.68,https://whoholds.com/fund/kotak-nifty-100-equal-weight-etf
+Kotak Nifty 200 Momentum 30 ETF,kotak,ETF,30,34.48,39.73,https://whoholds.com/fund/kotak-nifty-200-momentum-30-etf
+ICICI Prudential BSE Insurance ETF,icici,ETF,13,34.24,78.90,https://whoholds.com/fund/icici-prudential-bse-insurance-etf
+Aditya Birla Sun Life Nifty IT ETF,absl,ETF,10,34.15,23.39,https://whoholds.com/fund/aditya-birla-sun-life-nifty-it-etf
+UTI - BSE Sensex Next 50 Exchange Traded Fund,uti,ETF,50,33.66,32.00,https://whoholds.com/fund/uti-bse-sensex-next-50-exchange-traded-fund
+Axis Nifty500 Value 50 ETF,axis,ETF,50,32.90,30.47,https://whoholds.com/fund/axis-nifty500-value-50-etf
+Aditya Birla Sun Life BSE India Infrastructure Index Fund,absl,Index Fund,30,31.25,29.01,https://whoholds.com/fund/aditya-birla-sun-life-bse-india-infrastructure-index-fund
+Edelweiss Nifty500 Multicap Momentum Quality 50 ETF,edelweiss,ETF,50,31.19,29.80,https://whoholds.com/fund/edelweiss-nifty500-multicap-momentum-quality-50-etf
+UTI Nifty India Manufacturing Index Fund,uti,Index Fund,77,30.75,30.59,https://whoholds.com/fund/uti-nifty-india-manufacturing-index-fund
+ICICI Prudential Nifty Top 15 Equal Weight Index Fund,icici,Index Fund,15,30.34,33.66,https://whoholds.com/fund/icici-prudential-nifty-top-15-equal-weight-index-fund
+Nippon India Nifty 500 Low Volatility 50 Index Fund,nippon,Index Fund,50,27.69,29.03,https://whoholds.com/fund/nippon-india-nifty-500-low-volatility-50-index-fund
+Aditya Birla Sun Life Retirement Fund - The 50S Plan,absl,Solution-Oriented,39,27.15,6.28,https://whoholds.com/fund/aditya-birla-sun-life-retirement-fund-the-50s-plan
+Motilal Oswal BSE Top 10 Banks ETF,motilaloswal,ETF,10,25.94,5.34,https://whoholds.com/fund/motilal-oswal-bse-top-10-banks-etf
+DSP BSE Sensex Next 30 Index Fund,dsp,Index Fund,30,25.85,28.16,https://whoholds.com/fund/dsp-bse-sensex-next-30-index-fund
+SBI BSE Sensex Next 50 ETF,sbi,ETF,50,25.62,23.66,https://whoholds.com/fund/sbi-bse-sensex-next-50-etf
+ICICI Prudential Nifty200 Quality 30 Index Fund,icici,Index Fund,30,25.58,23.86,https://whoholds.com/fund/icici-prudential-nifty200-quality-30-index-fund
+Kotak Nifty500 Momentum 50 Index Fund,kotak,Index Fund,50,25.52,26.51,https://whoholds.com/fund/kotak-nifty500-momentum-50-index-fund
+Motilal Oswal Nifty MidSmall India Consumption Index Fund,motilaloswal,Index Fund,30,24.50,24.23,https://whoholds.com/fund/motilal-oswal-nifty-midsmall-india-consumption-index-fund
+DSP Nifty Healthcare Index Fund,dsp,Index Fund,20,24.41,26.36,https://whoholds.com/fund/dsp-nifty-healthcare-index-fund
+Kotak BSE Sensex ETF,kotak,ETF,30,24.28,22.84,https://whoholds.com/fund/kotak-bse-sensex-etf
+Aditya Birla Sun Life Nifty 200 Quality 30 ETF,absl,ETF,30,24.27,22.49,https://whoholds.com/fund/aditya-birla-sun-life-nifty-200-quality-30-etf
+Axis NIFTY Healthcare ETF,axis,ETF,20,23.98,23.06,https://whoholds.com/fund/axis-nifty-healthcare-etf
+Kotak BSE Sensex Index Fund,kotak,Index Fund,30,23.97,24.74,https://whoholds.com/fund/kotak-bse-sensex-index-fund
+UTI BSE Housing Index Fund,uti,Index Fund,26,23.70,21.97,https://whoholds.com/fund/uti-bse-housing-index-fund
+Mirae Asset BSE Select IPO ETF,mirae,ETF,71,22.83,21.30,https://whoholds.com/fund/mirae-asset-bse-select-ipo-etf
+SBI Nifty Consumption ETF,sbi,ETF,30,22.70,20.50,https://whoholds.com/fund/sbi-nifty-consumption-etf
+Aditya Birla Sun Life Nifty Pse ETF,absl,ETF,20,22.06,21.97,https://whoholds.com/fund/aditya-birla-sun-life-nifty-pse-etf
+HDFC Nifty Growth Sectors 15 ETF,hdfc,ETF,15,21.97,20.55,https://whoholds.com/fund/hdfc-nifty-growth-sectors-15-etf
+Motilal Oswal Nifty Next 50 ETF,motilaloswal,ETF,50,21.67,22.42,https://whoholds.com/fund/motilal-oswal-nifty-next-50-etf
+Nippon India Nifty India Manufacturing Index Fund,nippon,Index Fund,77,21.52,39.78,https://whoholds.com/fund/nippon-india-nifty-india-manufacturing-index-fund
+HDFC Nifty100 Quality 30 ETF,hdfc,ETF,30,21.33,20.38,https://whoholds.com/fund/hdfc-nifty100-quality-30-etf
+Kotak Nifty Next 50 ETF,kotak,ETF,50,20.05,21.16,https://whoholds.com/fund/kotak-nifty-next-50-etf
+Mirae Asset BSE 200 Equal Weight ETF,mirae,ETF,200,19.89,20.28,https://whoholds.com/fund/mirae-asset-bse-200-equal-weight-etf
+Motilal Oswal Nifty India Tourism ETF,motilaloswal,ETF,15,19.81,17.51,https://whoholds.com/fund/motilal-oswal-nifty-india-tourism-etf
+Tata Nifty Private Bank Exchange Traded Fund,tata,ETF,10,19.19,19.81,https://whoholds.com/fund/tata-nifty-private-bank-exchange-traded-fund
+DSP Nifty Healthcare ETF,dsp,ETF,20,17.78,17.57,https://whoholds.com/fund/dsp-nifty-healthcare-etf
+Kotak Nifty 200 Quality 30 Index Fund,kotak,Index Fund,30,17.26,16.39,https://whoholds.com/fund/kotak-nifty-200-quality-30-index-fund
+DSP Nifty Midcap 150 Index Fund,dsp,Index Fund,150,17.20,17.57,https://whoholds.com/fund/dsp-nifty-midcap-150-index-fund
+Motilal Oswal Nifty 100 ETF,motilaloswal,ETF,100,16.75,17.88,https://whoholds.com/fund/motilal-oswal-nifty-100-etf
+Kotak Nifty200 Value 30 Index Fund,kotak,Index Fund,30,16.66,12.95,https://whoholds.com/fund/kotak-nifty200-value-30-index-fund
+DSP Nifty Smallcap 250 Index Fund,dsp,Index Fund,251,16.47,17.73,https://whoholds.com/fund/dsp-nifty-smallcap-250-index-fund
+DSP Nifty 500 Index Fund,dsp,Index Fund,501,15.95,17.04,https://whoholds.com/fund/dsp-nifty-500-index-fund
+Edelweiss Nifty 50 ETF,edelweiss,ETF,50,15.87,14.98,https://whoholds.com/fund/edelweiss-nifty-50-etf
+DSP Nifty500 Flexicap Quality 30 ETF,dsp,ETF,30,14.76,15.96,https://whoholds.com/fund/dsp-nifty500-flexicap-quality-30-etf
+Edelweiss BSE Sensex ETF,edelweiss,ETF,30,14.64,13.86,https://whoholds.com/fund/edelweiss-bse-sensex-etf
+Mirae Asset Nifty 500 Healthcare ETF,mirae,ETF,44,14.38,15.58,https://whoholds.com/fund/mirae-asset-nifty-500-healthcare-etf
+Kotak Nifty Midcap 150 ETF,kotak,ETF,150,13.92,14.18,https://whoholds.com/fund/kotak-nifty-midcap-150-etf
+Kotak Nifty Private Bank ETF,kotak,ETF,10,13.78,15.95,https://whoholds.com/fund/kotak-nifty-private-bank-etf
+Axis NIFTY India Consumption ETF,axis,ETF,30,13.55,12.60,https://whoholds.com/fund/axis-nifty-india-consumption-etf
+UTI Nifty Midcap 150 Exchange Traded Fund,uti,ETF,149,13.45,13.16,https://whoholds.com/fund/uti-nifty-midcap-150-exchange-traded-fund
+ICICI Prudential Nifty Top 15 Equal Weight ETF,icici,ETF,15,13.42,13.82,https://whoholds.com/fund/icici-prudential-nifty-top-15-equal-weight-etf
+Mirae Asset Nifty 500 Value 50 ETF,mirae,ETF,50,13.13,10.18,https://whoholds.com/fund/mirae-asset-nifty-500-value-50-etf
+Hdfc Nifty100 Low Volatility 30 ETF,hdfc,ETF,30,12.94,11.98,https://whoholds.com/fund/hdfc-nifty100-low-volatility-30-etf
+Kotak BSE Housing Index Fund,kotak,Index Fund,26,12.89,11.82,https://whoholds.com/fund/kotak-bse-housing-index-fund
+Edelweiss BSE Top 10 Bank ETF,edelweiss,ETF,10,11.86,15.11,https://whoholds.com/fund/edelweiss-bse-top-10-bank-etf
+Nippon India Nifty India Manufacturing ETF,nippon,ETF,77,11.56,15.01,https://whoholds.com/fund/nippon-india-nifty-india-manufacturing-etf
+Aditya Birla Sun Life Msci India ETF,absl,ETF,165,11.10,10.52,https://whoholds.com/fund/aditya-birla-sun-life-msci-india-etf
+Mirae Asset Nifty India Infrastructure & Logistics ETF,mirae,ETF,100,10.92,10.69,https://whoholds.com/fund/mirae-asset-nifty-india-infrastructure-logistics-etf
+ICICI Prudential Long Term Wealth Enhancement Fund,icici,Equity (Diversified),24,9.68,35.24,https://whoholds.com/fund/icici-prudential-long-term-wealth-enhancement-fund
+Sbi BSE 100 ETF,sbi,ETF,100,9.55,9.13,https://whoholds.com/fund/sbi-bse-100-etf
+ICICI Prudential Life Cycle Fund 2041,icici,Equity (Diversified),13,9.43,13.71,https://whoholds.com/fund/icici-prudential-life-cycle-fund-2041
+DSP Nifty Next 50 ETF,dsp,ETF,50,9.22,9.35,https://whoholds.com/fund/dsp-nifty-next-50-etf
+DSP BSE MidSmall Private Banks ETF,dsp,ETF,18,9.10,85.64,https://whoholds.com/fund/dsp-bse-midsmall-private-banks-etf
+DSP Nifty Midcap 150 ETF,dsp,ETF,150,8.24,13.49,https://whoholds.com/fund/dsp-nifty-midcap-150-etf
+Edelweiss Nifty Next 50 ETF,edelweiss,ETF,50,8.18,7.81,https://whoholds.com/fund/edelweiss-nifty-next-50-etf
+DSP Nifty Smallcap 250 ETF,dsp,ETF,251,7.71,7.78,https://whoholds.com/fund/dsp-nifty-smallcap-250-etf
+ICICI Prudential Life Cycle Fund 2031,icici,Equity (Diversified),18,7.69,27.56,https://whoholds.com/fund/icici-prudential-life-cycle-fund-2031
+Kotak Nifty Alpha Low Volatility 30 Index Fund,kotak,Index Fund,30,7.07,7.16,https://whoholds.com/fund/kotak-nifty-alpha-low-volatility-30-index-fund
+Nippon India BSE Sensex Next 30 ETF,nippon,ETF,30,6.77,7.10,https://whoholds.com/fund/nippon-india-bse-sensex-next-30-etf
+UTI Nifty IT ETF,uti,ETF,10,6.46,6.03,https://whoholds.com/fund/uti-nifty-it-etf
+Dsp Nifty FMCG ETF,dsp,ETF,15,6.30,6.94,https://whoholds.com/fund/dsp-nifty-fmcg-etf
+Motilal Oswal Nifty Services Sector ETF,motilaloswal,ETF,30,6.09,6.28,https://whoholds.com/fund/motilal-oswal-nifty-services-sector-etf
+Motilal Oswal BSE Select IPO ETF,motilaloswal,ETF,71,6.05,6.38,https://whoholds.com/fund/motilal-oswal-bse-select-ipo-etf
+Edelweiss Nifty Metal ETF,edelweiss,ETF,15,5.59,7.24,https://whoholds.com/fund/edelweiss-nifty-metal-etf
+Motilal Oswal Nifty Alpha 50 ETF,motilaloswal,ETF,50,5.04,3.60,https://whoholds.com/fund/motilal-oswal-nifty-alpha-50-etf
+ICICI Prudential Life Cycle Fund 2036,icici,Equity (Diversified),14,5.01,9.55,https://whoholds.com/fund/icici-prudential-life-cycle-fund-2036
+Dsp BSE Sensex ETF,dsp,ETF,30,3.92,3.90,https://whoholds.com/fund/dsp-bse-sensex-etf
+Edelweiss Nifty Bank ETF,edelweiss,ETF,14,3.30,3.15,https://whoholds.com/fund/edelweiss-nifty-bank-etf
+UTI Nifty 500 Exchange Traded Fund,uti,ETF,497,3.18,6.80,https://whoholds.com/fund/uti-nifty-500-exchange-traded-fund
+Motilal Oswal BSE India Infrastructure ETF,motilaloswal,ETF,29,3.12,3.19,https://whoholds.com/fund/motilal-oswal-bse-india-infrastructure-etf
+Kotak Nifty Bank Index Fund,kotak,Index Fund,14,3.04,6.92,https://whoholds.com/fund/kotak-nifty-bank-index-fund
+Kotak Nifty200 Quality 30 ETF,kotak,ETF,30,2.92,2.63,https://whoholds.com/fund/kotak-nifty200-quality-30-etf
+DSP MSCI India ETF,dsp,ETF,165,2.84,4931.78,https://whoholds.com/fund/dsp-msci-india-etf
+Axis Nifty Energy ETF,axis,ETF,40,2.68,6.98,https://whoholds.com/fund/axis-nifty-energy-etf
+Motilal Oswal Nifty MNC ETF,motilaloswal,ETF,30,2.44,2.46,https://whoholds.com/fund/motilal-oswal-nifty-mnc-etf
+Motilal Oswal Nifty PSE ETF,motilaloswal,ETF,20,2.04,2.07,https://whoholds.com/fund/motilal-oswal-nifty-pse-etf
+Aditya Birla Sun Life Bal Bhavishya Yojna,absl,Solution-Oriented,68,1.79,1156.11,https://whoholds.com/fund/aditya-birla-sun-life-bal-bhavishya-yojna
+Motilal Oswal Nifty India Manufacturing ETF,motilaloswal,ETF,76,1.67,1.65,https://whoholds.com/fund/motilal-oswal-nifty-india-manufacturing-etf
+Motilal Oswal Nifty Metal ETF,motilaloswal,ETF,15,1.18,1.65,https://whoholds.com/fund/motilal-oswal-nifty-metal-etf
+UTI BSE India Sector Leaders Exchange Traded Fund,uti,ETF,59,1.08,7.15,https://whoholds.com/fund/uti-bse-india-sector-leaders-exchange-traded-fund
+Motilal Oswal Nifty Oil & Gas ETF,motilaloswal,ETF,15,1.02,1.38,https://whoholds.com/fund/motilal-oswal-nifty-oil-gas-etf
+Axis Nifty500 Low Volatility 50 Index Fund,axis,Index Fund,50,0.96,29.07,https://whoholds.com/fund/axis-nifty500-low-volatility-50-index-fund
+Mirae Asset BSE Information Technology Index Fund,mirae,Index Fund,87,0.69,14.53,https://whoholds.com/fund/mirae-asset-bse-information-technology-index-fund
+UTI BSE India Sector Leaders Index Fund,uti,Index Fund,59,0.48,38.10,https://whoholds.com/fund/uti-bse-india-sector-leaders-index-fund
+DSP BSE Insurance ETF,dsp,ETF,13,0.11,43.21,https://whoholds.com/fund/dsp-bse-insurance-etf
+Aditya Birla Sun Life BSE Total Market ETF,absl,ETF,1000,,15.81,https://whoholds.com/fund/aditya-birla-sun-life-bse-total-market-etf
+Aditya Birla Sun Life BSE Total Market Index Fund,absl,Index Fund,1000,,82.75,https://whoholds.com/fund/aditya-birla-sun-life-bse-total-market-index-fund
+Aditya Birla Sun Life Nifty Next 50 ETF,absl,ETF,50,,52.17,https://whoholds.com/fund/aditya-birla-sun-life-nifty-next-50-etf
+Axis BSE India Sector Leaders Index Fund,axis,Index Fund,59,,27.73,https://whoholds.com/fund/axis-bse-india-sector-leaders-index-fund
+Axis Children’s Fund,axis,Solution-Oriented,96,,609.42,https://whoholds.com/fund/axis-children-s-fund
+Axis Consumption Fund,axis,Sectoral / Thematic,57,,2335.75,https://whoholds.com/fund/axis-consumption-fund
+Axis Dynamic Term Fund,axis,Equity (Diversified),3,,42.33,https://whoholds.com/fund/axis-dynamic-term-fund
+Canara Robeco Banking And Financial Services Fund,canararobeco,Sectoral / Thematic,28,,588.61,https://whoholds.com/fund/canara-robeco-banking-and-financial-services-fund
+Canara Robeco Flexicap Fund,canararobeco,Flexi Cap,90,,12325.76,https://whoholds.com/fund/canara-robeco-flexicap-fund
+DSP Mid Cap Fund,dsp,Mid Cap,63,,17930.07,https://whoholds.com/fund/dsp-mid-cap-fund
+DSP Nifty Midcap 150 Qlty 50 Index Fund,dsp,Index Fund,50,,385.81,https://whoholds.com/fund/dsp-nifty-midcap-150-qlty-50-index-fund
+Edel BSE Capital Markets & Insurance ETF,edelweiss,ETF,26,,14.12,https://whoholds.com/fund/edel-bse-capital-markets-insurance-etf
+Edel NY LMcap250 Pl 8 13 yr GS 70 30 IDX,edelweiss,Equity (Diversified),250,,32.39,https://whoholds.com/fund/edel-ny-lmcap250-pl-8-13-yr-gs-70-30-idx
+Edel Nifty Alpha Low Volatility 30 Index Fund,edelweiss,Index Fund,30,,79.89,https://whoholds.com/fund/edel-nifty-alpha-low-volatility-30-index-fund
+Edelweiss MSCI DM & WD HC 45 ID Fund,edelweiss,Equity (Diversified),25,,131.63,https://whoholds.com/fund/edelweiss-msci-dm-wd-hc-45-id-fund
+Edelweiss NIFTY Large Mid Cap 250 Index Fund,edelweiss,Index Fund,250,,331.99,https://whoholds.com/fund/edelweiss-nifty-large-mid-cap-250-index-fund
+Edelweiss Nifty 100 Quality 30 Index Fnd,edelweiss,Index Fund,30,,110.50,https://whoholds.com/fund/edelweiss-nifty-100-quality-30-index-fnd
+Edelweiss Nifty 50 Index Fund,edelweiss,Index Fund,50,,282.27,https://whoholds.com/fund/edelweiss-nifty-50-index-fund
+Franklin India Aggressive Hybrid Fund ^,franklin,Hybrid,51,,1592.30,https://whoholds.com/fund/franklin-india-aggressive-hybrid-fund
+Franklin India Conservative Hybrid Fund ^,franklin,Hybrid,47,,41.41,https://whoholds.com/fund/franklin-india-conservative-hybrid-fund
+Franklin India Dividend Yield Fund ^,franklin,Dividend Yield,35,,1655.67,https://whoholds.com/fund/franklin-india-dividend-yield-fund
+Franklin India ELSS Tax Saver Fund ^,franklin,ELSS (Tax Saver),50,,5477.19,https://whoholds.com/fund/franklin-india-elss-tax-saver-fund
+Franklin India Flexi Cap Fund ^,franklin,Flexi Cap,57,,17225.90,https://whoholds.com/fund/franklin-india-flexi-cap-fund
+Franklin India Large & Mid Cap Fund ^,franklin,Large & Mid Cap,45,,3221.83,https://whoholds.com/fund/franklin-india-large-mid-cap-fund
+Franklin India Large Cap Fund ^,franklin,Large Cap,34,,6817.62,https://whoholds.com/fund/franklin-india-large-cap-fund
+Franklin India Mid Cap Fund ^,franklin,Mid Cap,78,,11918.62,https://whoholds.com/fund/franklin-india-mid-cap-fund
+Franklin India NSE Nifty 50 Index Fund ^,franklin,Index Fund,50,,650.95,https://whoholds.com/fund/franklin-india-nse-nifty-50-index-fund
+Franklin India Retirement Fund ^,franklin,Solution-Oriented,49,,168.27,https://whoholds.com/fund/franklin-india-retirement-fund
+Franklin India Small Cap Fund ^,franklin,Small Cap,88,,13784.60,https://whoholds.com/fund/franklin-india-small-cap-fund
+HDFC BSE India Sector Leaders Index Fund ),hdfc,Index Fund,59,,160.83,https://whoholds.com/fund/hdfc-bse-india-sector-leaders-index-fund
+HDFC BSE REITS and Commercial Real Estate Index Fund ),hdfc,Index Fund,8,,12.33,https://whoholds.com/fund/hdfc-bse-reits-and-commercial-real-estate-index-fund
+HDFC FTSE India Equity ETF ),hdfc,ETF,272,,4.87,https://whoholds.com/fund/hdfc-ftse-india-equity-etf
+HDFC NIFTY100 Low Volatility 30 Index Fund ),hdfc,Index Fund,30,,201.41,https://whoholds.com/fund/hdfc-nifty100-low-volatility-30-index-fund
+HDFC Nifty Auto Index Fund ),hdfc,Index Fund,15,,142.39,https://whoholds.com/fund/hdfc-nifty-auto-index-fund
+HDFC Nifty India Digital Index Fund ),hdfc,Index Fund,50,,151.20,https://whoholds.com/fund/hdfc-nifty-india-digital-index-fund
+HDFC Nifty LargeMidcap 250 Index Fund ),hdfc,Index Fund,249,,464.52,https://whoholds.com/fund/hdfc-nifty-largemidcap-250-index-fund
+HDFC Nifty Metal ETF ),hdfc,ETF,15,,112.48,https://whoholds.com/fund/hdfc-nifty-metal-etf
+HDFC Nifty100 Quality 30 Index Fund ),hdfc,Index Fund,30,,132.40,https://whoholds.com/fund/hdfc-nifty100-quality-30-index-fund
+HDFC Nifty50 Value 20 ETF,hdfc,ETF,20,,36.16,https://whoholds.com/fund/hdfc-nifty50-value-20-etf
+HDFC Nifty500 Multicap 50.25.25 Index Fund,hdfc,Index Fund,497,,506.86,https://whoholds.com/fund/hdfc-nifty500-multicap-50-25-25-index-fund
+Hdfc Nifty PSU Bank ETF ),hdfc,ETF,12,,54.25,https://whoholds.com/fund/hdfc-nifty-psu-bank-etf
+IB01-Groww Large Cap Fund,groww,Large Cap,56,,133.94,https://whoholds.com/fund/ib01-groww-large-cap-fund
+IB03-Groww Aggressive Hybrid Fund,groww,Hybrid,89,,38.50,https://whoholds.com/fund/ib03-groww-aggressive-hybrid-fund
+IB11-Groww ELSS Tax Saver Fund,groww,ELSS (Tax Saver),102,,45.48,https://whoholds.com/fund/ib11-groww-elss-tax-saver-fund
+IB13-Groww Value Fund,groww,Value,54,,69.90,https://whoholds.com/fund/ib13-groww-value-fund
+IB18-Groww Nifty Total Market Index Fund,groww,Index Fund,751,,353.35,https://whoholds.com/fund/ib18-groww-nifty-total-market-index-fund
+IB19-Groww Banking & Financial Services Fund,groww,Sectoral / Thematic,33,,93.42,https://whoholds.com/fund/ib19-groww-banking-financial-services-fund
+IB20-Groww Nifty Smallcap 250 Index Fund,groww,Index Fund,249,,127.49,https://whoholds.com/fund/ib20-groww-nifty-smallcap-250-index-fund
+IB21-Groww Nifty Non-Cyclical Consumer Index Fund,groww,Index Fund,30,,38.34,https://whoholds.com/fund/ib21-groww-nifty-non-cyclical-consumer-index-fund
+IB23-Groww Nifty EV & New Age Automotive ETF,groww,ETF,37,,269.22,https://whoholds.com/fund/ib23-groww-nifty-ev-new-age-automotive-etf
+IB25-Groww Nifty India Defence ETF,groww,ETF,22,,339.03,https://whoholds.com/fund/ib25-groww-nifty-india-defence-etf
+IB29-Groww Multicap Fund,groww,Multi Cap,78,,1754.14,https://whoholds.com/fund/ib29-groww-multicap-fund
+IB31-Groww Nifty India Railways PSU Index,groww,Index Fund,17,,61.74,https://whoholds.com/fund/ib31-groww-nifty-india-railways-psu-index
+IB32-Groww Nifty India Railways PSU ETF,groww,ETF,17,,160.35,https://whoholds.com/fund/ib32-groww-nifty-india-railways-psu-etf
+IB35-Groww Nifty 500 Momentum 50 ETF,groww,ETF,50,,29.35,https://whoholds.com/fund/ib35-groww-nifty-500-momentum-50-etf
+IB40-Groww Nifty 500 Low Volatility 50 ETF,groww,ETF,50,,3.85,https://whoholds.com/fund/ib40-groww-nifty-500-low-volatility-50-etf
+IB41-Groww Nifty India Internet ETF,groww,ETF,23,,40.98,https://whoholds.com/fund/ib41-groww-nifty-india-internet-etf
+IB43-Groww Nifty 50 Index Fund,groww,Index Fund,50,,28.29,https://whoholds.com/fund/ib43-groww-nifty-50-index-fund
+IB44-Groww Nifty 50 ETF,groww,ETF,50,,45.73,https://whoholds.com/fund/ib44-groww-nifty-50-etf
+IB45-Groww BSE Power ETF,groww,ETF,17,,288.91,https://whoholds.com/fund/ib45-groww-bse-power-etf
+IB47-Groww Nifty Next 50 ETF,groww,ETF,50,,8.58,https://whoholds.com/fund/ib47-groww-nifty-next-50-etf
+IB48-Groww Nifty Next 50 Index Fund,groww,Index Fund,50,,10.72,https://whoholds.com/fund/ib48-groww-nifty-next-50-index-fund
+IB49-Groww Multi Asset Allocation Fund,groww,Hybrid,70,,254.68,https://whoholds.com/fund/ib49-groww-multi-asset-allocation-fund
+IB50-Groww Nifty Realty ETF,groww,ETF,10,,25.28,https://whoholds.com/fund/ib50-groww-nifty-realty-etf
+IB51-Groww Nifty Capital Markets ETF,groww,ETF,17,,51.91,https://whoholds.com/fund/ib51-groww-nifty-capital-markets-etf
+IB52-Groww Nifty Smallcap 250 ETF,groww,ETF,249,,16.25,https://whoholds.com/fund/ib52-groww-nifty-smallcap-250-etf
+IB53-Groww Nifty Midcap 150 ETF,groww,ETF,149,,5.99,https://whoholds.com/fund/ib53-groww-nifty-midcap-150-etf
+IB54-Groww Nifty Midcap 150 Index Fund,groww,Index Fund,149,,14.54,https://whoholds.com/fund/ib54-groww-nifty-midcap-150-index-fund
+IB57-Groww Nifty Metal ETF,groww,ETF,15,,37.75,https://whoholds.com/fund/ib57-groww-nifty-metal-etf
+IB59-Groww Nifty Chemicals ETF,groww,ETF,20,,10.27,https://whoholds.com/fund/ib59-groww-nifty-chemicals-etf
+IB60-Groww Small Cap Fund,groww,Small Cap,73,,951.21,https://whoholds.com/fund/ib60-groww-small-cap-fund
+IB61-Groww Nifty PSE ETF,groww,ETF,20,,17.06,https://whoholds.com/fund/ib61-groww-nifty-pse-etf
+IB63-Groww BSE Hospitals ETF,groww,ETF,17,,184.57,https://whoholds.com/fund/ib63-groww-bse-hospitals-etf
+IB65-Groww Nifty PSU Bank Index Fund,groww,Index Fund,12,,5.65,https://whoholds.com/fund/ib65-groww-nifty-psu-bank-index-fund
+IB66-Groww Nifty PSU Bank ETF,groww,ETF,12,,6.16,https://whoholds.com/fund/ib66-groww-nifty-psu-bank-etf
+IB67-Groww Arbitrage Fund,groww,Arbitrage,30,,43.46,https://whoholds.com/fund/ib67-groww-arbitrage-fund
+IB68-Groww Nifty Private Bank ETF,groww,ETF,10,,6.57,https://whoholds.com/fund/ib68-groww-nifty-private-bank-etf
+IB69-Groww Nifty Private Bank Index Fund,groww,Index Fund,10,,5.58,https://whoholds.com/fund/ib69-groww-nifty-private-bank-index-fund
+IB70-Groww Nifty Smallcap 250Mom Qlty 100 ETF,groww,ETF,100,,7.15,https://whoholds.com/fund/ib70-groww-nifty-smallcap-250mom-qlty-100-etf
+IB71-Groww Nifty Smallcap 250Mom Qlty100 Indx,groww,Small Cap,100,,9.30,https://whoholds.com/fund/ib71-groww-nifty-smallcap-250mom-qlty100-indx
+IB72-Groww Nifty Cements ETF,groww,ETF,12,,9.34,https://whoholds.com/fund/ib72-groww-nifty-cements-etf
+ICICI Prudential Business Cycle Fund,icici,Sectoral / Thematic,75,,12834.98,https://whoholds.com/fund/icici-prudential-business-cycle-fund
+ICICI Prudential Children’s Fund,icici,Solution-Oriented,57,,1099.88,https://whoholds.com/fund/icici-prudential-children-s-fund
+ICICI Prudential Large Cap Fund,icici,Large Cap,83,,73433.50,https://whoholds.com/fund/icici-prudential-large-cap-fund
+ICICI Prudential Quant Fund,icici,Sectoral / Thematic,51,,156.74,https://whoholds.com/fund/icici-prudential-quant-fund
+ICICI Prudential Retirement Fund - Hybrid Conservative Plan,icici,Solution-Oriented,20,,21.49,https://whoholds.com/fund/icici-prudential-retirement-fund-hybrid-conservative-plan
+ICICI Prudential Retirement Fund - Pure Equity Plan,icici,Solution-Oriented,87,,2016.98,https://whoholds.com/fund/icici-prudential-retirement-fund-pure-equity-plan
+ICICI Prudential Value Fund,icici,Value,60,,55344.16,https://whoholds.com/fund/icici-prudential-value-fund
+Ib33-Groww Nifty 200 ETF,groww,ETF,200,,16.23,https://whoholds.com/fund/ib33-groww-nifty-200-etf
+JM Aggressive Hybrid Fund,jm,Hybrid,54,,496.57,https://whoholds.com/fund/jm-aggressive-hybrid-fund
+JM Large Cap Fund,jm,Large Cap,51,,348.42,https://whoholds.com/fund/jm-large-cap-fund
+JM Mid cap Fund,jm,Mid Cap,73,,1215.71,https://whoholds.com/fund/jm-mid-cap-fund
+JM Multi Asset Allocation Fund,jm,Hybrid,41,,90.87,https://whoholds.com/fund/jm-multi-asset-allocation-fund
+JM Small Cap Fund,jm,Small Cap,84,,853.06,https://whoholds.com/fund/jm-small-cap-fund
+Kotak Nifty 50 Value 20 ETF,kotak,ETF,20,,73.92,https://whoholds.com/fund/kotak-nifty-50-value-20-etf
+Lic Mf Children’S Fund,lic,Solution-Oriented,35,,13.56,https://whoholds.com/fund/lic-mf-children-s-fund
+Lic Mf Unit Linked Insurance Scheme,lic,Sectoral / Thematic,39,,343.48,https://whoholds.com/fund/lic-mf-unit-linked-insurance-scheme
+Mirae Asset BSE LargeMid Stable Dividend 50 ETF,mirae,ETF,50,,22.26,https://whoholds.com/fund/mirae-asset-bse-largemid-stable-dividend-50-etf
+Mirae Asset Nifty50 Equal Weight ETF,mirae,ETF,50,,203.45,https://whoholds.com/fund/mirae-asset-nifty50-equal-weight-etf
+Motilal Oswal Balanced Advantage Fund,motilaloswal,Hybrid,26,,524.09,https://whoholds.com/fund/motilal-oswal-balanced-advantage-fund
+Motilal Oswal Flexicap Fund,motilaloswal,Flexi Cap,31,,13769.97,https://whoholds.com/fund/motilal-oswal-flexicap-fund
+Motilal Oswal Large Cap Fund,motilaloswal,Large Cap,55,,3090.09,https://whoholds.com/fund/motilal-oswal-large-cap-fund
+Motilal Oswal Nifty India Defence Index Fund,motilaloswal,Index Fund,19,,5535.08,https://whoholds.com/fund/motilal-oswal-nifty-india-defence-index-fund
+Motilal Oswal Nifty MidSmall Fin Servs Index Fund,motilaloswal,Index Fund,30,,125.16,https://whoholds.com/fund/motilal-oswal-nifty-midsmall-fin-servs-index-fund
+Motilal Oswal Nifty Midcap 150 Momentum 50 ETF,motilaloswal,ETF,50,,51.39,https://whoholds.com/fund/motilal-oswal-nifty-midcap-150-momentum-50-etf
+Motilal Oswal S & P BSE low Volatility Index Fund,motilaloswal,Index Fund,30,,65.57,https://whoholds.com/fund/motilal-oswal-s-p-bse-low-volatility-index-fund
+Motilal Oswal S&P BSE Enhanced Value ETF,motilaloswal,ETF,30,,159.18,https://whoholds.com/fund/motilal-oswal-s-p-bse-enhanced-value-etf
+Motilal Oswal S&P BSE Enhanced Value Index Fund,motilaloswal,Index Fund,30,,2214.91,https://whoholds.com/fund/motilal-oswal-s-p-bse-enhanced-value-index-fund
+Motilal Oswal S&P BSE Financials ex Bank 30 Index Fund,motilaloswal,Index Fund,30,,32.40,https://whoholds.com/fund/motilal-oswal-s-p-bse-financials-ex-bank-30-index-fund
+Motilal Oswal S&P BSE Healthcare ETF,motilaloswal,ETF,125,,44.77,https://whoholds.com/fund/motilal-oswal-s-p-bse-healthcare-etf
+Motilal Oswal S&P BSE Low Volatility ETF,motilaloswal,ETF,30,,83.71,https://whoholds.com/fund/motilal-oswal-s-p-bse-low-volatility-etf
+Motilal Oswal S&P BSE Quality ETF,motilaloswal,ETF,30,,40.82,https://whoholds.com/fund/motilal-oswal-s-p-bse-quality-etf
+Motilal Oswal S&P BSE Quality Index Fund,motilaloswal,Index Fund,30,,58.41,https://whoholds.com/fund/motilal-oswal-s-p-bse-quality-index-fund
+Nippon India MNC Fund theme),nippon,Sectoral / Thematic,39,,369.48,https://whoholds.com/fund/nippon-india-mnc-fund-theme
+SBI BSE India Defence ETF,sbi,ETF,33,,13.70,https://whoholds.com/fund/sbi-bse-india-defence-etf
+SBI Nifty 200 Value 30 ETF,sbi,ETF,30,,50.69,https://whoholds.com/fund/sbi-nifty-200-value-30-etf
+SBI Nifty Midcap150 ETF,sbi,ETF,150,,11.81,https://whoholds.com/fund/sbi-nifty-midcap150-etf
+SBI Nifty Small Cap 250 ETF,sbi,ETF,251,,8.33,https://whoholds.com/fund/sbi-nifty-small-cap-250-etf
+SBI Resurgent India Opportunities Scheme,sbi,Equity (Diversified),32,,796.97,https://whoholds.com/fund/sbi-resurgent-india-opportunities-scheme
+SBI Smallcap Fund,sbi,Small Cap,63,,32883.15,https://whoholds.com/fund/sbi-smallcap-fund
+Stable Dividend 50 Total Return Index),edelweiss,Index Fund,50,,18.59,https://whoholds.com/fund/stable-dividend-50-total-return-index
+Sundaram Aggressive Hybrid Fund,sundaram,Hybrid,56,,6719.86,https://whoholds.com/fund/sundaram-aggressive-hybrid-fund
+Sundaram Arbitrage Fund,sundaram,Arbitrage,41,,387.04,https://whoholds.com/fund/sundaram-arbitrage-fund
+Sundaram Business Cycle Fund,sundaram,Sectoral / Thematic,34,,1740.45,https://whoholds.com/fund/sundaram-business-cycle-fund
+Sundaram Consumption Fund,sundaram,Sectoral / Thematic,36,,1468.31,https://whoholds.com/fund/sundaram-consumption-fund
+Sundaram Dividend Yield Fund,sundaram,Dividend Yield,57,,774.34,https://whoholds.com/fund/sundaram-dividend-yield-fund
+Sundaram Dynamic Asset Allocation Fund,sundaram,Hybrid,60,,1300.27,https://whoholds.com/fund/sundaram-dynamic-asset-allocation-fund
+Sundaram ELSS Tax Saver Fund,sundaram,ELSS (Tax Saver),56,,1259.70,https://whoholds.com/fund/sundaram-elss-tax-saver-fund
+Sundaram Equity Savings Fund,sundaram,Hybrid,60,,789.05,https://whoholds.com/fund/sundaram-equity-savings-fund
+Sundaram Financial Services Opportunities Fund,sundaram,Sectoral / Thematic,27,,1680.60,https://whoholds.com/fund/sundaram-financial-services-opportunities-fund
+Sundaram Flexi Cap Fund,sundaram,Flexi Cap,54,,1938.62,https://whoholds.com/fund/sundaram-flexi-cap-fund
+Sundaram Focused Fund,sundaram,Focused,29,,1023.64,https://whoholds.com/fund/sundaram-focused-fund
+Sundaram Infrastructure Advantage Fund,sundaram,Sectoral / Thematic,53,,950.90,https://whoholds.com/fund/sundaram-infrastructure-advantage-fund
+Sundaram Large Cap Fund,sundaram,Large Cap,40,,2993.68,https://whoholds.com/fund/sundaram-large-cap-fund
+Sundaram Large and Mid Cap Fund,sundaram,Large & Mid Cap,38,,7340.42,https://whoholds.com/fund/sundaram-large-and-mid-cap-fund
+Sundaram Long Term Micro Cap Tax Advantage Fund Series III,sundaram,Equity (Diversified),39,,74.30,https://whoholds.com/fund/sundaram-long-term-micro-cap-tax-advantage-fund-series-iii
+Sundaram Long Term Micro Cap Tax Advantage Fund Series IV,sundaram,Equity (Diversified),39,,35.56,https://whoholds.com/fund/sundaram-long-term-micro-cap-tax-advantage-fund-series-iv
+Sundaram Long Term Micro Cap Tax Advantage Fund Series V,sundaram,Equity (Diversified),40,,30.39,https://whoholds.com/fund/sundaram-long-term-micro-cap-tax-advantage-fund-series-v
+Sundaram Long Term Micro Cap Tax Advantage Fund Series VI,sundaram,Equity (Diversified),38,,35.40,https://whoholds.com/fund/sundaram-long-term-micro-cap-tax-advantage-fund-series-vi
+Sundaram Long Term Tax Advantage Fund Series III,sundaram,Equity (Diversified),40,,33.29,https://whoholds.com/fund/sundaram-long-term-tax-advantage-fund-series-iii
+Sundaram Long Term Tax Advantage Fund Series IV,sundaram,Equity (Diversified),39,,21.75,https://whoholds.com/fund/sundaram-long-term-tax-advantage-fund-series-iv
+Sundaram Mid Cap Fund,sundaram,Mid Cap,73,,14372.23,https://whoholds.com/fund/sundaram-mid-cap-fund
+Sundaram Multi Asset Allocation Fund,sundaram,Hybrid,52,,2266.30,https://whoholds.com/fund/sundaram-multi-asset-allocation-fund
+Sundaram Multi Cap Fund,sundaram,Multi Cap,79,,2969.26,https://whoholds.com/fund/sundaram-multi-cap-fund
+Sundaram Nifty 100 Equal Weight Fund,sundaram,Smart-Beta / Factor,100,,145.89,https://whoholds.com/fund/sundaram-nifty-100-equal-weight-fund
+Sundaram Services Fund,sundaram,Sectoral / Thematic,53,,5030.25,https://whoholds.com/fund/sundaram-services-fund
+Sundaram Small Cap Fund,sundaram,Small Cap,73,,3981.69,https://whoholds.com/fund/sundaram-small-cap-fund
+Sundaram Value Fund,sundaram,Value,47,,1256.34,https://whoholds.com/fund/sundaram-value-fund
+TRUSTMF Large & Mid Cap Fund,trust,Large & Mid Cap,53,,161.51,https://whoholds.com/fund/trustmf-large-mid-cap-fund
+Tata BSE Multicap Consumption 50-30-20 Index Fund,tata,Index Fund,100,,42.55,https://whoholds.com/fund/tata-bse-multicap-consumption-50-30-20-index-fund
+Tata BSE Quality Index Fund,tata,Index Fund,30,,57.21,https://whoholds.com/fund/tata-bse-quality-index-fund
+Tata BSE Sensex Index Fund,tata,Index Fund,30,,386.99,https://whoholds.com/fund/tata-bse-sensex-index-fund
+Tata ELSS - Tax Saver Fund,tata,ELSS (Tax Saver),60,,4569.83,https://whoholds.com/fund/tata-elss-tax-saver-fund
+Tata Nifty500 Multicap India Manufacturing 50-30-20 Index Fund,tata,Index Fund,75,,140.73,https://whoholds.com/fund/tata-nifty500-multicap-india-manufacturing-50-30-20-index-fund
+Tata Nifty500 Multicap Infrastructure 50-30-20 Index Fund,tata,Index Fund,75,,76.84,https://whoholds.com/fund/tata-nifty500-multicap-infrastructure-50-30-20-index-fund
+UTI Nifty 500 Index Fund,uti,Index Fund,496,,101.25,https://whoholds.com/fund/uti-nifty-500-index-fund
